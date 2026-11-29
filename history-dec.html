@@ -1,0 +1,1345 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+</head>
+<body>
+<title>中1歴史 12月考査</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<style>
+/* Layout: 上に「がんばり帯」、タブで まとめ／問題／記録。まとめはプリントNo.1〜8の順 */
+:root{
+  --bg:#eef0f3; --paper:#ffffff; --ink:#1f2633; --sub:#5d6778; --line:#d5dae3;
+  --accent:#2d4b7c; --accent-ink:#ffffff; --mark:#fff1a8; --red:#c63a2f; --ok:#2f7d4f; --gold:#b9831a; --fire:#e0602a;
+  --jo:#8a5a2b; --ya:#9a7a12; --ko:#55702c; --as:#2c7088; --na:#6a4f9f; --he:#b0466a; --bu:#4c5a6b; --in:#a3542a; --oct:#6b6f7a;
+  --display:"Dela Gothic One","Hiragino Sans","Yu Gothic",sans-serif;
+  --body:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic","Meiryo",sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#131820; --paper:#1c2330; --ink:#e6eaf1; --sub:#a1abbb; --line:#323b4a;
+  --accent:#8fb0e8; --accent-ink:#0f1520; --mark:#5c5220; --red:#ff7b70; --ok:#6fd39a; --gold:#f0c060; --fire:#ff8a50;
+  --jo:#d9a46a; --ya:#e0c25a; --ko:#a9cf72; --as:#6fc3d9; --na:#b9a0f0; --he:#f08fb0; --bu:#a9b6c8; --in:#f0a07a; --oct:#aab0bd; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#131820; --paper:#1c2330; --ink:#e6eaf1; --sub:#a1abbb; --line:#323b4a;
+  --accent:#8fb0e8; --accent-ink:#0f1520; --mark:#5c5220; --red:#ff7b70; --ok:#6fd39a; --gold:#f0c060; --fire:#ff8a50;
+  --jo:#d9a46a; --ya:#e0c25a; --ko:#a9cf72; --as:#6fc3d9; --na:#b9a0f0; --he:#f08fb0; --bu:#a9b6c8; --in:#f0a07a; --oct:#aab0bd; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.75;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+a{color:var(--accent)}
+.wrap{max-width:760px;margin:0 auto;padding-block:20px 60px}
+h1{font-family:var(--display);font-weight:400;font-size:1.7rem;line-height:1.3;margin:0;text-wrap:balance}
+h1 small{display:block;font-family:var(--body);font-size:.85rem;font-weight:500;color:var(--sub);letter-spacing:.04em}
+.sib{font-size:.85rem;margin-top:4px}
+.num{font-variant-numeric:tabular-nums}
+/* がんばり帯 */
+.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:14px}
+.st{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:8px 10px;min-width:0}
+.st b{display:block;font-size:.7rem;color:var(--sub);letter-spacing:.06em;font-weight:700}
+.st .v{font-family:var(--display);font-size:1.35rem;line-height:1.2;font-variant-numeric:tabular-nums;white-space:nowrap}
+.st .v small{font-family:var(--body);font-size:.75rem;font-weight:700;margin-left:2px}
+.st.fire .v{color:var(--fire)}
+.st .flame{width:18px;height:18px;vertical-align:-2px;margin-right:2px}
+.st .sub2{font-size:.72rem;color:var(--sub);line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mbar{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin-top:4px}
+.mbar i{display:block;height:100%;background:var(--accent);transition:width .4s}
+.mbar.done i{background:var(--ok)}
+@media (max-width:520px){.strip{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.lvl{display:flex;align-items:center;gap:10px;margin-top:8px;font-size:.85rem;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:8px 12px}
+.lvl .badge{font-family:var(--display);font-size:.95rem;color:var(--gold);white-space:nowrap}
+.lvl .mbar{flex:1;margin:0}
+.lvl .mbar i{background:var(--gold)}
+.lvl span:last-child{color:var(--sub);font-size:.78rem;white-space:nowrap}
+.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);display:flex;gap:6px;padding-block:12px;margin-top:6px;border-bottom:1px solid var(--line)}
+.tabs button{flex:1;font:inherit;font-weight:700;padding:10px 6px;border-radius:10px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer;font-size:.95rem}
+.tabs button[aria-selected="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,label:focus-within,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.tool{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:16px 0 4px;font-size:.88rem;color:var(--sub)}
+.chip{font:inherit;font-size:.85rem;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer}
+.chip.on{background:var(--red);border-color:var(--red);color:#fff}
+.toc{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.toc a{font-size:.8rem;text-decoration:none;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--c);border-radius:8px;padding:3px 10px}
+section.reg{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 18px 14px;margin-top:14px;border-top:6px solid var(--c);scroll-margin-top:72px}
+section.reg h3{font-family:var(--display);font-weight:400;font-size:1.3rem;margin:0 0 2px;color:var(--c)}
+.src{font-size:.78rem;color:var(--sub);letter-spacing:.04em}
+section.reg h4{font-size:.95rem;margin:16px 0 4px;padding-left:8px;border-left:3px solid var(--c)}
+section.reg ul{margin:0;padding-left:1.2em}
+section.reg li{margin:3px 0}
+.y{font-weight:700;font-variant-numeric:tabular-nums}
+.k{font-weight:700;color:var(--red);background:linear-gradient(transparent 62%,var(--mark) 62%);border-radius:2px;cursor:default}
+body.sheet .k{color:transparent;background:var(--red);opacity:.85;cursor:pointer;user-select:none}
+body.sheet .k.show{color:var(--red);background:linear-gradient(transparent 62%,var(--mark) 62%);opacity:1}
+.why{background:var(--bg);border-radius:10px;padding:10px 12px;margin-top:12px;font-size:.9rem}
+.why b{display:block;font-size:.78rem;letter-spacing:.06em;color:var(--sub)}
+.tbl{overflow-x:auto;margin-top:8px}
+table{border-collapse:collapse;font-size:.9rem;min-width:100%}
+th,td{border-bottom:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
+th{font-size:.78rem;color:var(--sub);font-weight:700;letter-spacing:.04em;white-space:nowrap}
+td:first-child{white-space:nowrap;color:var(--sub);font-size:.82rem}
+details.tlbox summary{cursor:pointer;font-weight:700;list-style:none}
+details.tlbox summary::-webkit-details-marker{display:none}
+details.tlbox summary::after{content:"▼ ひらく";font-size:.75rem;color:var(--sub);margin-left:8px;font-weight:500}
+details.tlbox[open] summary::after{content:"▲ とじる"}
+.tl{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:2px}
+.tl label{display:grid;grid-template-columns:1.2em 5.6em 1fr;gap:8px;align-items:baseline;padding:5px 8px;border-radius:8px;cursor:pointer;border-left:4px solid var(--c)}
+.tl label:hover{background:var(--bg)}
+.tl input{accent-color:var(--c);margin:0}
+.tl .y{font-weight:700;font-variant-numeric:tabular-nums;font-size:.9rem}
+.tl label:has(input:checked){color:var(--sub)}
+.tl label:has(input:checked) .e{text-decoration:line-through}
+body.sheet .tl .y{color:transparent;background:var(--red);border-radius:3px;opacity:.85}
+body.sheet .tl label:hover .y{color:var(--ink);background:none;opacity:1}
+.note{font-size:.82rem;color:var(--sub);margin-top:22px}
+/* quiz */
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px;margin-top:16px}
+.panel h3{margin:0 0 6px;font-size:1rem}
+.opts{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.opt{display:inline-flex;gap:6px;align-items:center;padding:8px 12px;border:1px solid var(--line);border-radius:10px;cursor:pointer;font-size:.92rem}
+.opt input{accent-color:var(--accent);margin:0}
+.opt:has(input:checked){border-color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,transparent)}
+.btn{font:inherit;font-weight:700;padding:11px 18px;border-radius:10px;border:0;background:var(--accent);color:var(--accent-ink);cursor:pointer}
+.btn.ghost{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+.btn:disabled{opacity:.4;cursor:default}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.prog{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin-bottom:12px}
+.prog i{display:block;height:100%;background:var(--accent);transition:width .3s}
+.meta{display:flex;justify-content:space-between;gap:8px;font-size:.8rem;color:var(--sub);margin-bottom:8px;flex-wrap:wrap}
+.combo{color:var(--fire);font-weight:700}
+.tag{display:inline-block;font-size:.75rem;font-weight:700;color:#fff;background:var(--c);padding:1px 8px;border-radius:999px}
+.qtext{font-size:1.1rem;font-weight:500;margin:6px 0 14px}
+.choices{display:grid;gap:8px}
+.choices button{font:inherit;text-align:left;padding:11px 14px;border-radius:10px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer;display:flex;gap:10px}
+.choices button b{color:var(--sub)}
+.choices button.right{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 15%,transparent)}
+.choices button.wrong{border-color:var(--red);background:color-mix(in srgb,var(--red) 12%,transparent)}
+#fillIn,#expIn{font:inherit;width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+#expIn{min-height:96px;resize:vertical}
+.fb{margin-top:14px;padding:12px 14px;border-radius:10px;background:var(--bg);font-size:.93rem}
+.fb .v{font-weight:700;font-size:1rem}
+.fb .v.ok{color:var(--ok)} .fb .v.ng{color:var(--red)}
+.xp{font-size:.8rem;color:var(--gold);font-weight:700;margin-left:6px}
+.kw{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.kw span{font-size:.8rem;padding:2px 8px;border-radius:6px;background:var(--mark);font-weight:700}
+.score{font-family:var(--display);font-size:3rem;line-height:1;font-variant-numeric:tabular-nums}
+.res{display:grid;gap:6px;margin:14px 0;font-size:.9rem}
+.res div{display:grid;grid-template-columns:10em 1fr 3.5em;gap:8px;align-items:center}
+.res .t{height:8px;background:var(--line);border-radius:4px;overflow:hidden}
+.res .t i{display:block;height:100%;background:var(--c)}
+.res span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+/* 記録 */
+.rec{display:grid;gap:14px;margin-top:16px}
+.rec .panel{margin-top:0}
+.big{display:flex;align-items:center;gap:12px}
+.big>div:last-child{min-width:0}
+.big .n{font-family:var(--display);font-size:3.2rem;line-height:1;color:var(--fire);font-variant-numeric:tabular-nums}
+.big .flame{width:44px;height:44px}
+.big p{margin:0;font-size:.9rem;color:var(--sub)}
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-top:12px}
+.kv div{background:var(--bg);border-radius:10px;padding:8px 10px}
+.kv b{display:block;font-size:.72rem;color:var(--sub)}
+.kv span{font-family:var(--display);font-size:1.2rem;font-variant-numeric:tabular-nums}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin-top:8px;max-width:420px}
+.cal .h{font-size:.7rem;color:var(--sub);text-align:center}
+.cal .d{aspect-ratio:1;border-radius:6px;background:var(--line);font-size:.65rem;display:flex;align-items:flex-end;justify-content:flex-end;padding:2px 4px;color:var(--sub);max-width:100%}
+.cal .d.l1{background:color-mix(in srgb,var(--ok) 30%,var(--line))}
+.cal .d.l2{background:color-mix(in srgb,var(--ok) 55%,var(--line));color:var(--ink)}
+.cal .d.l3{background:color-mix(in srgb,var(--ok) 80%,var(--line));color:#fff}
+.cal .d.l4{background:var(--ok);color:#fff}
+.cal .d.today{outline:2px solid var(--accent);outline-offset:1px}
+.cal .d.fut{background:transparent;border:1px dashed var(--line)}
+.legend2{display:flex;gap:4px;align-items:center;font-size:.72rem;color:var(--sub);margin-top:6px}
+.legend2 i{width:12px;height:12px;border-radius:3px;display:inline-block;background:var(--line)}
+.mast{display:grid;gap:8px;margin-top:8px}
+.mast>div{display:grid;grid-template-columns:minmax(0,1fr) 3em auto;gap:2px 8px;align-items:center;font-size:.88rem}
+.mast>div>span:first-child{grid-column:1/-1;font-weight:700}
+.mast .mbar{margin:0;height:8px}
+.mast .mbar i{background:var(--c)}
+.mast span.p{text-align:right;font-variant-numeric:tabular-nums;font-size:.82rem;color:var(--sub)}
+.mast button{font:inherit;font-size:.75rem;padding:3px 8px;border-radius:6px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer}
+.badges{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin-top:8px}
+.bd{border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:.82rem;line-height:1.4;color:var(--sub);background:var(--bg)}
+.bd b{display:block;font-size:.88rem;color:var(--sub)}
+.bd.got{border-color:var(--gold);background:color-mix(in srgb,var(--gold) 12%,var(--paper));color:var(--ink)}
+.bd.got b{color:var(--gold)}
+.setrow{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:.9rem;margin-top:8px}
+.setrow input,.setrow select{font:inherit;padding:6px 8px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%) translateY(20px);opacity:0;background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:12px;font-weight:700;z-index:20;transition:.3s;max-width:calc(100% - 32px);text-align:center;pointer-events:none}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:19}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media (max-width:480px){h1{font-size:1.4rem}.res div{grid-template-columns:7.5em 1fr 3em}}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="flame" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2c1 3.5-1.6 5.2-1.6 8 0 1.3.8 2.3 1.9 2.3 1.6 0 2.1-1.6 1.6-3.6 2.6 1.6 4.1 4.3 4.1 7.1A6 6 0 0 1 12 22a6 6 0 0 1-6-6.2c0-3 1.6-5 3.1-6.8C10.6 7.1 12 5.4 12 2z"/></symbol></defs></svg>
+
+<div class="wrap">
+  <header>
+    <h1><small>2026年度 12月考査</small>中1歴史 まとめ＆問題</h1>
+    <div class="sib"><a href="https://k2me14.github.io/test-2026-10/">科目えらびにもどる</a></div>
+    <div class="strip" aria-label="がんばり記録">
+      <div class="st fire"><b>連続</b><div class="v"><svg class="flame"><use href="#flame"/></svg><span id="sStreak" class="num">0</span><small>日</small></div><div class="sub2" id="sStreakSub">今日やってスタート</div></div>
+      <div class="st"><b>今日の勉強時間</b><div class="v"><span id="sTime" class="num">0</span><small>分</small></div><div class="sub2" id="sTimeSub">ページを開いている間カウント</div></div>
+      <div class="st"><b>今日の目標</b><div class="v"><span id="sGoal" class="num">0/20</span><small>問</small></div><div class="mbar" id="sGoalBar"><i style="width:0%"></i></div></div>
+      <div class="st"><b>テストまで</b><div class="v" id="sDays">―</div><div class="sub2" id="sDaysSub">「記録」タブで日付を設定</div></div>
+    </div>
+    <div class="lvl"><span class="badge" id="lvName">縄文のムラ人</span><div class="mbar"><i id="lvBar" style="width:0%"></i></div><span id="lvNext">次まで 100XP</span></div>
+  </header>
+
+  <nav class="tabs" role="tablist">
+    <button role="tab" id="tab-sum" aria-selected="true" aria-controls="pane-sum">まとめ</button>
+    <button role="tab" id="tab-quiz" aria-selected="false" aria-controls="pane-quiz">問題</button>
+    <button role="tab" id="tab-rec" aria-selected="false" aria-controls="pane-rec">記録</button>
+  </nav>
+
+  <!-- ===================== まとめ ===================== -->
+  <div id="pane-sum" role="tabpanel">
+    <div class="tool">
+      <button class="chip" id="sheetBtn" type="button">赤シートモード</button>
+      <span>オンにするとプリントの空欄の語と年号が隠れます。タップでめくれます。</span>
+    </div>
+    <div class="toc" id="toc"></div>
+
+    <section class="reg" style="--c:var(--accent);margin-top:18px">
+      <details class="tlbox" id="tlbox">
+        <summary>年表チェック</summary>
+        <div style="font-size:.88rem;color:var(--sub);margin-top:4px">覚えたらチェック。「古い順に並べる」問題によく出ます。</div>
+        <ul class="tl" id="timeline"></ul>
+      </details>
+    </section>
+
+    <!-- No.1 -->
+    <section class="reg" id="s-jo" style="--c:var(--jo)">
+      <h3>旧石器時代と縄文時代</h3>
+      <div class="src">プリントNo.1 ／ 教科書p.28〜30</div>
+      <h4>旧石器時代（約4万年前〜）</h4>
+      <ul>
+        <li>旧石器（＝<span class="k">打製石器</span>）を使い、狩猟や採集を行う時代。</li>
+        <li>約4万年前に<span class="k">新人</span>が日本列島に移住（人類のふるさとはアフリカ）。</li>
+        <li>Q. どうやって来た？ → この時期は<span class="k">氷河時代</span>。大量の水が氷になり海水が減少 → <span class="k">海峡</span>（陸と陸の間のせまい海）をわたって大型動物が移動 → 人間も動物を追って日本列島へ。</li>
+        <li><span class="k">狩猟</span>生活。北方の<span class="k">マンモス</span>・ヘラジカ、南方の<span class="k">ナウマンゾウ</span>・オオツノジカ。参考：<span class="k">野尻湖</span>遺跡（長野県）でナウマンゾウの牙などが出土。</li>
+        <li><span class="k">相沢忠洋</span>が関東ローム層から打製石器を発見 ＝ <span class="k">岩宿</span>遺跡（群馬県、1946年）。</li>
+      </ul>
+      <h4>縄文時代（約1万5000年前〜）</h4>
+      <ul>
+        <li>約1万年前に気候が<span class="k">温暖</span>化し海面が上昇 ＝ 日本列島の形成 → 環境の変化 → 食生活・道具・住まいも変化。</li>
+        <li>気温の急上昇と乱獲で大型動物が絶滅 → 動きのすばやい<span class="k">イノシシ</span>・<span class="k">ニホンシカ</span>（中型動物）→ 狩りに<span class="k">弓矢</span>を使用。</li>
+        <li>植物も豊富 → ドングリ・クリを採取。あく抜きや煮炊きに<span class="k">縄文土器</span>（縄目の文様の土器）を使用。</li>
+        <li>食料が豊富で<span class="k">季節</span>によって変化 → <span class="k">定住</span>生活が始まる ＝ <span class="k">竪穴住居</span>（地面を掘り下げて床とし、草・木の枝・土で屋根をかける）。</li>
+        <li>食生活がわかった理由：<span class="k">貝塚</span>（貝殻など生活に使ったものが積もった跡）の発掘。</li>
+        <li>道具：弓矢・縄文土器のほか<span class="k">磨製石器</span>が登場 ＝ <span class="k">新石器</span>時代。漁労には<span class="k">骨角器</span>。</li>
+        <li>竪穴住居が集まった集落で集団生活。例：青森県<span class="k">三内丸山</span>遺跡（いちばん大きい）。</li>
+        <li><span class="k">土偶</span>：女性の姿をまねた土の人形。子どもを産む女性の力にあやかり、病気の回復や生命力を祈った（こわれた状態で発見される）。</li>
+        <li>縄文人がおそれたもの：<span class="k">自然の脅威</span> → 自然には不思議な力が宿ると信じた（＝<span class="k">アニミズム</span>）。<span class="k">抜歯</span>の風習もあった。</li>
+      </ul>
+      <div class="tbl"><table>
+        <thead><tr><th></th><th>旧石器時代</th><th>縄文時代</th></tr></thead>
+        <tbody>
+          <tr><td>気候</td><td><span class="k">寒冷</span>（氷河時代）</td><td><span class="k">温暖</span></td></tr>
+          <tr><td>生活</td><td>大型動物（マンモスなど）の狩猟</td><td>中型動物（イノシシ・シカなど）の狩猟、採集、漁労</td></tr>
+          <tr><td>道具</td><td><span class="k">打製石器</span>（槍の先）</td><td><span class="k">磨製石器</span>、弓矢、縄文土器、骨角器</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+
+    <!-- No.2 -->
+    <section class="reg" id="s-ya" style="--c:var(--ya)">
+      <h3>稲作の広まりと弥生時代</h3>
+      <div class="src">プリントNo.2 ／ 教科書p.30〜31</div>
+      <ul>
+        <li>縄文時代の後期、乱獲でイノシシ・シカが<span class="k">減少</span>、寒冷化で木の実が<span class="k">減少</span> → 人口が減少。</li>
+        <li>縄文時代の末ごろ、大陸から<span class="k">稲作</span>が伝わる → 食べ物を<span class="k">採る</span>時代（採取）から<span class="k">作る</span>時代（生産）へ。</li>
+        <li>伝わったルート：中国の<span class="k">長江</span>流域や朝鮮半島南部から、<span class="k">渡来人</span>によって九州北部へ。</li>
+      </ul>
+      <h4>弥生時代（紀元前4世紀ごろ〜3世紀）</h4>
+      <ul>
+        <li>稲作：木のくわ・すきで田を耕す。<span class="k">石包丁</span>で稲の穂をつみとり、<span class="k">高床倉庫</span>に貯蔵。</li>
+        <li>金属器（<span class="k">青銅器</span>・<span class="k">鉄器</span>）も伝来。青銅器（銅鏡・銅剣・銅矛・<span class="k">銅鐸</span>）は祭りや指導者の地位を示す。例：<span class="k">荒神谷</span>遺跡（島根県）で銅剣358本・銅鐸6点・銅矛16本。</li>
+        <li>鉄器は開墾（新しく田畑にすること）や土木工事用のくわ、斧の刃先に使用（＝実用的）。</li>
+        <li>土器も実用的でかざりの少ないものに（＝<span class="k">弥生土器</span>）。</li>
+      </ul>
+      <h4>争いの始まり</h4>
+      <ul>
+        <li>稲作の広まり → 人口増加 → 指導者の誕生 → 土地や水、作物をめぐってムラ同士で争い。</li>
+        <li>例：佐賀県<span class="k">吉野ヶ里</span>遺跡。集落のまわりに堀をめぐらせた<span class="k">環濠集落</span>、<span class="k">物見やぐら</span>（見張り台）。</li>
+        <li>力の強いムラが弱いムラを従え、政治的なまとまりをもつ<span class="k">クニ</span>が各地に生まれる。</li>
+        <li>弥生時代の矢の先が大きく重いのは、争いで<span class="k">一発でしとめる</span>殺傷能力が必要だったから。</li>
+        <li>争いに有利になるため味方が必要 → 中国に貢ぎ物をもっていく（＝<span class="k">朝貢</span>）。</li>
+      </ul>
+      <h4>中国の歴史書に書かれた日本（＝<span class="k">倭</span>）</h4>
+      <div class="tbl"><table>
+        <thead><tr><th>歴史書</th><th>書かれていること</th></tr></thead>
+        <tbody>
+          <tr><td>『<span class="k">漢書</span>』地理志</td><td>紀元前1世紀ごろ、倭人の社会は<span class="k">百</span>余国に分かれ、定期的に楽浪郡に使者を送った。</td></tr>
+          <tr><td>『<span class="k">後漢書</span>』東夷伝</td><td><span class="y">57年</span> 倭の<span class="k">奴国</span>の王が後漢の都洛陽に使い → 光武帝から金印（「<span class="k">漢委奴国王</span>」）。<span class="y">107年</span> 別の倭国の王が<span class="k">生口</span>（奴隷）160人を献上。</td></tr>
+          <tr><td>『<span class="k">魏志</span>』倭人伝</td><td>2世紀後半、倭国で大きな争乱 → 諸国が共同して<span class="k">邪馬台国</span>の<span class="k">卑弥呼</span>を女王に → 争乱がおさまる。邪馬台国は約30の小国を従えた。卑弥呼は魏に使いを送り、金印（「<span class="k">親魏倭王</span>」）と銅鏡100枚を受け取る。王から奴隷までの身分、税、市もあった。邪馬台国の場所は<span class="k">近畿説</span>と<span class="k">九州説</span>。</td></tr>
+        </tbody>
+      </table></div>
+      <div class="why"><b>説明問題の型</b>
+        日本のようすを知るのに中国の文献が必要なのは、日本にはまだ<span class="k">文字</span>がなかったから。<br>
+        「親魏倭王」の待遇がよいのは、魏が邪馬台国と協力して、対立する<span class="k">呉</span>をはさみうちにしようとしたから。</div>
+    </section>
+
+    <!-- No.3 -->
+    <section class="reg" id="s-ko" style="--c:var(--ko)">
+      <h3>ヤマト王権と渡来人</h3>
+      <div class="src">プリントNo.3 ／ 教科書p.32〜33</div>
+      <h4>古墳時代（3世紀後半〜7世紀）</h4>
+      <ul>
+        <li>弥生時代から身分のある社会 → 有力者の墓（＝<span class="k">古墳</span>）が出現。</li>
+        <li>3世紀後半〜4世紀：大規模な<span class="k">前方後円墳</span>が西日本を中心に出現。特に<span class="k">大和</span>（現在の奈良県）→ この地域に強い権力をもつ王がいた。</li>
+        <li>大和に多い理由：<span class="k">山</span>に囲まれ外敵に攻められにくく、生活も安定 → 人口が集中。</li>
+        <li>王たちがつくった政権を<span class="k">ヤマト王権</span>という。支配者は<span class="k">大王</span>（中国では倭王）。</li>
+        <li>5世紀：古墳の巨大化・全国化 ＝ ヤマト王権の広がり。最大の古墳は<span class="k">大仙古墳</span>（大阪府堺市、仁徳天皇陵古墳か？）。</li>
+        <li>古墳の持ち主を知る方法：① 古墳の中の<span class="k">副葬品</span>。銅鏡や玉など<span class="k">まじない</span>の道具 → まじないで治めた指導者。武具や馬具など<span class="k">戦い</span>の道具 → 戦いや力で治めた指導者。② 古墳の上の<span class="k">埴輪</span>。</li>
+        <li><span class="k">ワカタケル大王</span>の名がある鉄剣・鉄刀：埼玉県<span class="k">稲荷山</span>古墳の鉄剣、熊本県<span class="k">江田船山</span>古墳の鉄刀 → 九州から関東までヤマト王権が広がった。</li>
+        <li>6世紀：<span class="k">豪族</span>（地方の実力者）も古墳をつくる ＝ 古墳の小型化。</li>
+        <li>大王は豪族を<span class="k">氏</span>という集団にまとめ、<span class="k">姓</span>（かばね）という称号でランク付けした（<span class="k">氏姓制度</span>）。</li>
+        <li>民衆：カマドのある竪穴住居。鉄の刃先をつけたくわ・すき、鉄製のかま → 生産力が高まる。</li>
+      </ul>
+      <h4>中国・朝鮮半島との交流</h4>
+      <ul>
+        <li>背景：中国・朝鮮半島で国が分裂し、統一を目指して戦う → 他国より有利になるよう倭と交流（同盟、渡来人）。</li>
+        <li>中国：三国時代のあと<span class="k">晋</span>が統一 → 異民族（<span class="k">匈奴</span>など）の侵入で南北朝時代へ。</li>
+        <li>朝鮮半島（4世紀）：北部に<span class="k">高句麗</span>、南西に<span class="k">百済</span>、南東に<span class="k">新羅</span>、その間に<span class="k">伽耶</span>（加羅）諸国（『日本書紀』では任那）。</li>
+        <li>ヤマト王権は伽耶諸国と親密 → 伽耶には<span class="k">鉄</span>資源が豊富だったから。</li>
+        <li>南に進出する<span class="k">高句麗</span>と対立 → 高句麗に対抗するため<span class="k">百済</span>が倭に接近。<span class="k">好太王碑</span>（広開土王碑）に倭と高句麗の争い（4世紀末）。</li>
+        <li>5世紀：高句麗に敗れた倭は、朝鮮半島南部で立場を有利にしようと<span class="k">倭の五王</span>（讃・珍・済・興・<span class="k">武</span>）が中国の南朝に使い。武＝ワカタケル大王（雄略天皇）。</li>
+        <li>協力関係：ヤマト王権と<span class="k">百済</span> ⇔ 高句麗と<span class="k">新羅</span>。</li>
+        <li><span class="k">渡来人</span>が伝えたもの：<span class="k">須恵器</span>（高温で焼いたかたい土器）、絹織物、金属加工、土木、<span class="k">漢字</span>、儒教、<span class="k">仏教</span>（百済から）。</li>
+        <li>6世紀：伽耶諸国をねらう新羅と戦うため豪族に協力を頼む → 九州北部（福岡県）の豪族<span class="k">磐井</span>が新羅と結び反乱（＝<span class="k">磐井の乱</span>）→ ヤマト王権が制圧。新羅は伽耶諸国を併合し、力が強くなる。</li>
+      </ul>
+    </section>
+
+    <!-- No.4 -->
+    <section class="reg" id="s-as" style="--c:var(--as)">
+      <h3>飛鳥時代と大化の改新</h3>
+      <div class="src">プリントNo.4 ／ 教科書p.38〜40</div>
+      <h4>飛鳥時代（592〜710）</h4>
+      <ul>
+        <li>政治の中心が奈良盆地南部の飛鳥地方にあった時代。</li>
+        <li>6世紀：朝鮮半島での外交失敗 → 豪族の台頭。<span class="k">物部氏</span>と<span class="k">蘇我氏</span>が仏教をめぐって対立。</li>
+        <li>伝統を重んじる物部氏（仏教<span class="k">反対</span>派）VS 渡来人と結んだ蘇我氏（仏教<span class="k">賛成</span>派）→ 蘇我<span class="k">馬子</span>が物部<span class="k">守屋</span>を滅ぼす。</li>
+        <li>馬子は大王に<span class="k">推古</span>（初の女帝）を推す。理由：国内は豪族同士の争いで<span class="k">混乱</span>していたので、<span class="k">弥生</span>時代（卑弥呼）のように、あえて女性を立てた。</li>
+        <li>政治の中心：推古の甥の<span class="k">厩戸皇子</span>（聖徳太子）と蘇我馬子。</li>
+        <li>目標：国内の争いをおさめ国を強くする（＝<span class="k">中央集権国家</span>）。背景は中国で<span class="k">隋</span>が建国されたこと。<span class="k">仏教</span>を中心に国のしくみを整える。</li>
+        <li><span class="y">603年</span> <span class="k">冠位十二階</span>：家柄にとらわれず能力のある者を役人に。</li>
+        <li><span class="y">604年</span> <span class="k">十七条の憲法</span>：役人の心構えを示す。</li>
+        <li><span class="k">遣隋使</span>：<span class="k">小野妹子</span>など（留学生・留学僧も）→ 中国の新しい制度や文化を直接学ぶ。</li>
+        <li>国書「日<span class="k">出づる</span>ところの天子、書を日<span class="k">没する</span>ところの天子にいたす」→ 隋の<span class="k">煬帝</span>は激怒。理由：「<span class="k">天子</span>」（世界に一人しかいない存在）の語 → 隋と倭が<span class="k">対等</span>な外交をするという意味になるから。</li>
+        <li>隋は618年に滅亡 → <span class="k">唐</span>（618〜907）が中国を支配。</li>
+      </ul>
+      <h4>大化の改新</h4>
+      <ul>
+        <li>大王を中心に、唐に対抗できる中央集権国家を目指す改革。</li>
+        <li>厩戸皇子の死後、<span class="k">蘇我入鹿</span>（馬子の孫）が独裁的な政治。唐は高句麗に出兵 → 日本は大王の力を強くする必要。</li>
+        <li><span class="y">645年</span> <span class="k">乙巳の変</span>：<span class="k">中大兄皇子</span>と<span class="k">中臣鎌足</span>が蘇我入鹿を倒し政権をにぎる → <span class="k">難波宮</span>（大阪府）に都を移す。ここから<span class="k">大化の改新</span>。</li>
+        <li><span class="y">646年</span> <span class="k">改新の詔</span>（詔＝天皇の命令）：豪族の私有地・私有民を廃止し<span class="k">公地公民</span>に。戸籍をつくり人々に田をわける。新しい税を定める。</li>
+      </ul>
+      <h4>律令国家への歩み</h4>
+      <ul>
+        <li><span class="y">663年</span> <span class="k">白村江の戦い</span>：唐と新羅が<span class="k">百済</span>を滅ぼす → 中大兄皇子は百済復興のため大軍を送るが、唐・新羅の連合軍に大敗。</li>
+        <li>対策：九州北部に<span class="k">防人</span>（防衛の兵士）、博多湾に<span class="k">水城</span>（堤防）、九州北部や瀬戸内に朝鮮式山城、近江（滋賀県）の<span class="k">大津宮</span>に遷都。</li>
+        <li>大津宮に移した理由：難波宮は<span class="k">海</span>沿い、大津宮は<span class="k">内陸</span> → 唐・新羅の攻撃を警戒し、交通のよい内陸へ。</li>
+        <li><span class="y">668年</span> 中大兄皇子が<span class="k">天智天皇</span>として即位。<span class="y">670年</span> 初の全国的な戸籍<span class="k">庚午年籍</span>を作成 → <span class="k">税</span>や<span class="k">兵役</span>を負担させるため。</li>
+      </ul>
+    </section>
+
+    <!-- No.5 -->
+    <section class="reg" id="s-na" style="--c:var(--na)">
+      <h3>奈良の都と人々のくらし</h3>
+      <div class="src">プリントNo.5 ／ 教科書p.44〜47</div>
+      <h4>律令国家の成立</h4>
+      <ul>
+        <li>天智天皇の弟<span class="k">大海人皇子</span>と、息子<span class="k">大友皇子</span>が対立。</li>
+        <li><span class="y">672年</span> <span class="k">壬申の乱</span>：天智の跡継ぎ争い → 弟が勝利し<span class="k">天武天皇</span>に。律令国家（中国にならった中央集権国家）を目指す。</li>
+        <li>天武天皇と皇后の<span class="k">持統天皇</span>の時期に進む（キーワード：中国を意識）。中国式の都<span class="k">藤原京</span>（持統天皇の時に完成）、大王ではなく<span class="k">天皇</span>の号、国史（国の歴史）の編纂を命令。</li>
+        <li><span class="y">701年</span> <span class="k">大宝律令</span>完成 ＝ 律令国家の成立（文武天皇の時期）。このころから「<span class="k">日本</span>」という国号も使われる。</li>
+      </ul>
+      <h4>奈良時代（710年〜8世紀後半）</h4>
+      <ul>
+        <li><span class="y">710年</span> <span class="k">平城京</span>に遷都。唐の都<span class="k">長安</span>を手本。都には<span class="k">東市</span>・<span class="k">西市</span>が開かれ各地の産物を取引。</li>
+        <li>中央：<span class="k">二官八省</span>。<span class="k">太政官</span>（政治）と<span class="k">神祇官</span>（神をまつる）。太政官の下に八省。</li>
+        <li>地方：全国を国・郡に分け、国に<span class="k">国司</span>（都の貴族）、郡に<span class="k">郡司</span>（地元の豪族）。九州北部に<span class="k">大宰府</span>（外交・防衛・九州の統轄）。</li>
+      </ul>
+      <h4>律令国家の制度と税</h4>
+      <ul>
+        <li><span class="k">戸籍</span>を6年ごとに作成 → <span class="k">班田収授</span>の制度：6歳以上の男女に<span class="k">口分田</span>を割り当てる。死後は国に返す（<span class="k">公地公民</span>だから）。</li>
+      </ul>
+      <div class="tbl"><table>
+        <thead><tr><th>税</th><th>内容</th></tr></thead>
+        <tbody>
+          <tr><td><span class="k">租</span></td><td>収穫量の約3%の稲（土地にかかる）</td></tr>
+          <tr><td><span class="k">調</span></td><td>成年男子：地方の特産物（絹・麻の布、魚・貝・海藻など）</td></tr>
+          <tr><td><span class="k">庸</span></td><td>成年男子：労役（労働）のかわりの麻布</td></tr>
+          <tr><td><span class="k">兵役</span></td><td>兵士として働く。都を警備する衛士、九州沿岸を警備する<span class="k">防人</span></td></tr>
+          <tr><td>雑徭</td><td>国司のもとで働く</td></tr>
+        </tbody>
+      </table></div>
+      <ul style="margin-top:8px">
+        <li>調・庸は納税者が都まで運ぶ（＝<span class="k">運脚</span>）。品物には荷札の<span class="k">木簡</span>。食料や武器は各自で用意。</li>
+        <li>重い負担 → 農地を捨てて<span class="k">逃亡</span>、許しなく僧になる（僧は税を払わなくてよい）→ 納税者が減り農地が荒れる → 税収が<span class="k">減少</span>。</li>
+        <li><span class="y">723年</span> <span class="k">三世一身法</span>：新しく開墾したら<span class="k">3代</span>、もとの荒れ地を開墾したら<span class="k">本人一代</span>の私有を認める。問題点：期限が来ると<span class="k">国</span>に返す → 開墾の意欲が低下。</li>
+        <li><span class="k">天然痘</span>の流行 → 人口減少 → 税収減少。</li>
+      </ul>
+      <h4>聖武天皇の政治</h4>
+      <ul>
+        <li>仏教の力で国を守る（＝<span class="k">鎮護国家</span>）考え。</li>
+        <li><span class="y">741年</span> 国ごとに<span class="k">国分寺</span>・国分尼寺。<span class="y">743年</span> <span class="k">東大寺</span>の大仏をつくる（協力した僧：<span class="k">行基</span>）。</li>
+        <li><span class="y">743年</span> <span class="k">墾田永年私財法</span>：新たに開墾した土地の私有を永久に認める → 貴族や寺社を中心に<span class="k">初期荘園</span>が登場。貧富の差は広がるが経済は発展。</li>
+        <li>唐にならって貨幣：<span class="k">富本銭</span>（日本初の貨幣）、<span class="k">和同開珎</span>（<span class="y">708年</span>）。</li>
+      </ul>
+    </section>
+
+    <!-- No.6 -->
+    <section class="reg" id="s-he" style="--c:var(--he)">
+      <h3>平安京と摂関政治</h3>
+      <div class="src">プリントNo.6 ／ 教科書p.52〜54</div>
+      <h4>桓武天皇の政治</h4>
+      <ul>
+        <li>奈良時代後半は仏教が国を守るという考えが強く、<span class="k">僧侶</span>が政治に口を出した。</li>
+        <li><span class="k">桓武天皇</span>は寺院を奈良に残したまま、山城国（京都府）の<span class="k">長岡京</span>へ → <span class="y">794年</span> <span class="k">平安京</span>へ遷都 ＝ 平安時代の始まり。</li>
+        <li>課題：税負担の重さで律令政治がおとろえる → 天皇の力の強化をめざす。① 税や労役の負担を軽くし、国司の不正を取りしまる。② 東北まで支配を拡大。</li>
+        <li>奈良時代に<span class="k">多賀城</span>（宮城県）や秋田城 → <span class="k">蝦夷</span>の抵抗 → 平安時代に<span class="k">坂上田村麻呂</span>を<span class="k">征夷大将軍</span>にして反乱をしずめる。</li>
+      </ul>
+      <h4>新しい仏教（9世紀）</h4>
+      <ul>
+        <li>二人とも遣唐使とともに唐で<span class="k">密教</span>（祈とうを重視）を学び、都から離れた山に寺を建てる。</li>
+        <li><span class="k">最澄</span>（伝教大師）：<span class="k">比叡山</span>に<span class="k">延暦寺</span>、<span class="k">天台宗</span>。</li>
+        <li><span class="k">空海</span>（弘法大師）：<span class="k">高野山</span>（和歌山県）に<span class="k">金剛峯寺</span>、<span class="k">真言宗</span>。</li>
+        <li>仏教は柔軟 → 「日本の神は実は仏の仮の姿」（＝<span class="k">本地垂迹説</span>）。例：大日如来＝天照大神。</li>
+      </ul>
+      <h4>浄土信仰（10〜11世紀）</h4>
+      <ul>
+        <li>疫病や地震・災害 → 社会の乱れ、人々の不安。<span class="k">末法</span>（仏の教えが伝わらない乱れた時代）の考え。末法は<span class="y">1052年</span>から始まるとされた。</li>
+        <li>阿弥陀仏にすがり極楽浄土に生まれ変わることを祈る<span class="k">浄土信仰</span>。「<span class="k">南無阿弥陀仏</span>」と念仏を唱える。</li>
+        <li><span class="k">平等院鳳凰堂</span>（京都府）：極楽浄土を表すため<span class="k">藤原頼通</span>が建立。阿弥陀如来像は<span class="k">定朝</span>の寄木造。</li>
+        <li>貴族が浄土信仰を信じた理由：仏教的によくない恋愛（愛欲）に力を入れていたため、浄土信仰で救われようとした。</li>
+      </ul>
+      <h4>摂関政治（9世紀中ごろ〜11世紀中ごろ）</h4>
+      <ul>
+        <li>藤原氏は他の貴族をしりぞけ、<span class="k">天皇</span>との結びつきを強める。方法：娘を<span class="k">天皇のきさき</span>にし、生まれた子を天皇にする。</li>
+        <li>天皇が幼いときは<span class="k">摂政</span>、成長すると<span class="k">関白</span>として天皇にかわって政治 ＝ <span class="k">摂関政治</span>。</li>
+        <li>11世紀前半の<span class="k">藤原道長</span>と子の<span class="k">藤原頼通</span>のときに最も栄える。</li>
+      </ul>
+    </section>
+
+    <!-- No.7 -->
+    <section class="reg" id="s-bu" style="--c:var(--bu)">
+      <h3>武士の登場</h3>
+      <div class="src">プリントNo.7 ／ 教科書p.68〜69</div>
+      <ul>
+        <li>10〜11世紀：農民の逃亡 → 戸籍がつくれず班田収授もできない → 税収が<span class="k">減少</span>。対策として地方の政治を<span class="k">国司</span>にまかせる → 国司の力が<span class="k">増加</span> → 税を取りすぎる国司や、現地に行かず代理に任せる国司も。</li>
+      </ul>
+      <h4>武士のおこり</h4>
+      <ul>
+        <li>国司への反発から国司がおそわれたり税がうばわれたり → 朝廷は武装した中・下級貴族を派遣。そのまま地方にとどまる者も → 朝廷から武装を認められた<span class="k">武士</span>。貴族の子孫を中心に<span class="k">武士団</span>が形成。</li>
+        <li>10世紀中ごろ、武士の反乱（＝<span class="k">承平・天慶の乱</span>）。関東：<span class="k">平将門</span>の乱（新皇と名乗り国司や役所を襲撃）。瀬戸内海：<span class="k">藤原純友</span>の乱（海賊を率いて朝廷と対立）。</li>
+        <li>武士の反乱を武士がしずめる → 朝廷は武士を都に呼び仕えさせる。</li>
+        <li>都の武士：天皇の子孫の<span class="k">源氏</span>と<span class="k">平氏</span>。皇族や貴族に仕え<span class="k">侍</span>とよばれる。大きな武士団のリーダーを<span class="k">棟梁</span>という。</li>
+      </ul>
+      <h4>東北地方の発展</h4>
+      <ul>
+        <li>朝廷の力が弱まり、<span class="k">蝦夷</span>の力が強まる。岩手県に<span class="k">安倍氏</span>、秋田県に<span class="k">清原氏</span>。</li>
+        <li><span class="y">1051年</span> <span class="k">前九年合戦</span>：安倍氏の反乱を、<span class="k">源頼義</span>が関東武士と清原氏の協力で鎮圧 → 東北で清原氏の力が<span class="k">強く</span>なる。</li>
+        <li><span class="y">1083年</span> <span class="k">後三年合戦</span>：清原氏の内部争いに<span class="k">源義家</span>（頼義の子）が介入し鎮圧。介入した理由：東北には<span class="k">金</span>や<span class="k">馬</span>が多く、東北進出のチャンスがほしかったから。→ 源氏の勢力が東北まで広がる。</li>
+        <li>勝利した<span class="k">藤原清衡</span>（<span class="k">奥州藤原氏</span>）が独立国のような勢力に。金や馬の売買で富を蓄え、<span class="k">平泉</span>（岩手県）に京都の文化を取り入れ、<span class="k">中尊寺金色堂</span>（阿弥陀堂）を建てる。</li>
+      </ul>
+    </section>
+
+    <!-- No.8 -->
+    <section class="reg" id="s-in" style="--c:var(--in)">
+      <h3>院政と平氏政権</h3>
+      <div class="src">プリントNo.8 ／ 教科書p.70〜71</div>
+      <h4>荘園の広がり（11世紀）</h4>
+      <ul>
+        <li>有力農民は私有地（<span class="k">荘園</span>）をもつが、税負担あり。税を集めるのは<span class="k">国司</span>。</li>
+        <li>ねらい：税から逃れたい → 国司より上の立場の、税を払わなくてよい権利（＝<span class="k">不輸の権</span>）をもつ貴族や寺社に頼る。</li>
+        <li>手段：貴族や寺社に土地を<span class="k">寄進</span>（寄付）→ 自分は<span class="k">荘官</span>（管理する人）、貴族・寺社は<span class="k">荘園領主</span>（支配者）になる ＝ <span class="k">寄進地系荘園</span>。</li>
+        <li>貴族・寺社のメリット：<span class="k">年貢</span>の一部が得られる（たくさん収入がほしい）→ 貴族・寺社に土地が集中。</li>
+        <li>問題点：税が免除される荘園が増え、税収が<span class="k">減少</span> → <span class="k">後三条天皇</span>が荘園を調査 → 貴族・寺社の<span class="k">荘園</span>と国司が支配する<span class="k">公領</span>がはっきりする。</li>
+      </ul>
+      <h4>院政</h4>
+      <ul>
+        <li>11世紀後半、<span class="k">白河天皇</span>（後三条天皇の子）が位をゆずって<span class="k">上皇</span>になってからも政治を行う ＝ <span class="k">院政</span>（院＝上皇やその住まい）。</li>
+        <li>法や慣例にとらわれない政治。上皇の力は<span class="k">強い</span> → 多くの荘園が上皇に寄進される。</li>
+        <li>寺院は<span class="k">僧兵</span>を使って<span class="k">強訴</span>（力で訴えを通す）→ 院や貴族は武士（平氏や源氏）に都を警備させる → 武士の必要性が高まる。</li>
+      </ul>
+      <h4>平氏の政治</h4>
+      <ul>
+        <li>きっかけ：鳥羽上皇のあとの院政の実権争い。天皇家や藤原氏の争いに武士も動員。</li>
+        <li><span class="y">1156年</span> <span class="k">保元の乱</span>：崇徳上皇（兄）VS <span class="k">後白河天皇</span>（弟）の院政の実権争い。</li>
+        <li><span class="y">1159年</span> <span class="k">平治の乱</span>：武士の実権争い。<span class="k">源義朝</span> VS <span class="k">平清盛</span> → 義朝は討たれ、子の<span class="k">源頼朝</span>は伊豆に流される。</li>
+        <li>武力：多くの<span class="k">西国</span>の武士を従える。</li>
+        <li>経済力：一族を高い役職や国司にして荘園を支配。<span class="k">大輪田泊</span>（兵庫県神戸市）を整え<span class="k">日宋貿易</span>。瀬戸内海を支配し、広島県の<span class="k">厳島神社</span>に一族の繁栄を願う。</li>
+        <li>権威：後白河上皇の院政を助け、<span class="y">1167年</span> <span class="k">太政大臣</span>に。娘の徳子を<span class="k">高倉天皇</span>の妃にし、生まれた子を<span class="k">安徳天皇</span>にする。</li>
+        <li>平氏が朝廷を動かす → 今まで政治をしていた<span class="k">貴族</span>や、諸国の武士（特に<span class="k">源氏</span>）の不満。</li>
+      </ul>
+    </section>
+
+    <p class="note">まとめと問題は授業プリントNo.1〜8にそろえています。プリントで空欄のままだった所は、教科書の一般的な答えで埋めています。12月考査の範囲表が届いたら、範囲に合わせて直せます。</p>
+  </div>
+
+  <!-- ===================== 問題 ===================== -->
+  <div id="pane-quiz" role="tabpanel" hidden>
+    <div class="panel" id="setup">
+      <h3>範囲</h3>
+      <div class="opts" id="rangeOpts"></div>
+      <div class="row" style="margin:-6px 0 14px"><button class="chip" id="allOn" type="button">No.1〜8を全部</button><button class="chip" id="allOff" type="button">全部はずす</button></div>
+      <h3>問題の形式</h3>
+      <div class="opts">
+        <label class="opt"><input type="checkbox" id="t-f" value="f" checked>穴埋め</label>
+        <label class="opt"><input type="checkbox" id="t-c" value="c" checked>記号選び</label>
+        <label class="opt"><input type="checkbox" id="t-e" value="e" checked>説明問題</label>
+      </div>
+      <h3>出し方</h3>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="mode" id="m-all" value="all" checked>ランダム</label>
+        <label class="opt"><input type="radio" name="mode" id="m-new" value="new">まだ覚えていない問題を優先</label>
+      </div>
+      <h3>問題数</h3>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="n" id="n10" value="10" checked>10問</label>
+        <label class="opt"><input type="radio" name="n" id="n20" value="20">20問</label>
+        <label class="opt"><input type="radio" name="n" id="n40" value="40">40問</label>
+        <label class="opt"><input type="radio" name="n" id="nall" value="999">全部</label>
+      </div>
+      <div class="row">
+        <button class="btn" id="startBtn" type="button">スタート</button>
+        <button class="btn ghost" id="wrongBtn" type="button">まちがえた問題だけ</button>
+        <span id="poolInfo" style="font-size:.85rem;color:var(--sub)"></span>
+      </div>
+    </div>
+    <div class="panel" id="play" hidden></div>
+    <div class="panel" id="result" hidden></div>
+  </div>
+
+  <!-- ===================== 記録 ===================== -->
+  <div id="pane-rec" role="tabpanel" hidden>
+    <div class="rec">
+      <div class="panel">
+        <div class="big"><svg class="flame" style="color:var(--fire)"><use href="#flame"/></svg><div><div class="n" id="rStreak">0</div></div><div><b style="font-size:1.05rem">日連続</b><p id="rStreakMsg">今日1問解くと連続記録がスタートします。</p></div></div>
+        <div class="kv">
+          <div><b>最高連続記録</b><span id="rBest">0日</span></div>
+          <div><b>今日の勉強時間</b><span id="rToday">0分</span></div>
+          <div><b>合計の勉強時間</b><span id="rTotal">0分</span></div>
+          <div><b>解いた問題</b><span id="rQ">0問</span></div>
+          <div><b>正答率</b><span id="rAcc">―</span></div>
+          <div><b>覚えた問題</b><span id="rMast">0問</span></div>
+        </div>
+      </div>
+      <div class="panel">
+        <h3>勉強カレンダー（5週間）</h3>
+        <div class="cal" id="cal"></div>
+        <div class="legend2">少ない <i></i><i style="background:color-mix(in srgb,var(--ok) 30%,var(--line))"></i><i style="background:color-mix(in srgb,var(--ok) 55%,var(--line))"></i><i style="background:color-mix(in srgb,var(--ok) 80%,var(--line))"></i><i style="background:var(--ok)"></i> 多い（解いた問題数）</div>
+      </div>
+      <div class="panel">
+        <h3>プリントごとの覚えた度</h3>
+        <div style="font-size:.82rem;color:var(--sub)">1回正解（説明問題は「◯書けた」）で「覚えた」に入ります。まちがえるとはずれます。</div>
+        <div class="mast" id="mast"></div>
+      </div>
+      <div class="panel">
+        <h3>バッジ</h3>
+        <div class="badges" id="badges"></div>
+      </div>
+      <div class="panel">
+        <h3>設定</h3>
+        <div class="setrow"><label for="testDate">テストの日</label><input type="date" id="testDate"></div>
+        <div class="setrow"><label for="goalSel">1日の目標</label><select id="goalSel"><option value="10">10問</option><option value="20">20問</option><option value="30">30問</option><option value="50">50問</option></select></div>
+        <p style="font-size:.8rem;color:var(--sub);margin:10px 0 0">勉強時間は、このページを開いて操作している間だけ数えます（2分操作がないと止まります）。記録はこの端末のブラウザに保存されます。</p>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<canvas id="confetti" aria-hidden="true"></canvas>
+
+<script>
+const R={
+  jo:{n:'旧石器・縄文',s:'No.1',c:'var(--jo)'},
+  ya:{n:'弥生時代',s:'No.2',c:'var(--ya)'},
+  ko:{n:'古墳・ヤマト王権',s:'No.3',c:'var(--ko)'},
+  as:{n:'飛鳥・大化の改新',s:'No.4',c:'var(--as)'},
+  na:{n:'律令国家・奈良',s:'No.5',c:'var(--na)'},
+  he:{n:'平安・摂関政治',s:'No.6',c:'var(--he)'},
+  bu:{n:'武士の登場',s:'No.7',c:'var(--bu)'},
+  in:{n:'院政・平氏',s:'No.8',c:'var(--in)'},
+  oct:{n:'10月範囲（近代の復習）',s:'10月',c:'var(--oct)'}
+};
+const PRINTS=['jo','ya','ko','as','na','he','bu','in'];
+const TL=[
+ ['jo','約4万年前','新人が日本列島に移住（旧石器時代）'],
+ ['jo','約1万5000年前','縄文時代が始まる'],
+ ['jo','約1万年前','温暖化で海面が上がり、日本列島ができる'],
+ ['ya','前4世紀ごろ','弥生時代が始まる（稲作・金属器）'],
+ ['ya','前1世紀ごろ','倭は百余国に分かれる（漢書地理志）'],
+ ['ya','57年','奴国の王が後漢から金印「漢委奴国王」'],
+ ['ya','107年','倭国王が生口160人を献上'],
+ ['ya','239年','卑弥呼が魏に使い「親魏倭王」'],
+ ['ko','3世紀後半','大和に前方後円墳が出現（古墳時代）'],
+ ['ko','4世紀末','倭と高句麗が戦う（好太王碑）'],
+ ['ko','5世紀','倭の五王が中国の南朝に使い'],
+ ['ko','527年','磐井の乱'],
+ ['as','592年','推古天皇が即位（飛鳥時代）'],
+ ['as','603年','冠位十二階'],
+ ['as','604年','十七条の憲法'],
+ ['as','607年','小野妹子を遣隋使として派遣'],
+ ['as','618年','隋が滅び、唐がおこる'],
+ ['as','645年','乙巳の変（大化の改新の始まり）'],
+ ['as','646年','改新の詔'],
+ ['as','663年','白村江の戦い'],
+ ['as','668年','中大兄皇子が天智天皇として即位'],
+ ['as','670年','庚午年籍'],
+ ['na','672年','壬申の乱'],
+ ['na','694年','藤原京'],
+ ['na','701年','大宝律令'],
+ ['na','708年','和同開珎'],
+ ['na','710年','平城京に遷都（奈良時代）'],
+ ['na','723年','三世一身法'],
+ ['na','741年','国分寺・国分尼寺の建立'],
+ ['na','743年','墾田永年私財法・大仏をつくる詔'],
+ ['he','784年','長岡京に遷都'],
+ ['he','794年','平安京に遷都（平安時代）'],
+ ['he','797年','坂上田村麻呂が征夷大将軍に'],
+ ['bu','935年','平将門の乱（〜940）・藤原純友の乱'],
+ ['he','1016年','藤原道長が摂政に'],
+ ['bu','1051年','前九年合戦'],
+ ['he','1052年','末法の世が始まるとされた'],
+ ['he','1053年','平等院鳳凰堂'],
+ ['bu','1083年','後三年合戦'],
+ ['in','1086年','白河上皇の院政'],
+ ['in','1156年','保元の乱'],
+ ['in','1159年','平治の乱'],
+ ['in','1167年','平清盛が太政大臣に']
+];
+// t: f=穴埋め c=記号選び（ch[0]が正解） e=説明
+const QD=[
+// ===== No.1 =====
+{r:'jo',t:'f',q:'旧石器時代に使われた、石を打ち欠いてつくった石器を何というか。',a:['打製石器']},
+{r:'jo',t:'f',q:'約4万年前に日本列島に移り住んできた人類を何というか。',a:['新人','ホモ・サピエンス','ホモサピエンス']},
+{r:'jo',t:'f',q:'旧石器時代は、地球が寒く大量の水が氷になっていた「（　）時代」だった。（　）に入る語は何か。',a:['氷河']},
+{r:'jo',t:'f',q:'陸と陸の間にある、せまい海を何というか。',a:['海峡']},
+{r:'jo',t:'f',q:'旧石器時代に北方から日本列島にやってきた、長い毛と大きな牙をもつ大型動物は何か。',a:['マンモス']},
+{r:'jo',t:'f',q:'旧石器時代に南方から日本列島にやってきた大型のゾウは何か。',a:['ナウマンゾウ']},
+{r:'jo',t:'f',q:'ナウマンゾウの牙やオオツノジカの角が出土した、長野県の遺跡は何か。',a:['野尻湖遺跡','野尻湖']},
+{r:'jo',t:'f',q:'関東ローム層から打製石器を発見し、日本に旧石器時代があったことを明らかにした人物はだれか。',a:['相沢忠洋']},
+{r:'jo',t:'f',q:'相沢忠洋が打製石器を発見した、群馬県の遺跡は何か。',a:['岩宿遺跡','岩宿']},
+{r:'jo',t:'f',q:'約1万年前に気候が（　）化し、海面が上がって日本列島ができた。（　）に入る語は何か。',a:['温暖']},
+{r:'jo',t:'f',q:'縄文時代に、すばやい中型動物を狩るために使われた道具は何か。',a:['弓矢']},
+{r:'jo',t:'f',q:'縄目の文様がついた、煮炊きや保存に使われた土器を何というか。',a:['縄文土器']},
+{r:'jo',t:'f',q:'縄文時代に始まった、1か所に住み続ける生活を何というか。',a:['定住','定住生活']},
+{r:'jo',t:'f',q:'地面を掘り下げて床とし、草や木の枝、土などで屋根をかけた住居を何というか。',a:['竪穴住居','たて穴住居']},
+{r:'jo',t:'f',q:'貝殻など、縄文人が生活に使ったものが積もった跡を何というか。',a:['貝塚']},
+{r:'jo',t:'f',q:'縄文時代に登場した、表面をみがいてつくった石器を何というか。',a:['磨製石器']},
+{r:'jo',t:'f',q:'磨製石器が使われた時代を何というか。',a:['新石器時代','新石器']},
+{r:'jo',t:'f',q:'魚や貝をとるために使われた、動物の骨や角でつくった道具を何というか。',a:['骨角器']},
+{r:'jo',t:'f',q:'青森県にある、大規模な縄文時代の集落の遺跡は何か。',a:['三内丸山遺跡','三内丸山']},
+{r:'jo',t:'f',q:'女性の姿をまねてつくられた土の人形を何というか。',a:['土偶']},
+{r:'jo',t:'f',q:'自然には不思議な力が宿っていると信じる考えを何というか。',a:['アニミズム']},
+{r:'jo',t:'c',q:'縄文時代に大型動物がいなくなった理由として正しいものはどれか。',ch:['気温の急上昇と乱獲','火山の噴火','稲作が始まったから','渡来人が連れて帰ったから']},
+{r:'jo',t:'c',q:'縄文人の食べ物が季節によって変わっていたことが分かったのは、何を調べたからか。',ch:['貝塚','古墳','高床倉庫','木簡']},
+{r:'jo',t:'c',q:'旧石器時代と縄文時代の比較として正しいものはどれか。',ch:['旧石器時代は寒冷で打製石器、縄文時代は温暖で磨製石器も使った','旧石器時代は温暖で磨製石器、縄文時代は寒冷で打製石器を使った','どちらの時代も稲作が中心だった','縄文時代はマンモスの狩猟が中心だった']},
+{r:'jo',t:'c',q:'遺跡と県の組み合わせとして正しいものはどれか。',ch:['岩宿遺跡 ― 群馬県','三内丸山遺跡 ― 長野県','野尻湖遺跡 ― 青森県','岩宿遺跡 ― 佐賀県']},
+{r:'jo',t:'c',q:'縄文土器の主な使いみちとして正しいものはどれか。',ch:['食べ物の煮炊きや保存','祭りで鳴らす','指導者の墓に並べる','米をたくわえる']},
+{r:'jo',t:'e',q:'旧石器時代の人々は、どのようにして日本列島にやってきたか説明しなさい。',m:'氷河時代で大量の水が氷になり海水が減ったため、海峡をわたって大型動物が移動してきた。人々はその動物を追って日本列島にやってきた。',kw:['氷河時代','海水の減少','大型動物を追って']},
+{r:'jo',t:'e',q:'縄文時代に定住生活が始まった理由を説明しなさい。',m:'気候が温暖になり、木の実や魚・貝などの食料が豊富になった。季節ごとにとれる食べ物がかわるので、移動しなくても1か所で暮らせるようになったから。',kw:['温暖化','食料が豊富','季節ごとに変化']},
+{r:'jo',t:'e',q:'縄文人が土偶をつくったのはなぜか説明しなさい。',m:'子どもを産む女性の姿をまねて、病気の回復や生命力、豊かな実りなどを祈ったため。',kw:['女性の姿','病気の回復・生命力を祈る']},
+{r:'jo',t:'e',q:'縄文人が自然をどのように考えていたか説明しなさい。',m:'地震や噴火などの自然の脅威をおそれ、自然には不思議な力が宿っていると信じていた（アニミズム）。',kw:['自然の脅威','不思議な力が宿る','アニミズム']},
+// ===== No.2 =====
+{r:'ya',t:'f',q:'縄文時代の末ごろ、大陸から伝わり生活を安定させたものは何か。',a:['稲作','米づくり','米作り']},
+{r:'ya',t:'f',q:'稲作は、中国の何という川の流域から伝わったか。',a:['長江']},
+{r:'ya',t:'f',q:'大陸や朝鮮半島から日本に移り住み、稲作などを伝えた人々を何というか。',a:['渡来人']},
+{r:'ya',t:'f',q:'稲の穂をつみとるのに使った石の道具を何というか。',a:['石包丁']},
+{r:'ya',t:'f',q:'収穫した米をたくわえるため、床を高くしてつくった倉庫を何というか。',a:['高床倉庫','高床式倉庫']},
+{r:'ya',t:'f',q:'銅とすずの合金でつくられた金属器を何というか。',a:['青銅器']},
+{r:'ya',t:'f',q:'祭りに使われた、つりがね形の青銅器を何というか。',a:['銅鐸']},
+{r:'ya',t:'f',q:'銅剣358本などが見つかった、島根県の遺跡は何か。',a:['荒神谷遺跡','荒神谷']},
+{r:'ya',t:'f',q:'弥生時代に使われた、かざりの少ない実用的な土器を何というか。',a:['弥生土器']},
+{r:'ya',t:'f',q:'まわりに堀をめぐらせた集落を何というか。',a:['環濠集落']},
+{r:'ya',t:'f',q:'環濠集落や物見やぐらの跡が見つかった、佐賀県の遺跡は何か。',a:['吉野ヶ里遺跡','吉野ヶ里','吉野ケ里遺跡','吉野ケ里']},
+{r:'ya',t:'f',q:'集落を見張るための高い建物を何というか。',a:['物見やぐら','物見櫓']},
+{r:'ya',t:'f',q:'力の強いムラが弱いムラを従えてできた、政治的なまとまりを何というか。',a:['クニ','国']},
+{r:'ya',t:'f',q:'中国の皇帝に貢ぎ物をもっていくことを何というか。',a:['朝貢']},
+{r:'ya',t:'f',q:'中国の歴史書では、日本は何と呼ばれていたか。（漢字1字）',a:['倭']},
+{r:'ya',t:'f',q:'紀元前1世紀ごろ、倭人の社会が百余りの国に分かれていたと書いた中国の歴史書は何か。',a:['漢書地理志','漢書']},
+{r:'ya',t:'f',q:'57年に後漢に使いを送り、金印を受けた倭の国は何か。',a:['奴国']},
+{r:'ya',t:'f',q:'57年に光武帝から与えられた金印に刻まれていた5文字は何か。',a:['漢委奴国王']},
+{r:'ya',t:'f',q:'57年の奴国の使いについて書かれた中国の歴史書は何か。',a:['後漢書東夷伝','後漢書']},
+{r:'ya',t:'f',q:'2世紀後半の争乱のあと、諸国が共同して女王に立てた邪馬台国の女王はだれか。',a:['卑弥呼']},
+{r:'ya',t:'f',q:'卑弥呼について書かれた中国の歴史書は何か。',a:['魏志倭人伝','魏志']},
+{r:'ya',t:'f',q:'卑弥呼が魏から与えられた称号は何か。',a:['親魏倭王']},
+{r:'ya',t:'f',q:'107年に倭国の王が後漢に献上した奴隷を何というか。',a:['生口']},
+{r:'ya',t:'c',q:'弥生時代の鉄器の主な使いみちとして正しいものはどれか。',ch:['開墾や土木工事のくわ、斧の刃先','祭りの道具','指導者の地位を示すかざり','食べ物の煮炊き']},
+{r:'ya',t:'c',q:'弥生時代の青銅器の主な使いみちとして正しいものはどれか。',ch:['祭りや指導者の地位を示すもの','田を耕すくわの刃先','木を切る斧','魚をとる道具']},
+{r:'ya',t:'c',q:'稲作が伝わったことによる変化として正しいものはどれか。',ch:['食べ物を「採る」時代から「作る」時代へ','食べ物を「作る」時代から「採る」時代へ','人口が減った','争いがなくなった']},
+{r:'ya',t:'c',q:'中国の歴史書を、書かれている時代の古い順に並べたものはどれか。',ch:['漢書地理志 → 後漢書東夷伝 → 魏志倭人伝','魏志倭人伝 → 後漢書東夷伝 → 漢書地理志','後漢書東夷伝 → 漢書地理志 → 魏志倭人伝','漢書地理志 → 魏志倭人伝 → 後漢書東夷伝'],x:'紀元前1世紀 → 1〜2世紀（57年・107年） → 3世紀（卑弥呼）。'},
+{r:'ya',t:'c',q:'縄文時代の後期に人口が減った理由として正しいものはどれか。',ch:['乱獲と寒冷化で食べ物が減ったから','稲作が広まったから','大きな戦争が起きたから','渡来人が病気を持ちこんだから']},
+{r:'ya',t:'c',q:'魏志倭人伝からわかる邪馬台国の社会として正しいものはどれか。',ch:['王から奴隷までの身分があり、税をおさめ市も開かれていた','身分の差はなく、みんな平等だった','文字を使って法律を書いていた','鉄砲を使って戦っていた']},
+{r:'ya',t:'c',q:'邪馬台国があった場所についての説として正しいものはどれか。',ch:['近畿説と九州説がある','東北説と関東説がある','すでに奈良県と決まっている','中国大陸にあったと決まっている']},
+{r:'ya',t:'e',q:'弥生時代の矢の先に、大きくて重い石がついていたのはなぜか説明しなさい。',m:'稲作が広まってムラ同士の争いが起き、争いの中で相手を一発でしとめる殺傷能力が必要だったから。',kw:['ムラ同士の争い','一発でしとめる']},
+{r:'ya',t:'e',q:'当時の日本のようすを知るのに、中国の歴史書が必要なのはなぜか説明しなさい。',m:'当時の日本にはまだ文字がなく、自分たちで記録を残していなかったから。',kw:['文字がなかった']},
+{r:'ya',t:'e',q:'「漢委奴国王」と比べて、「親魏倭王」の待遇がよいのはなぜか説明しなさい。',m:'魏は対立している呉をはさみうちにするため、邪馬台国と協力しようとしたから。',kw:['魏と呉の対立','はさみうち','協力']},
+{r:'ya',t:'e',q:'稲作が広まると、なぜムラ同士の争いが起きたのか説明しなさい。',m:'稲作で人口が増えて指導者が生まれ、田に必要な土地や水、たくわえた作物をめぐって争うようになったから。',kw:['人口増加','指導者','土地・水・作物をめぐる']},
+// ===== No.3 =====
+{r:'ko',t:'f',q:'3世紀後半に出現した、円形と方形を組み合わせた形の古墳を何というか。',a:['前方後円墳']},
+{r:'ko',t:'f',q:'前方後円墳が多くつくられた、現在の奈良県の地域を何というか。',a:['大和']},
+{r:'ko',t:'f',q:'大和の王たちが中心となってつくった政権を何というか。',a:['ヤマト王権','大和王権','ヤマト政権','大和政権']},
+{r:'ko',t:'f',q:'ヤマト王権の支配者を何とよんだか。',a:['大王']},
+{r:'ko',t:'f',q:'大阪府堺市にある、日本最大の古墳は何か。',a:['大仙古墳','仁徳天皇陵古墳','大山古墳','大仙陵古墳']},
+{r:'ko',t:'f',q:'古墳の中に、なくなった人と一緒に埋められた品物を何というか。',a:['副葬品']},
+{r:'ko',t:'f',q:'古墳の上や周りに並べられた素焼きの焼き物を何というか。',a:['埴輪']},
+{r:'ko',t:'f',q:'埼玉県と熊本県の古墳から出た鉄剣・鉄刀に名前が刻まれていた大王はだれか。',a:['ワカタケル大王','ワカタケル','獲加多支鹵大王']},
+{r:'ko',t:'f',q:'ワカタケル大王の名がある鉄剣が出土した、埼玉県の古墳は何か。',a:['稲荷山古墳','稲荷山']},
+{r:'ko',t:'f',q:'ワカタケル大王の名がある鉄刀が出土した、熊本県の古墳は何か。',a:['江田船山古墳','江田船山']},
+{r:'ko',t:'f',q:'地方で力をもっていた実力者を何というか。',a:['豪族']},
+{r:'ko',t:'f',q:'大王が豪族を氏という集団にまとめ、姓という称号を与えてランク付けした制度を何というか。',a:['氏姓制度']},
+{r:'ko',t:'f',q:'4世紀ごろ、朝鮮半島の北部にあった国は何か。',a:['高句麗']},
+{r:'ko',t:'f',q:'4世紀ごろ、朝鮮半島の南西にあった国は何か。',a:['百済']},
+{r:'ko',t:'f',q:'4世紀ごろ、朝鮮半島の南東にあった国は何か。',a:['新羅']},
+{r:'ko',t:'f',q:'百済と新羅の間にあった小国の集まりを何というか。',a:['伽耶','加羅','伽耶諸国','加羅諸国','任那']},
+{r:'ko',t:'f',q:'倭と高句麗の争いが書かれている、高句麗の石碑を何というか。',a:['好太王碑','広開土王碑']},
+{r:'ko',t:'f',q:'5世紀に中国の南朝に使いを送った、讃・珍・済・興・武の5人の倭の王を何というか。',a:['倭の五王']},
+{r:'ko',t:'f',q:'渡来人が伝えた、高温で焼いたかたい土器を何というか。',a:['須恵器']},
+{r:'ko',t:'f',q:'6世紀に新羅と結んで反乱を起こした、九州北部の豪族はだれか。',a:['磐井']},
+{r:'ko',t:'f',q:'三国時代のあとに中国を統一した王朝は何か。',a:['晋']},
+{r:'ko',t:'c',q:'ヤマト王権が伽耶諸国と親密だった理由として正しいものはどれか。',ch:['伽耶諸国には鉄資源が豊富だったから','伽耶諸国が米を多く作っていたから','伽耶諸国が中国の都だったから','伽耶諸国が仏教を禁止していたから']},
+{r:'ko',t:'c',q:'5世紀の朝鮮半島での協力関係として正しいものはどれか。',ch:['ヤマト王権と百済、高句麗と新羅','ヤマト王権と高句麗、百済と新羅','ヤマト王権と新羅、高句麗と百済','すべての国が協力していた']},
+{r:'ko',t:'c',q:'古墳から銅鏡や玉が多く出てきたとき、どんな指導者だったと考えられるか。',ch:['まじないで治めていた指導者','戦いや力で治めていた指導者','貿易で富を得た商人','農民の代表']},
+{r:'ko',t:'c',q:'6世紀の古墳の特色として正しいものはどれか。',ch:['豪族もつくるようになり、小型化した','大王だけがつくり、巨大化した','古墳がまったくつくられなくなった','九州だけでつくられた']},
+{r:'ko',t:'c',q:'渡来人が伝えたものではないものはどれか。',ch:['縄文土器','須恵器','漢字','仏教']},
+{r:'ko',t:'c',q:'ワカタケル大王の名がある鉄剣・鉄刀が埼玉県と熊本県で見つかったことから分かることはどれか。',ch:['ヤマト王権の勢力が九州から関東まで広がっていた','ヤマト王権が中国を支配していた','埼玉県と熊本県で戦争があった','鉄が日本でたくさんとれた']},
+{r:'ko',t:'c',q:'倭の五王の「武」と考えられている人物はだれか。',ch:['ワカタケル大王','卑弥呼','推古天皇','磐井']},
+{r:'ko',t:'e',q:'大和（奈良県）を中心に前方後円墳が多いのはなぜか、地形にふれて説明しなさい。',m:'大和は山に囲まれていて外敵に攻められにくく、生活が安定したため人口が集まり、強い力をもつ王が生まれたから。',kw:['山に囲まれる','外敵が少ない','人口が集中']},
+{r:'ko',t:'e',q:'古墳の持ち主がどんな指導者だったかを知るには、どのような方法があるか説明しなさい。',m:'古墳の中の副葬品を調べる（銅鏡や玉ならまじない、武具や馬具なら戦いで治めた指導者）。古墳の上の埴輪を調べる。',kw:['副葬品','まじない・戦い','埴輪']},
+{r:'ko',t:'e',q:'中国や朝鮮半島の国々が倭と交流したのはなぜか説明しなさい。',m:'中国や朝鮮半島では国が分裂して統一を目指して戦っており、他国より有利になるように倭と同盟を結ぼうとしたから。',kw:['分裂して戦う','他国より有利に','同盟']},
+// ===== No.4 =====
+{r:'as',t:'f',q:'仏教を受け入れることに反対した氏は何氏か。',a:['物部氏','物部']},
+{r:'as',t:'f',q:'渡来人と結び、仏教を受け入れることに賛成した氏は何氏か。',a:['蘇我氏','蘇我']},
+{r:'as',t:'f',q:'物部守屋を滅ぼして大きな権力を得た人物はだれか。',a:['蘇我馬子']},
+{r:'as',t:'f',q:'蘇我馬子に推されて即位した、初の女帝はだれか。',a:['推古天皇','推古']},
+{r:'as',t:'f',q:'推古天皇の甥で、蘇我馬子とともに政治を行った人物はだれか。',a:['厩戸皇子','聖徳太子','厩戸王']},
+{r:'as',t:'f',q:'国内の争いをおさめ、天皇（大王）を中心に国を強くまとめたしくみの国家を何というか。',a:['中央集権国家']},
+{r:'as',t:'f',q:'589年に中国を統一した王朝は何か。',a:['隋']},
+{r:'as',t:'f',q:'603年に定められた、能力のある者を役人に取り立てる制度を何というか。',a:['冠位十二階']},
+{r:'as',t:'f',q:'604年に定められた、役人の心構えを示したものを何というか。',a:['十七条の憲法','憲法十七条']},
+{r:'as',t:'f',q:'中国の制度や文化を学ぶために隋に送った使節を何というか。',a:['遣隋使']},
+{r:'as',t:'f',q:'遣隋使として派遣された人物はだれか。',a:['小野妹子']},
+{r:'as',t:'f',q:'「日出づるところの天子」の国書を読んで激怒した隋の皇帝はだれか。',a:['煬帝']},
+{r:'as',t:'f',q:'618年に隋のあとに中国を支配した王朝は何か。',a:['唐']},
+{r:'as',t:'f',q:'厩戸皇子の死後、独裁的な政治を行った蘇我馬子の孫はだれか。',a:['蘇我入鹿']},
+{r:'as',t:'f',q:'645年、中大兄皇子らが蘇我入鹿を倒した事件を何というか。',a:['乙巳の変']},
+{r:'as',t:'f',q:'乙巳の変のあと始まった、一連の政治改革を何というか。',a:['大化の改新']},
+{r:'as',t:'f',q:'乙巳の変の中心となった皇子はだれか。',a:['中大兄皇子']},
+{r:'as',t:'f',q:'中大兄皇子とともに蘇我入鹿を倒した人物はだれか。',a:['中臣鎌足','藤原鎌足']},
+{r:'as',t:'f',q:'646年に出された、新しい政治の方針を何というか。',a:['改新の詔']},
+{r:'as',t:'f',q:'豪族の私有地・私有民を廃止し、土地と人民を国のものとする方針を何というか。',a:['公地公民']},
+{r:'as',t:'f',q:'663年、百済を復興するため唐・新羅の連合軍と戦い大敗した戦いを何というか。',a:['白村江の戦い','白村江']},
+{r:'as',t:'f',q:'白村江の戦いのあと、九州北部の防衛のためにおかれた兵士を何というか。',a:['防人']},
+{r:'as',t:'f',q:'白村江の戦いのあと、博多湾につくられた堤防を何というか。',a:['水城']},
+{r:'as',t:'f',q:'唐・新羅の攻撃を警戒して移った、近江（滋賀県）の都を何というか。',a:['大津宮','近江大津宮']},
+{r:'as',t:'f',q:'668年に即位した中大兄皇子は、何天皇とよばれるか。',a:['天智天皇','天智']},
+{r:'as',t:'f',q:'670年につくられた、初めての全国的な戸籍を何というか。',a:['庚午年籍']},
+{r:'as',t:'c',q:'遣隋使を送った目的として正しいものはどれか。',ch:['中国の新しい制度や文化を直接学ぶため','隋と戦争をするため','鉄を買うため','仏教を禁止させるため']},
+{r:'as',t:'c',q:'国書の「日出づるところ」と「日没するところ」はそれぞれどこを指すか。',ch:['日本 ― 隋','隋 ― 日本','百済 ― 新羅','唐 ― 隋']},
+{r:'as',t:'c',q:'改新の詔の内容としてあてはまらないものはどれか。',ch:['能力のある者を役人にする冠位十二階を定める','豪族の私有地・私有民を廃止する','戸籍をつくり人々に田をわける','新しい税を定める'],x:'冠位十二階は603年、推古天皇・厩戸皇子の政治です。'},
+{r:'as',t:'c',q:'乙巳の変のあと、都が移された場所はどこか。',ch:['難波宮（大阪府）','平城京（奈良県）','大津宮（滋賀県）','平安京（京都府）']},
+{r:'as',t:'c',q:'白村江の戦いの前に、唐と新羅が滅ぼした国はどれか。',ch:['百済','高句麗','伽耶','隋']},
+{r:'as',t:'c',q:'白村江の戦いのあとの対策としてあてはまらないものはどれか。',ch:['平城京に都を移す','九州北部に防人をおく','博多湾に水城をつくる','大津宮に都を移す']},
+{r:'as',t:'c',q:'次のできごとを古い順に並べたものはどれか。',ch:['冠位十二階 → 十七条の憲法 → 乙巳の変 → 白村江の戦い','十七条の憲法 → 冠位十二階 → 白村江の戦い → 乙巳の変','乙巳の変 → 冠位十二階 → 十七条の憲法 → 白村江の戦い','冠位十二階 → 乙巳の変 → 十七条の憲法 → 白村江の戦い'],x:'603年 → 604年 → 645年 → 663年。'},
+{r:'as',t:'e',q:'蘇我馬子が推古を大王（天皇）に推したのはなぜか説明しなさい。',m:'国内は豪族同士の争いなどで混乱しており、弥生時代の卑弥呼のように、あえて女性を立てて争いをおさめようとしたから。',kw:['豪族同士の争いで混乱','卑弥呼のように女性']},
+{r:'as',t:'e',q:'隋の煬帝が、倭（日本）からの国書を読んで激怒したのはなぜか説明しなさい。',m:'世界に一人しかいないはずの「天子」という語を倭の王にも使い、隋と倭が対等な関係だという内容になっていたから。',kw:['天子','世界に一人','対等']},
+{r:'as',t:'e',q:'中大兄皇子が、難波宮から近江の大津宮に都を移したのはなぜか説明しなさい。',m:'白村江の戦いで敗れ、唐・新羅の攻撃を警戒したため。海沿いの難波宮よりも、交通のよい内陸の大津宮のほうが安全だったから。',kw:['白村江の敗戦','唐・新羅の攻撃を警戒','海沿い→内陸']},
+{r:'as',t:'e',q:'戸籍をつくる必要があったのはなぜか説明しなさい。',m:'人々の名前や年齢などを把握して、税や兵役を負担させるため。',kw:['税','兵役']},
+{r:'as',t:'e',q:'大化の改新は何を目指した改革か説明しなさい。',m:'蘇我氏の独裁をやめ、大王（天皇）を中心として、唐に対抗できる中央集権的な国家をつくることを目指した。',kw:['大王中心','唐に対抗','中央集権国家']},
+// ===== No.5 =====
+{r:'na',t:'f',q:'天智天皇の弟で、天智の息子と争った人物はだれか。',a:['大海人皇子']},
+{r:'na',t:'f',q:'天智天皇が次の大王を任せようとした息子はだれか。',a:['大友皇子']},
+{r:'na',t:'f',q:'672年に起こった、天智天皇の跡継ぎをめぐる争いを何というか。',a:['壬申の乱']},
+{r:'na',t:'f',q:'壬申の乱に勝って即位した天皇はだれか。',a:['天武天皇','天武']},
+{r:'na',t:'f',q:'天武天皇の皇后で、のちに即位した天皇はだれか。',a:['持統天皇','持統']},
+{r:'na',t:'f',q:'持統天皇のときに完成した、中国式の都を何というか。',a:['藤原京']},
+{r:'na',t:'f',q:'天武天皇のころから、大王にかわって使われるようになった称号は何か。',a:['天皇']},
+{r:'na',t:'f',q:'701年に完成した法律を何というか。',a:['大宝律令']},
+{r:'na',t:'f',q:'中国にならった、律令にもとづく中央集権国家を何というか。',a:['律令国家']},
+{r:'na',t:'f',q:'710年に移された奈良の都を何というか。',a:['平城京']},
+{r:'na',t:'f',q:'平城京が手本にした、唐の都はどこか。',a:['長安']},
+{r:'na',t:'f',q:'律令で定められた、政治を行う役所（二官の一つ）を何というか。',a:['太政官']},
+{r:'na',t:'f',q:'律令で定められた、神をまつる役所を何というか。',a:['神祇官']},
+{r:'na',t:'f',q:'国ごとに都から派遣された貴族の役人を何というか。',a:['国司']},
+{r:'na',t:'f',q:'郡を治めるために任命された、地元の豪族の役人を何というか。',a:['郡司']},
+{r:'na',t:'f',q:'九州北部におかれ、外交・防衛や九州の統轄を行った役所を何というか。',a:['大宰府']},
+{r:'na',t:'f',q:'6歳以上の男女に田を割り当てる制度を何というか。',a:['班田収授','班田収授法','班田収授の法']},
+{r:'na',t:'f',q:'班田収授で割り当てられた田を何というか。',a:['口分田']},
+{r:'na',t:'f',q:'収穫量の約3%の稲をおさめる税を何というか。',a:['租']},
+{r:'na',t:'f',q:'成年男子が地方の特産物をおさめる税を何というか。',a:['調']},
+{r:'na',t:'f',q:'成年男子が労役のかわりに麻布をおさめる税を何というか。',a:['庸']},
+{r:'na',t:'f',q:'調・庸を、納税者が自分で都まで運ぶことを何というか。',a:['運脚']},
+{r:'na',t:'f',q:'都におさめる品物につけられた、木の荷札を何というか。',a:['木簡']},
+{r:'na',t:'f',q:'723年に出された、開墾した土地の私有を3代まで認めた法を何というか。',a:['三世一身法','三世一身の法']},
+{r:'na',t:'f',q:'奈良時代に流行し、人口や税収を減らした病気は何か。',a:['天然痘']},
+{r:'na',t:'f',q:'仏教の力で国を守ろうとする考えを何というか。',a:['鎮護国家','鎮護国家思想']},
+{r:'na',t:'f',q:'聖武天皇が国ごとに建てさせた寺を何というか。',a:['国分寺']},
+{r:'na',t:'f',q:'大仏がつくられた、奈良の寺は何か。',a:['東大寺']},
+{r:'na',t:'f',q:'人々に慕われ、大仏づくりに協力した僧はだれか。',a:['行基']},
+{r:'na',t:'f',q:'743年に出された、新たに開墾した土地の私有を永久に認めた法を何というか。',a:['墾田永年私財法']},
+{r:'na',t:'f',q:'墾田永年私財法のあと、貴族や寺社が広げた私有地を何というか。',a:['荘園','初期荘園']},
+{r:'na',t:'f',q:'708年につくられた貨幣を何というか。',a:['和同開珎']},
+{r:'na',t:'f',q:'日本で初めてつくられた貨幣を何というか。',a:['富本銭']},
+{r:'na',t:'f',q:'国分寺や大仏をつくらせた天皇はだれか。',a:['聖武天皇','聖武']},
+{r:'na',t:'c',q:'口分田を死後に国へ返さなければならなかった理由として正しいものはどれか。',ch:['公地公民だから','三世一身法があったから','荘園だったから','天皇が貸していたから']},
+{r:'na',t:'c',q:'税の名前と内容の組み合わせとして正しいものはどれか。',ch:['租 ― 収穫の約3%の稲','調 ― 労役のかわりの麻布','庸 ― 地方の特産物','防人 ― 都の警備']},
+{r:'na',t:'c',q:'重い税から逃れるために人々がしたことにあてはまらないものはどれか。',ch:['寺社に土地を寄進した','農地を捨てて逃亡した','許しを得ないで僧になった','戸籍の性別をいつわった'],x:'土地の寄進は平安時代（No.8）の話です。'},
+{r:'na',t:'c',q:'次のできごとを古い順に並べたものはどれか。',ch:['壬申の乱 → 大宝律令 → 平城京遷都 → 墾田永年私財法','大宝律令 → 壬申の乱 → 平城京遷都 → 墾田永年私財法','壬申の乱 → 平城京遷都 → 大宝律令 → 三世一身法','平城京遷都 → 壬申の乱 → 大宝律令 → 墾田永年私財法'],x:'672年 → 701年 → 710年 → 743年。'},
+{r:'na',t:'c',q:'国司と郡司の説明として正しいものはどれか。',ch:['国司は都の貴族、郡司は地元の豪族','国司は地元の豪族、郡司は都の貴族','どちらも天皇の子ども','どちらも僧']},
+{r:'na',t:'c',q:'墾田永年私財法による変化として正しいものはどれか。',ch:['貴族や寺社の初期荘園が増え、公地公民がくずれた','口分田が増え、税収が増えた','開墾する人がいなくなった','すべての土地が国のものになった']},
+{r:'na',t:'e',q:'人々が重い税から逃れようとした結果、どのようなことが起きたか説明しなさい。',m:'農地を捨てて逃亡したり許しなく僧になったりする人が増え、納税者が減って農地も荒れ、税収が減少した。',kw:['逃亡・僧になる','納税者の減少','税収の減少']},
+{r:'na',t:'e',q:'三世一身法の問題点を説明しなさい。',m:'期限が来ると開墾した土地を国に返さなければならないため、返す時期が近づくと人々の開墾する意欲が低下した。',kw:['期限が来ると国に返す','開墾意欲の低下']},
+{r:'na',t:'e',q:'聖武天皇が国分寺や東大寺の大仏をつくったのはなぜか説明しなさい。',m:'天然痘の流行などで社会が不安になる中、仏教の力で国を守ろうとした（鎮護国家）から。',kw:['天然痘などの社会不安','仏教の力で国を守る']},
+{r:'na',t:'e',q:'墾田永年私財法が出されたことで、社会はどのように変わったか説明しなさい。',m:'開墾した土地の私有が永久に認められたため、貴族や寺社が貧しい農民を使って開墾を進め、初期荘園が増えた。公地公民がくずれ、貧富の差が広がった。',kw:['私有を永久に認める','初期荘園','公地公民がくずれる']},
+// ===== No.6 =====
+{r:'he',t:'f',q:'794年に都を平安京に移した天皇はだれか。',a:['桓武天皇','桓武']},
+{r:'he',t:'f',q:'桓武天皇が平安京の前に移した都を何というか。',a:['長岡京']},
+{r:'he',t:'f',q:'794年に移された京都の都を何というか。',a:['平安京']},
+{r:'he',t:'f',q:'奈良時代に、東北支配の拠点として宮城県におかれたものは何か。',a:['多賀城']},
+{r:'he',t:'f',q:'朝廷の支配に従わなかった、東北地方の人々を何とよんだか。',a:['蝦夷']},
+{r:'he',t:'f',q:'征夷大将軍に任命され、東北の反乱をしずめた人物はだれか。',a:['坂上田村麻呂']},
+{r:'he',t:'f',q:'坂上田村麻呂が任命された役職を何というか。',a:['征夷大将軍']},
+{r:'he',t:'f',q:'最澄が比叡山に建てた寺は何か。',a:['延暦寺']},
+{r:'he',t:'f',q:'最澄が広めた宗派は何か。',a:['天台宗']},
+{r:'he',t:'f',q:'空海が高野山に建てた寺は何か。',a:['金剛峯寺','金剛峰寺']},
+{r:'he',t:'f',q:'空海が広めた宗派は何か。',a:['真言宗']},
+{r:'he',t:'f',q:'最澄と空海が唐で学んだ、祈とうを重視する仏教を何というか。',a:['密教']},
+{r:'he',t:'f',q:'「日本の神は、実は仏の仮の姿」という考えを何というか。',a:['本地垂迹説']},
+{r:'he',t:'f',q:'釈迦の死後、仏の教えが伝わらなくなり世の中が乱れるという考えを何というか。',a:['末法','末法思想']},
+{r:'he',t:'f',q:'阿弥陀仏にすがり、死後に極楽浄土に生まれ変わることを願う信仰を何というか。',a:['浄土信仰','浄土教']},
+{r:'he',t:'f',q:'浄土信仰で唱えられた念仏は何か。',a:['南無阿弥陀仏']},
+{r:'he',t:'f',q:'藤原頼通が京都の宇治に建てた阿弥陀堂は何か。',a:['平等院鳳凰堂','平等院']},
+{r:'he',t:'f',q:'平等院鳳凰堂の阿弥陀如来像を寄木造でつくった仏師はだれか。',a:['定朝']},
+{r:'he',t:'f',q:'天皇が幼いときに、天皇にかわって政治を行う役職を何というか。',a:['摂政']},
+{r:'he',t:'f',q:'成長した天皇を補佐して政治を行う役職を何というか。',a:['関白']},
+{r:'he',t:'f',q:'藤原氏が摂政・関白として行った政治を何というか。',a:['摂関政治']},
+{r:'he',t:'f',q:'11世紀前半、摂関政治の全盛期を築いた人物はだれか。',a:['藤原道長']},
+{r:'he',t:'f',q:'藤原道長の子で、平等院鳳凰堂を建てた人物はだれか。',a:['藤原頼通']},
+{r:'he',t:'c',q:'末法の世が始まると考えられていた年はどれか。',ch:['1052年','794年','1167年','645年']},
+{r:'he',t:'c',q:'藤原氏が天皇との結びつきを強めた方法として正しいものはどれか。',ch:['娘を天皇のきさきにし、生まれた子を天皇にした','天皇を武力で追い出した','中国から皇帝を迎えた','僧兵を使って天皇をおどした']},
+{r:'he',t:'c',q:'最澄と空海の組み合わせとして正しいものはどれか。',ch:['最澄 ― 比叡山・延暦寺・天台宗','最澄 ― 高野山・金剛峯寺・真言宗','空海 ― 比叡山・延暦寺・真言宗','空海 ― 高野山・延暦寺・天台宗']},
+{r:'he',t:'c',q:'桓武天皇の政治としてあてはまらないものはどれか。',ch:['大宝律令を完成させた','平安京に都を移した','坂上田村麻呂を征夷大将軍にした','国司の不正を取りしまった']},
+{r:'he',t:'c',q:'浄土信仰が広まった背景として正しいものはどれか。',ch:['疫病や災害で社会が乱れ、末法の考えで人々が不安になった','稲作が伝わり食べ物が安定した','中国から皇帝がやってきた','武士が全国を統一した']},
+{r:'he',t:'e',q:'桓武天皇が、寺院を奈良に残して都を移したのはなぜか説明しなさい。',m:'奈良時代の後半は仏教の力が強く、僧侶が政治に口を出すようになったため、寺院の影響から離れて天皇の力を強めようとしたから。',kw:['僧侶が政治に口出し','寺院から離れる','天皇の力を強める']},
+{r:'he',t:'e',q:'藤原頼通のような貴族が浄土信仰を信じたのはなぜか説明しなさい。',m:'仏教的によくないとされる恋愛（愛欲）に力を入れていたため、地獄に落ちるのをおそれ、阿弥陀仏にすがって救われようとしたから。',kw:['仏教的によくない恋愛','地獄をおそれる','救われたい']},
+{r:'he',t:'e',q:'藤原氏はどのようにして政治の実権をにぎったか説明しなさい。',m:'娘を天皇のきさきにし、生まれた子を天皇にした。天皇が幼いときは摂政、成長すると関白となって、天皇にかわって政治を動かした。',kw:['娘を天皇のきさき','摂政・関白']},
+{r:'he',t:'e',q:'本地垂迹説とはどのような考えか説明しなさい。',m:'日本の神は、実は仏が仮の姿で現れたものだという考え。仏教が日本の神への信仰と結びついて生まれた。',kw:['日本の神＝仏の仮の姿','神と仏が合わさる']},
+// ===== No.7 =====
+{r:'bu',t:'f',q:'10〜11世紀に、朝廷が地方の政治をまかせた役人を何というか。',a:['国司']},
+{r:'bu',t:'f',q:'朝廷から武装を認められ、戦いを仕事とする人々を何というか。',a:['武士']},
+{r:'bu',t:'f',q:'武士たちがまとまってできた集団を何というか。',a:['武士団']},
+{r:'bu',t:'f',q:'10世紀中ごろに起こった平将門と藤原純友の反乱を、まとめて何というか。',a:['承平・天慶の乱','承平天慶の乱']},
+{r:'bu',t:'f',q:'関東で「新皇」と名乗り、国司や役所をおそった人物はだれか。',a:['平将門']},
+{r:'bu',t:'f',q:'瀬戸内海で海賊を率いて朝廷と対立した人物はだれか。',a:['藤原純友']},
+{r:'bu',t:'f',q:'皇族や貴族に仕えた武士は何とよばれたか。（漢字1字）',a:['侍']},
+{r:'bu',t:'f',q:'武士団のリーダーを何というか。',a:['棟梁']},
+{r:'bu',t:'f',q:'11世紀に岩手県で力をもっていた豪族は何氏か。',a:['安倍氏','安倍']},
+{r:'bu',t:'f',q:'11世紀に秋田県で力をもっていた豪族は何氏か。',a:['清原氏','清原']},
+{r:'bu',t:'f',q:'1051年に始まった、安倍氏の反乱をしずめた戦いを何というか。',a:['前九年合戦','前九年の役']},
+{r:'bu',t:'f',q:'前九年合戦で、関東武士と清原氏の協力で安倍氏をしずめた源氏はだれか。',a:['源頼義']},
+{r:'bu',t:'f',q:'1083年に始まった、清原氏の内部争いをしずめた戦いを何というか。',a:['後三年合戦','後三年の役']},
+{r:'bu',t:'f',q:'後三年合戦に介入した、源頼義の子はだれか。',a:['源義家']},
+{r:'bu',t:'f',q:'後三年合戦のあと、東北で独立国のような勢力をもった一族を何というか。',a:['奥州藤原氏']},
+{r:'bu',t:'f',q:'奥州藤原氏の初代で、後三年合戦で勝利した人物はだれか。',a:['藤原清衡']},
+{r:'bu',t:'f',q:'奥州藤原氏が本拠地にした、岩手県の地名は何か。',a:['平泉']},
+{r:'bu',t:'f',q:'藤原清衡が平泉に建てた、金色にかがやく阿弥陀堂は何か。',a:['中尊寺金色堂','中尊寺']},
+{r:'bu',t:'c',q:'朝廷が地方の政治を国司にまかせた結果として正しいものはどれか。',ch:['税を取りすぎたり、現地に行かず代理に任せたりする国司が出た','すべての国司がまじめに働き、税収が増えた','国司の力が弱くなった','班田収授がしっかり行われるようになった']},
+{r:'bu',t:'c',q:'武士の反乱と、その場所の組み合わせとして正しいものはどれか。',ch:['平将門の乱 ― 関東','平将門の乱 ― 瀬戸内海','藤原純友の乱 ― 東北','藤原純友の乱 ― 関東']},
+{r:'bu',t:'c',q:'前九年合戦の結果として正しいものはどれか。',ch:['東北で清原氏の力が強くなった','安倍氏が東北を支配した','平氏が東北を支配した','蝦夷の力がなくなった']},
+{r:'bu',t:'c',q:'奥州藤原氏が富をたくわえた方法として正しいものはどれか。',ch:['金や馬の売買','日宋貿易','鉄の輸入','荘園の寄進']},
+{r:'bu',t:'c',q:'都の武士として大きな武士団を率いた2つの一族はどれか。',ch:['源氏と平氏','蘇我氏と物部氏','安倍氏と清原氏','藤原氏と大伴氏']},
+{r:'bu',t:'e',q:'源義家が清原氏の内部争いに介入したのはなぜか説明しなさい。',m:'東北には金や馬が多くあり、源氏が東北に進出するチャンスがほしかったから。',kw:['金や馬が多い','東北進出のチャンス']},
+{r:'bu',t:'e',q:'武士はどのようにして生まれたか説明しなさい。',m:'地方で国司への反発から乱が起きたため、朝廷は武装した中・下級貴族を派遣した。そのまま地方にとどまる者も現れ、朝廷から武装を認められて武士となり、武士団をつくった。',kw:['地方の乱','武装した貴族を派遣','地方にとどまる','武士団']},
+{r:'bu',t:'e',q:'10〜11世紀に朝廷の税収が減ったのはなぜか説明しなさい。',m:'農民の逃亡で戸籍がつくれなくなり、班田収授も行えなくなったから。',kw:['農民の逃亡','戸籍がつくれない','班田収授ができない']},
+// ===== No.8 =====
+{r:'in',t:'f',q:'荘園から税を集めた役人を何というか。',a:['国司']},
+{r:'in',t:'f',q:'貴族や寺社がもっていた、税を払わなくてよい権利を何というか。',a:['不輸の権','不輸']},
+{r:'in',t:'f',q:'土地を貴族や寺社に寄付することを何というか。',a:['寄進']},
+{r:'in',t:'f',q:'土地を寄進した有力農民が任された、荘園を管理する役を何というか。',a:['荘官']},
+{r:'in',t:'f',q:'寄進を受けて荘園の支配者となった貴族や寺社を何というか。',a:['荘園領主']},
+{r:'in',t:'f',q:'寄進によってできた荘園を何というか。',a:['寄進地系荘園']},
+{r:'in',t:'f',q:'荘園領主が荘園から得た、米などの税を何というか。',a:['年貢']},
+{r:'in',t:'f',q:'税収を増やすため、荘園の調査を行った天皇はだれか。',a:['後三条天皇','後三条']},
+{r:'in',t:'f',q:'荘園以外の、国司が支配する土地を何というか。',a:['公領']},
+{r:'in',t:'f',q:'天皇の位をゆずった元天皇を何というか。',a:['上皇']},
+{r:'in',t:'f',q:'上皇が中心となって行う政治を何というか。',a:['院政']},
+{r:'in',t:'f',q:'位をゆずって上皇となり、院政を始めた天皇はだれか。',a:['白河天皇','白河上皇','白河']},
+{r:'in',t:'f',q:'武装して寺院や寺院の荘園を守った僧を何というか。',a:['僧兵']},
+{r:'in',t:'f',q:'僧兵が力で訴えを通そうとしたことを何というか。',a:['強訴']},
+{r:'in',t:'f',q:'1156年、院政の実権をめぐって起きた争いを何というか。',a:['保元の乱']},
+{r:'in',t:'f',q:'保元の乱で、兄の崇徳上皇と争って勝った天皇はだれか。',a:['後白河天皇','後白河']},
+{r:'in',t:'f',q:'1159年、武士の実権争いとして起きた争いを何というか。',a:['平治の乱']},
+{r:'in',t:'f',q:'平治の乱で勝利し、平氏政権を築いた人物はだれか。',a:['平清盛']},
+{r:'in',t:'f',q:'平治の乱に敗れて討たれた源氏の武士はだれか。',a:['源義朝']},
+{r:'in',t:'f',q:'平治の乱のあと伊豆に流された、源義朝の子はだれか。',a:['源頼朝']},
+{r:'in',t:'f',q:'平清盛が行った中国との貿易を何というか。',a:['日宋貿易']},
+{r:'in',t:'f',q:'平清盛が日宋貿易のために整えた、兵庫県（神戸市）の港を何というか。',a:['大輪田泊']},
+{r:'in',t:'f',q:'平氏が一族の繁栄を願った、広島県の神社は何か。',a:['厳島神社']},
+{r:'in',t:'f',q:'1167年に平清盛が武士として初めてついた、朝廷の最高の役職は何か。',a:['太政大臣']},
+{r:'in',t:'f',q:'平清盛の娘・徳子の子で、天皇になった人物はだれか。',a:['安徳天皇','安徳']},
+{r:'in',t:'c',q:'有力農民が貴族や寺社に土地を寄進した理由として正しいものはどれか。',ch:['税負担から逃れたかったから','貴族になりたかったから','土地を売ってお金がほしかったから','国司になりたかったから']},
+{r:'in',t:'c',q:'貴族や寺社が荘園領主になるメリットとして正しいものはどれか。',ch:['年貢の一部が得られる','税を国におさめられる','武士になれる','天皇になれる']},
+{r:'in',t:'c',q:'院政の特色として正しいものはどれか。',ch:['法や慣例にとらわれない政治ができた','藤原氏が摂政として政治を行った','武士が将軍として政治を行った','上皇は政治にかかわらなかった']},
+{r:'in',t:'c',q:'保元の乱で争った人物の組み合わせとして正しいものはどれか。',ch:['崇徳上皇 ― 後白河天皇','源義朝 ― 平清盛','白河上皇 ― 後三条天皇','源頼朝 ― 平清盛']},
+{r:'in',t:'c',q:'次のできごとを古い順に並べたものはどれか。',ch:['院政の開始 → 保元の乱 → 平治の乱 → 平清盛が太政大臣に','保元の乱 → 院政の開始 → 平治の乱 → 平清盛が太政大臣に','平治の乱 → 保元の乱 → 院政の開始 → 平清盛が太政大臣に','院政の開始 → 平治の乱 → 保元の乱 → 平清盛が太政大臣に'],x:'1086年 → 1156年 → 1159年 → 1167年。'},
+{r:'in',t:'c',q:'平氏の政治に不満をもった人々として正しいものはどれか。',ch:['今まで政治をしていた貴族や、源氏などの武士','宋の商人','厳島神社の神主','安徳天皇']},
+{r:'in',t:'c',q:'院や貴族が武士に都を警備させた理由として正しいものはどれか。',ch:['僧兵の強訴に対抗するため','唐の攻撃を防ぐため','蝦夷の反乱をしずめるため','日宋貿易を守るため']},
+{r:'in',t:'e',q:'有力農民が、自分の土地を貴族や寺社に寄進したのはなぜか説明しなさい。',m:'税負担から逃れたかったため。国司より上の立場で、税を払わなくてよい権利（不輸の権）をもつ貴族や寺社に寄進し、自分は荘官として土地の管理を任された。',kw:['税負担から逃れる','不輸の権','荘官']},
+{r:'in',t:'e',q:'荘園が増えたことで起きた問題と、後三条天皇の対策を説明しなさい。',m:'税が免除される荘園が増えて国の税収が減った。後三条天皇は本当に税が免除される荘園かを調査し、荘園と国司が支配する公領を区別した。',kw:['税収の減少','荘園の調査','荘園と公領']},
+{r:'in',t:'e',q:'平清盛は、さらなる権威を得るために何を行ったか説明しなさい。',m:'娘の徳子を高倉天皇の妃とし、生まれた子を安徳天皇として即位させ、天皇の祖父として力をもった。',kw:['娘を天皇の妃','孫を天皇（安徳天皇）']},
+{r:'in',t:'e',q:'平氏が力をのばした方法を、武力・経済力・権威にふれて説明しなさい。',m:'武力：多くの西国の武士を従えた。経済力：一族を国司などにして荘園を支配し、大輪田泊を整えて日宋貿易を行った。権威：太政大臣となり、娘を天皇の妃にした。',kw:['西国の武士','荘園・日宋貿易','太政大臣・天皇の妃']},
+{r:'in',t:'e',q:'院政のころ、武士の必要性が高まったのはなぜか説明しなさい。',m:'寺院が僧兵を使って強訴を行ったため、院や貴族は武士に都を警備させた。また、保元の乱・平治の乱などの争いに武士が動員されたから。',kw:['僧兵の強訴','都の警備','保元・平治の乱']}
+];
+const QOCT=[
+// ===== No.11 絶対王政・啓蒙思想 =====
+{r:'ab',t:'f',q:'国王が絶対的な権力をもっている政治体制（16世紀以降）を何というか。',a:['絶対王政','絶対主義','絶対王制']},
+{r:'ab',t:'f',q:'絶対王政の国王が権力を支えるために整えた、強力な軍隊を何というか。',a:['常備軍']},
+{r:'ab',t:'f',q:'絶対王政の国王が、多くの役人を使って国を治めたしくみを何というか。',a:['官僚制','官僚']},
+{r:'ab',t:'f',q:'絶対王政の根拠となった、「王の権力は神から授けられたもの」という考えを何というか。',a:['王権神授説']},
+{r:'ab',t:'f',q:'特定の商人を保護し、輸出を多くするよう貿易を奨励した、絶対王政の国王の経済政策を何というか。',a:['重商主義']},
+{r:'ab',t:'f',q:'無敵艦隊を破り、東インド会社を設立したイギリスの女王はだれか。',a:['エリザベス1世','エリザベス一世']},
+{r:'ab',t:'f',q:'エリザベス1世が首長を兼任した教会を何というか。',a:['イギリス国教会','国教会','英国国教会']},
+{r:'ab',t:'f',q:'イギリスで行われた、工場に職人を集めて手作業で効率よく生産する方式を何というか。カタカナで答えなさい。',a:['マニュファクチュア'],x:'日本語では「工場制手工業」です。'},
+{r:'ab',t:'f',q:'絶対王政のころ、イギリスがマニュファクチュアで生産した主な輸出品は何か。',a:['毛織物']},
+{r:'ab',t:'f',q:'「朕は国家なり」と言ったとされるフランスの国王はだれか。',a:['ルイ14世','ルイ十四世']},
+{r:'ab',t:'f',q:'ルイ14世が無視した、フランスの議会を何というか。',a:['三部会','全国三部会']},
+{r:'ab',t:'f',q:'ルイ14世がアメリカ大陸にひらいた植民地を何というか。',a:['ルイジアナ','ルイジアナ植民地']},
+{r:'ab',t:'f',q:'フランスの繁栄を示す、ルイ14世が建てた宮殿を何というか。',a:['ベルサイユ宮殿','ヴェルサイユ宮殿','ベルサイユ','ヴェルサイユ']},
+{r:'ab',t:'f',q:'スウェーデンを破るなど西方へ進出し、ロシアを強国にした皇帝はだれか。',a:['ピョートル1世','ピョートル一世','ピョートル大帝']},
+{r:'ab',t:'f',q:'ピョートル1世が「ヨーロッパの窓口」として都を移した都市はどこか。',a:['ペテルブルク','サンクトペテルブルク','ペテルスブルク']},
+{r:'ab',t:'f',q:'英仏とは違い、ロシアのピョートル1世が強化した制度は何か。',a:['農奴制']},
+{r:'ab',t:'f',q:'宗教改革をめぐって起こり、ドイツが統一されない原因となった戦争（1618〜1648）を何というか。',a:['30年戦争','三十年戦争']},
+{r:'ab',t:'f',q:'30年戦争を終わらせた条約を何というか。',a:['ウェストファリア条約','ウエストファリア条約']},
+{r:'ab',t:'f',q:'絶対王政を倒し、市民（国民）が中心の自由な社会に変えることを何というか。',a:['市民革命']},
+{r:'ab',t:'f',q:'絶対王政を否定し、合理的な社会を目指す考えを何というか。',a:['啓蒙思想']},
+{r:'ab',t:'f',q:'『統治二論』を書いたイギリスの思想家はだれか。',a:['ロック','ジョン・ロック']},
+{r:'ab',t:'f',q:'『法の精神』を書いたフランスの思想家はだれか。',a:['モンテスキュー']},
+{r:'ab',t:'f',q:'『社会契約論』を書いたフランスの思想家はだれか。',a:['ルソー']},
+{r:'ab',t:'f',q:'ロックが認めた、「政府が不公正な場合は革命を起こしてもよい」という権利を何というか。',a:['革命権','抵抗権']},
+{r:'ab',t:'f',q:'モンテスキューが説いた、政府・議会・裁判所に権力をわける考えを何というか。',a:['三権分立']},
+{r:'ab',t:'f',q:'ルソーが説いた、「国家の主役は国王ではなく国民」という考えを何というか。',a:['国民主権','人民主権']},
+{r:'ab',t:'c',q:'思想家と、その考えが影響を与えたできごとの組み合わせとして正しいものはどれか。',ch:['ルソー ― フランス革命','ロック ― フランス革命','モンテスキュー ― 名誉革命','ルソー ― アメリカ独立革命']},
+{r:'ab',t:'c',q:'モンテスキューの考えが影響を与えたものはどれか。',ch:['アメリカ合衆国憲法','権利の請願','ナポレオン法典','奴隷解放宣言']},
+{r:'ab',t:'c',q:'「三大市民革命」にあてはまらないものはどれか。',ch:['産業革命','イギリス革命','アメリカ独立革命','フランス革命']},
+{r:'ab',t:'c',q:'重商主義をとった国々が植民地獲得競争を行うようになった理由として正しいものはどれか。',ch:['市場と原料供給地を求めたから','議会と対立したから','宗教改革を広めたいから','農奴制を強化したいから']},
+{r:'ab',t:'c',q:'ルイ14世について正しいものはどれか。',ch:['王権神授説を唱え、三部会を無視した','東インド会社を初めて設立した','農奴制を強化し、ペテルブルクに遷都した','議会の権利を法律で認めた']},
+{r:'ab',t:'c',q:'イタリアが統一されなかった理由として正しいものはどれか。',ch:['ローマ教皇や都市などが独自に国を作っていたから','30年戦争で国土が荒れたから','ナポレオンに支配されていたから','イギリスの植民地だったから']},
+{r:'ab',t:'e',q:'絶対王政のもとで、国王と議会が対立しがちだったのはなぜか説明しなさい。',m:'国王が王権神授説を根拠に絶対的な権力をもち、議会で話し合って政治を決めるのではなく、国王の考えで政治を進めようとしたから。',kw:['王権神授説','絶対的な権力','議会で話し合わない']},
+{r:'ab',t:'e',q:'重商主義が植民地獲得競争につながったのはなぜか説明しなさい。',m:'重商主義では特定の商人を保護して輸出を多くしようとしたため、製品を売る市場と原料を手に入れる土地（原料供給地）が必要になり、植民地を求めたから。',kw:['輸出を多く','市場','原料供給地']},
+// ===== No.12 イギリス革命 =====
+{r:'uk',t:'f',q:'1642〜1649年にイギリスで起こった、清教徒革命ともよばれる革命を何というか。',a:['ピューリタン革命','清教徒革命']},
+{r:'uk',t:'f',q:'ピューリタン革命の中心となった、地主・商工業者などの人々を何とよぶか。',a:['市民階級']},
+{r:'uk',t:'f',q:'1628年、議会が「勝手に税金をかけない・勝手に逮捕しない」ことを王に頼んだ文書を何というか。',a:['権利の請願']},
+{r:'uk',t:'f',q:'権利の請願に反発して議会を閉鎖し、のちに処刑された国王はだれか。',a:['チャールズ1世','チャールズ一世']},
+{r:'uk',t:'f',q:'ピューリタン革命で議会派を指導し、国王を処刑した人物はだれか。',a:['クロムウェル','オリバー・クロムウェル']},
+{r:'uk',t:'f',q:'国王が処刑され王政が廃止されたあと、イギリスはどのような政治になったか。',a:['共和政','共和制']},
+{r:'uk',t:'f',q:'クロムウェルの死後、国王に復帰した人物はだれか。',a:['チャールズ2世','チャールズ二世']},
+{r:'uk',t:'f',q:'議会を無視し、名誉革命でフランスへ亡命したイギリスの国王はだれか。',a:['ジェームズ2世','ジェームズ二世']},
+{r:'uk',t:'f',q:'議会が新しい国王（メアリとその夫）を迎えた国はどこか。',a:['オランダ']},
+{r:'uk',t:'f',q:'1688年、血を流さずに国王を交代させた革命を何というか。',a:['名誉革命']},
+{r:'uk',t:'f',q:'1689年、ウィリアム3世とメアリ2世が議会の権利を法律で認めたものを何というか。',a:['権利の章典','権利章典']},
+{r:'uk',t:'f',q:'権利の章典によって誕生した「王は君臨すれども（　）せず」という伝統。（　）に入る語は何か。',a:['統治']},
+{r:'uk',t:'f',q:'権利の章典が基礎となった、国王も法に従う政治のしくみを何というか。',a:['立憲君主制','立憲君主政']},
+{r:'uk',t:'c',q:'クロムウェルの死後、チャールズ2世が国王に復帰できた理由として正しいものはどれか。',ch:['民衆がクロムウェルによる独裁政治に不満をもっていたから','議会がオランダから国王を迎えたから','フランスが軍隊を送ったから','チャールズ2世が権利の章典を出したから']},
+{r:'uk',t:'c',q:'名誉革命の翌年に即位した国王の組み合わせとして正しいものはどれか。',ch:['ウィリアム3世とメアリ2世','チャールズ1世とチャールズ2世','エリザベス1世とジェームズ2世','ルイ14世とルイ16世']},
+{r:'uk',t:'c',q:'権利の章典の内容としてあてはまらないものはどれか。',ch:['国王は議会の承認がなくても課税できる','国王は議会の承認なしに法律を停止することはできない','議会における言論の自由は守られなければならない','議会はしばしば開かれなければならない'],x:'権利の章典では「国王は議会の承認なしに課税することはできない」とされました。'},
+{r:'uk',t:'c',q:'次のできごとを古い順に正しく並べたものはどれか。',ch:['権利の請願 → ピューリタン革命 → 名誉革命 → 権利の章典','ピューリタン革命 → 権利の請願 → 権利の章典 → 名誉革命','名誉革命 → 権利の請願 → ピューリタン革命 → 権利の章典','権利の請願 → 名誉革命 → ピューリタン革命 → 権利の章典'],x:'1628年 → 1642年 → 1688年 → 1689年。'},
+{r:'uk',t:'c',q:'ピューリタン革命の背景として、プリントにあげられているものはどれか。',ch:['重商主義への不満','奴隷制への反対','産業革命による労働問題','ナポレオンの支配']},
+{r:'uk',t:'e',q:'名誉革命と権利の章典によって、イギリスの政治はどのように変わったか説明しなさい。',m:'権利の章典で、国王は議会の承認なしに法律を停止したり課税したりできなくなった。「王は君臨すれども統治せず」の伝統が生まれ、立憲君主制の基礎となった。',kw:['議会の承認','王は君臨すれども統治せず','立憲君主制']},
+{r:'uk',t:'e',q:'チャールズ2世が国王に復帰できた理由を説明しなさい。',m:'クロムウェルが共和政のもとで独裁政治を行ったため、民衆が不満をもっていたから。',kw:['クロムウェル','独裁政治','民衆の不満']},
+// ===== No.12 アメリカ独立革命 =====
+{r:'us',t:'f',q:'17世紀初め、イギリス人がアメリカに移住するときに乗った船の名前は何か。',a:['メイフラワー号','メイフラワー']},
+{r:'us',t:'f',q:'イギリス人に土地を奪われた、アメリカの先住民を何というか。',a:['ネイティブアメリカン','ネイティブ・アメリカン','インディアン']},
+{r:'us',t:'f',q:'イギリス人が約100年間でつくった植民地はいくつあったか。（数字で）',a:['13','十三']},
+{r:'us',t:'f',q:'1765年、イギリス本国が植民地の印刷物に課税した法律を何というか。',a:['印紙法']},
+{r:'us',t:'f',q:'イギリスの課税に対して植民地側が唱えたスローガン「（　）なくして課税なし」。（　）に入る語は何か。',a:['代表']},
+{r:'us',t:'f',q:'1773年、茶税に反発した人々が茶をボストン港に投げ捨てた事件を何というか。',a:['ボストン茶会事件','ボストンティーパーティー']},
+{r:'us',t:'f',q:'アメリカ独立戦争で総司令官をつとめた人物はだれか。',a:['ワシントン','ジョージ・ワシントン']},
+{r:'us',t:'f',q:'1776年7月4日に発表された宣言を何というか。',a:['アメリカ独立宣言','独立宣言']},
+{r:'us',t:'f',q:'アメリカ独立宣言を起草した人物はだれか。',a:['ジェファソン','ジェファーソン','トマス・ジェファソン']},
+{r:'us',t:'f',q:'1787年に定められた、三権分立を規定した憲法を何というか。',a:['アメリカ合衆国憲法','合衆国憲法']},
+{r:'us',t:'f',q:'皇帝や国王などの君主がいない政治を何というか。',a:['共和政','共和制']},
+{r:'us',t:'f',q:'アメリカ合衆国憲法で採用された、国民が選んだ代表が国を治めるしくみを何というか。',a:['大統領制']},
+{r:'us',t:'c',q:'イギリス人がアメリカに移住してきた理由として、プリントにあげられているものはどれか。',ch:['ピューリタンだったから','金を求めたから','奴隷として連れてこられたから','フランスから逃げてきたから']},
+{r:'us',t:'c',q:'ボストン茶会事件で投げ捨てられたのは、どこの茶か。',ch:['イギリス東インド会社','フランス東インド会社','オランダ東インド会社','スペインの商人']},
+{r:'us',t:'c',q:'アメリカ独立宣言に影響を与えた思想家と、その考えの組み合わせとして正しいものはどれか。',ch:['ロック ― 革命権','ルソー ― 三権分立','モンテスキュー ― 国民主権','ロック ― 王権神授説']},
+{r:'us',t:'c',q:'イギリスがアメリカの独立を承認した年はどれか。',ch:['1783年','1776年','1775年','1787年']},
+{r:'us',t:'c',q:'「代表なくして課税なし」の意味として正しいものはどれか。',ch:['本国の議会に代表を送っていないのに、税をかけるのはおかしい','代表者がいなければ税を納めなくてよい','税を納めた人だけが代表になれる','植民地の議会が本国に課税できる']},
+{r:'us',t:'e',q:'植民地の人々が「代表なくして課税なし」と唱えて抗議したのはなぜか説明しなさい。',m:'イギリス本国の議会に13植民地は代表を送って参加していないのに、本国が印紙法などで勝手に税金をかけたから。',kw:['本国の議会','代表を送っていない','勝手に課税']},
+{r:'us',t:'e',q:'アメリカ独立革命が「市民革命」ともいえる理由を説明しなさい。',m:'イギリスから独立すると同時に、三権分立を定めた合衆国憲法をつくり、君主のいない共和政（大統領制）を実現したから。',kw:['独立と同時','合衆国憲法・三権分立','共和政']},
+// ===== No.13 フランス革命・ナポレオン =====
+{r:'fr',t:'f',q:'フランス革命の背景となった、絶対王政とアメリカ独立戦争の支援による国の状態を何というか。',a:['財政難','財政危機','財政赤字']},
+{r:'fr',t:'f',q:'革命前のフランスで、平民は第何身分とされていたか。（数字で）',a:['3','第3身分','三','第三身分']},
+{r:'fr',t:'f',q:'1789年、貴族にも課税しようとしたフランスの国王はだれか。',a:['ルイ16世','ルイ十六世']},
+{r:'fr',t:'f',q:'1789年に再開された、3つの身分から構成されるフランスの議会を何というか。',a:['三部会','全国三部会']},
+{r:'fr',t:'f',q:'三部会を離脱した平民が結成した議会を何というか。',a:['国民議会']},
+{r:'fr',t:'f',q:'憲法が制定されるまで国民議会を解散しないと約束したできごとを何というか。',a:['球戯場の誓い','テニスコートの誓い']},
+{r:'fr',t:'f',q:'1789年7月14日、平民たちが襲撃した、政治犯を収容する建物は何か。',a:['バスチーユ牢獄','バスティーユ牢獄','バスチーユ','バスティーユ']},
+{r:'fr',t:'f',q:'1789年8月、国民議会が発表した宣言を何というか。',a:['フランス人権宣言','人権宣言']},
+{r:'fr',t:'f',q:'フランス人権宣言を起草した人物はだれか。',a:['ラファイエット']},
+{r:'fr',t:'f',q:'1791年、国王一家が逃亡しようとした国はどこか。',a:['オーストリア']},
+{r:'fr',t:'f',q:'1792年、苦戦したフランスで国民が結成した軍隊を何というか。',a:['義勇軍']},
+{r:'fr',t:'f',q:'1793年10月に処刑された、ルイ16世の王妃はだれか。',a:['マリー・アントワネット','マリーアントワネット']},
+{r:'fr',t:'f',q:'ナポレオンの出身地である島はどこか。',a:['コルシカ島','コルシカ']},
+{r:'fr',t:'f',q:'1804年に制定された、所有権の不可侵や法の下の平等を定めた法典を何というか。',a:['ナポレオン法典','フランス民法典','民法典']},
+{r:'fr',t:'f',q:'国民投票で皇帝となったナポレオンは、何とよばれたか。',a:['ナポレオン1世','ナポレオン一世']},
+{r:'fr',t:'f',q:'1812年、ナポレオンが大失敗した遠征はどこへの遠征か。',a:['ロシア','ロシア遠征']},
+{r:'fr',t:'f',q:'敗北したナポレオンが最初に流された、地中海の島はどこか。',a:['エルバ島','エルバ']},
+{r:'fr',t:'f',q:'ナポレオンが最後に流された、南大西洋の島はどこか。',a:['セントヘレナ島','セントヘレナ']},
+{r:'fr',t:'f',q:'1814年、ナポレオンの失脚後の混乱を収めるために開かれた会議を何というか。',a:['ウィーン会議']},
+{r:'fr',t:'c',q:'革命前のフランスで「特権身分」とされた身分の組み合わせはどれか。',ch:['聖職者と貴族','貴族と平民','聖職者と平民','国王と平民']},
+{r:'fr',t:'c',q:'フランス人権宣言の内容として正しいものはどれか。',ch:['あらゆる主権の原理は、本来、国民の中にある','国王の権力は神から授けられたものである','国王は君臨すれども統治せず','議会はしばしば開かれなければならない'],x:'「議会はしばしば開かれなければならない」はイギリスの権利の章典です。'},
+{r:'fr',t:'c',q:'次のできごとを古い順に正しく並べたものはどれか。',ch:['球戯場の誓い → バスチーユ牢獄襲撃 → 人権宣言 → 王政廃止','バスチーユ牢獄襲撃 → 球戯場の誓い → 人権宣言 → 王政廃止','人権宣言 → 球戯場の誓い → バスチーユ牢獄襲撃 → 王政廃止','球戯場の誓い → 人権宣言 → 王政廃止 → バスチーユ牢獄襲撃'],x:'1789年6月 → 1789年7月 → 1789年8月 → 1792年。'},
+{r:'fr',t:'c',q:'オーストリアなどの周辺諸国がフランス革命に干渉した理由として正しいものはどれか。',ch:['革命が自分の国に広がるのをおそれたから','フランスの植民地を奪いたかったから','ナポレオンをたおしたかったから','ルイ16世が助けを求めなかったから']},
+{r:'fr',t:'c',q:'ナポレオンが政権をにぎることができた理由として正しいものはどれか。',ch:['外国への遠征で活躍し、人気を得たから','国王の子どもだったから','三部会で選ばれたから','イギリスの支援を受けたから']},
+{r:'fr',t:'c',q:'ナポレオンの支配がヨーロッパに与えた影響として正しいものはどれか。',ch:['自由・平等の考えが広がる一方、各国で国民意識が高まった','各国で絶対王政が強まった','ヨーロッパ全体がイギリスの支配下に入った','各国で奴隷制が広まった']},
+{r:'fr',t:'c',q:'ナポレオンが支配できなかった国はどれか。',ch:['イギリス','オーストリア','スペイン','プロイセン']},
+{r:'fr',t:'e',q:'フランス革命が起こった背景を、身分と財政にふれて説明しなさい。',m:'絶対王政とアメリカ独立戦争の支援で財政難となり、特権身分の聖職者・貴族ではなく平民に重い税がかけられた。さらに議決方式をめぐって貴族と平民が対立し、平民の不満が高まったから。',kw:['財政難','平民へ重税','特権身分（聖職者・貴族）']},
+{r:'fr',t:'e',q:'1792年にフランスで国民意識が高まった理由を説明しなさい。',m:'革命に干渉するオーストリアに宣戦布告したが苦戦したため、国民が義勇軍を結成して自分たちで国を守ろうとしたから。',kw:['オーストリアとの戦争','苦戦','義勇軍']},
+{r:'fr',t:'e',q:'ナポレオン法典にはどのような意義があるか説明しなさい。',m:'所有権の不可侵や法の下の平等を定めており、フランス革命の成果を法律として表したものだから。',kw:['所有権の不可侵','法の下の平等','フランス革命の成果']},
+// ===== No.14 産業革命 =====
+{r:'ir',t:'f',q:'手作業ではなく、機械を使って大量生産するようになった変化を何というか。',a:['産業革命']},
+{r:'ir',t:'f',q:'産業革命によって、工場制手工業から何へ変化したか。',a:['工場制機械工業']},
+{r:'ir',t:'f',q:'大航海時代以降、イギリス東インド会社がインドから輸入した製品は何か。',a:['綿織物']},
+{r:'ir',t:'f',q:'インドからの輸入が多かったころのイギリスの貿易は、黒字・赤字のどちらだったか。',a:['赤字']},
+{r:'ir',t:'f',q:'綿糸を作る機械を何というか。',a:['紡績機']},
+{r:'ir',t:'f',q:'綿織物など、生活に使う軽いものを作る工業を何というか。',a:['軽工業']},
+{r:'ir',t:'f',q:'18世紀後半に蒸気機関を改良した人物はだれか。',a:['ワット','ジェームズ・ワット']},
+{r:'ir',t:'f',q:'蒸気機関の燃料は何か。',a:['石炭']},
+{r:'ir',t:'f',q:'蒸気機関を使って布を織る力織機を発明した人物はだれか。',a:['カートライト']},
+{r:'ir',t:'f',q:'機械の製造のために発達した、鉄を作る工業を何というか。',a:['鉄鋼業']},
+{r:'ir',t:'f',q:'蒸気船を発明した人物はだれか。',a:['フルトン']},
+{r:'ir',t:'f',q:'蒸気機関車を改良した人物はだれか。',a:['スティーブンソン','スチーブンソン','スティーヴンソン']},
+{r:'ir',t:'f',q:'産業革命を達成したイギリスは「世界の（　）」とよばれた。（　）に入る語は何か。',a:['工場']},
+{r:'ir',t:'f',q:'工場の持ち主で、利潤を求めて労働者をやとう人を何というか。',a:['資本家']},
+{r:'ir',t:'f',q:'産業革命で広まった、だれでも経済活動ができる経済のしくみを何というか。',a:['資本主義']},
+{r:'ir',t:'f',q:'平等な社会を目指す思想を何というか。',a:['社会主義']},
+{r:'ir',t:'f',q:'『資本論』を出版したドイツの人物はだれか。',a:['マルクス','カール・マルクス']},
+{r:'ir',t:'f',q:'1833年にイギリスで成立した、未成年の夜間労働を禁止するなどした法律を何というか。',a:['工場法']},
+{r:'ir',t:'f',q:'政治に参加する権利（選挙権など）を何というか。',a:['参政権']},
+{r:'ir',t:'f',q:'1838〜48年に、イギリスの労働者が政治改革を求めた運動を何というか。',a:['チャーティスト運動']},
+{r:'ir',t:'f',q:'19世紀のイギリスで、貴族・地主が支持した政党を何というか。',a:['保守党']},
+{r:'ir',t:'f',q:'19世紀のイギリスで、資本家が支持した政党を何というか。',a:['自由党']},
+{r:'ir',t:'f',q:'2つの大きな政党が交代で政権をになう政治を何というか。',a:['二大政党制']},
+{r:'ir',t:'f',q:'特定の農作物の生産・輸出に依存する経済を何というか。',a:['モノカルチャー経済','モノカルチャー']},
+{r:'ir',t:'f',q:'砂糖・タバコ・コーヒー・綿花などを栽培する大農場をカタカナで何というか。',a:['プランテーション']},
+{r:'ir',t:'c',q:'イギリスが綿織物の機械を発明した理由として正しいものはどれか。',ch:['綿織物を国内で大量に作り、安く売るため','毛織物の輸出をやめるため','インドに綿花を売るため','労働者の数を減らすため']},
+{r:'ir',t:'c',q:'18世紀後半の機械の動力の変化として正しいものはどれか。',ch:['水力から蒸気力へ','蒸気力から水力へ','人力から電力へ','水力から石油へ']},
+{r:'ir',t:'c',q:'第1回選挙法改正（1832年）で参政権を得たのはだれか。',ch:['資本家','都市の労働者','女性','農民']},
+{r:'ir',t:'c',q:'第2回選挙法改正（1867年）で参政権を得たのはだれか。',ch:['都市の労働者','資本家','貴族','女性']},
+{r:'ir',t:'c',q:'産業革命のころ、人口が増えた都市で流行した伝染病はどれか。',ch:['コレラ','インフルエンザ','結核','マラリア']},
+{r:'ir',t:'c',q:'産業革命による経済の変化として正しいものはどれか。',ch:['重商主義から資本主義の時代へ','資本主義から重商主義の時代へ','工業社会から農業社会へ','社会主義から資本主義へ']},
+{r:'ir',t:'c',q:'産業革命のころの労働者の様子として正しくないものはどれか。',ch:['労働時間が法律で短く守られていた','長時間労働が多かった','低賃金で働かされた','子どもも働かされた']},
+{r:'ir',t:'e',q:'イギリスで産業革命が始まった流れを、綿織物にふれて説明しなさい。',m:'インドから綿織物を多く輸入して貿易が赤字になったため、綿織物を国内で生産しようとした。安く売るには大量に作る必要があり、紡績機や織機などの機械が発明されて大量生産ができるようになった。',kw:['綿織物の輸入','赤字','国産化','機械で大量生産']},
+{r:'ir',t:'e',q:'産業革命によって労働者にどのような問題が起きたか説明しなさい。',m:'資本家が利潤を求めたため、労働者は長時間・低賃金で働かされ、子どもも働かされた。都市では住宅が密集し、水道やトイレが不十分でコレラなどの伝染病が流行した。',kw:['長時間・低賃金','児童労働','都市の生活環境','伝染病']},
+{r:'ir',t:'e',q:'イギリスで参政権がどのように広がったか説明しなさい。',m:'以前は貴族だけが参政権をもっていたが、1832年の第1回選挙法改正で資本家に、労働者のチャーティスト運動を経て、1867年の第2回選挙法改正で都市の労働者に参政権が認められた。',kw:['貴族のみ','第1回＝資本家','第2回＝都市の労働者']},
+// ===== No.15 19世紀のヨーロッパ =====
+{r:'eu',t:'f',q:'ナポレオンが地位や立場を失うことを何というか。',a:['失脚']},
+{r:'eu',t:'f',q:'ウィーン会議の結果、フランスで復活した王家は何か。',a:['ブルボン家','ブルボン朝','ブルボン']},
+{r:'eu',t:'f',q:'1830年にフランスで国王が国外追放された革命を何というか。',a:['七月革命','7月革命']},
+{r:'eu',t:'f',q:'「民衆を導く自由の女神」をえがいた画家はだれか。',a:['ドラクロワ']},
+{r:'eu',t:'f',q:'七月革命のあとに誕生した、自由主義者のフランス国王はだれか。',a:['ルイ＝フィリップ','ルイ・フィリップ','ルイフィリップ']},
+{r:'eu',t:'f',q:'1848年、労働者らも立ち上がり、フランスが再び共和政となった革命を何というか。',a:['二月革命','2月革命']},
+{r:'eu',t:'f',q:'二月革命で実現した、一定の年齢以上の男性すべてが投票できる選挙を何というか。',a:['普通選挙']},
+{r:'eu',t:'f',q:'1852年に皇帝として即位した、ナポレオンの甥はだれか。',a:['ナポレオン3世','ナポレオン三世','ルイ＝ナポレオン']},
+{r:'eu',t:'f',q:'イタリア統一の中心となった王国はどこか。',a:['サルデーニャ王国','サルデーニャ']},
+{r:'eu',t:'f',q:'イタリアを統一した首相はだれか。',a:['カヴール','カブール']},
+{r:'eu',t:'f',q:'1861年に成立したイタリアの国を何というか。',a:['イタリア王国']},
+{r:'eu',t:'f',q:'ドイツ統一の中心となった王国はどこか。',a:['プロイセン王国','プロイセン']},
+{r:'eu',t:'f',q:'ドイツ統一を進めたプロイセンの首相はだれか。',a:['ビスマルク']},
+{r:'eu',t:'f',q:'1871年に成立した国を何というか。',a:['ドイツ帝国']},
+{r:'eu',t:'f',q:'18世紀に農奴制を強化したロシアの皇帝（女帝）はだれか。',a:['エカチェリーナ2世','エカチェリーナ二世','エカテリーナ2世']},
+{r:'eu',t:'f',q:'冬でも凍らない港を何というか。',a:['不凍港']},
+{r:'eu',t:'f',q:'不凍港を探すためのロシアの外交政策を何というか。',a:['南下政策']},
+{r:'eu',t:'f',q:'1853〜56年、地中海に進出しようとしたロシアと英仏が戦った戦争を何というか。',a:['クリミア戦争']},
+{r:'eu',t:'f',q:'クリミア戦争で従軍看護師として活躍したイギリスの女性はだれか。',a:['ナイチンゲール']},
+{r:'eu',t:'f',q:'クリミア戦争に敗れたロシアが、1861年に行った改革は何か。',a:['農奴解放','農奴解放令']},
+{r:'eu',t:'c',q:'プロイセン中心のドイツ統一に反対した国の組み合わせとして正しいものはどれか。',ch:['オーストリアとフランス','イギリスとロシア','イタリアとスペイン','オーストリアとロシア']},
+{r:'eu',t:'c',q:'プロイセン憲法（1851年）がもとになったものはどれか。',ch:['大日本帝国憲法','アメリカ合衆国憲法','ナポレオン法典','権利の章典']},
+{r:'eu',t:'c',q:'ロシアの南下政策の目標とされた地域はどれか。',ch:['地中海沿岸','北海沿岸','カリブ海沿岸','インド洋沿岸']},
+{r:'eu',t:'c',q:'クリミア戦争の結果として正しいものはどれか。',ch:['ロシアが敗北し、近代化に着手した','ロシアが勝利し、地中海を支配した','フランスが敗北し、王政が復活した','イギリスが敗北し、植民地を失った']},
+{r:'eu',t:'c',q:'次のフランスのできごとを古い順に正しく並べたものはどれか。',ch:['ウィーン会議 → 七月革命 → 二月革命 → ナポレオン3世の即位','七月革命 → ウィーン会議 → 二月革命 → ナポレオン3世の即位','ウィーン会議 → 二月革命 → 七月革命 → ナポレオン3世の即位','二月革命 → 七月革命 → ウィーン会議 → ナポレオン3世の即位'],x:'1814〜15年 → 1830年 → 1848年 → 1852年。'},
+{r:'eu',t:'c',q:'ドイツが長く統一されなかったきっかけとなった戦争はどれか。',ch:['30年戦争','クリミア戦争','南北戦争','七年戦争']},
+{r:'eu',t:'e',q:'ロシアの南下政策とはどのような政策か。また、英仏がそれに反発したのはなぜか説明しなさい。',m:'冬でも凍らない港（不凍港）を求めて南へ進出し、地中海沿岸を目指した外交政策。ロシアが地中海に進出すると英仏の利益がおびやかされるため反発した。',kw:['不凍港','地中海沿岸','英仏の反発']},
+{r:'eu',t:'e',q:'クリミア戦争のあと、ロシアはどのように変わったか説明しなさい。',m:'敗北したロシアは近代化に着手し、1861年に農奴解放を行い、産業革命が進むようになった。',kw:['敗北','近代化','農奴解放']},
+// ===== No.15 19世紀のアメリカ大陸 =====
+{r:'am',t:'f',q:'ラテンアメリカの独立運動の中心となった、南米生まれの白人を何というか。',a:['クリオーリョ']},
+{r:'am',t:'f',q:'アメリカで開拓が進められた西部の未開拓地を何というか。',a:['フロンティア']},
+{r:'am',t:'f',q:'1848年にアメリカが獲得し、金が発見された地域はどこか。',a:['カリフォルニア']},
+{r:'am',t:'f',q:'金を求めて西海岸に移住者が殺到したできごとを何というか。',a:['ゴールドラッシュ']},
+{r:'am',t:'f',q:'イギリスに対抗し自国製品を売りたい北部が主張した貿易は何か。',a:['保護貿易']},
+{r:'am',t:'f',q:'イギリスと協調し綿花を輸出したい南部が主張した貿易は何か。',a:['自由貿易']},
+{r:'am',t:'f',q:'北部が支持した政党は何か。',a:['共和党']},
+{r:'am',t:'f',q:'南部が支持した政党は何か。',a:['民主党']},
+{r:'am',t:'f',q:'1861年に始まった、アメリカの北部と南部の戦争を何というか。',a:['南北戦争']},
+{r:'am',t:'f',q:'1860年に大統領に当選した共和党の人物はだれか。',a:['リンカーン','リンカン','エイブラハム・リンカーン']},
+{r:'am',t:'f',q:'リンカーンの当選に反発した南部がつくった国を何というか。',a:['アメリカ連合国']},
+{r:'am',t:'f',q:'1862年に制定され、西部農民が北部を支持するきっかけとなった法律を何というか。',a:['ホームステッド法']},
+{r:'am',t:'f',q:'1863年、リンカーンが発表した宣言を何というか。',a:['奴隷解放宣言']},
+{r:'am',t:'f',q:'1863年、北部が南部に勝利し、リンカーンが演説を行った戦いを何というか。',a:['ゲティスバーグの戦い','ゲティスバーグ']},
+{r:'am',t:'f',q:'南北戦争後も人種差別を続けた、人種隔離制度の法律を何というか。',a:['ジム＝クロウ法','ジム・クロウ法','ジムクロウ法']},
+{r:'am',t:'c',q:'ラテンアメリカ諸国の独立の背景としてあてはまるものはどれか。',ch:['ナポレオン戦争によるポルトガル・スペインの混乱','イギリスの産業革命','ロシアの南下政策','ドイツの統一']},
+{r:'am',t:'c',q:'南部がイギリスに輸出したかった作物はどれか。',ch:['綿花','小麦','茶','毛織物']},
+{r:'am',t:'c',q:'北部と南部の違いとして正しいものはどれか。',ch:['北部は商工業中心で奴隷制に反対、南部は農業中心で奴隷制に賛成','北部は農業中心で奴隷制に賛成、南部は商工業中心で奴隷制に反対','北部も南部も奴隷制に賛成','北部は自由貿易、南部は保護貿易を主張']},
+{r:'am',t:'c',q:'南北戦争の最初のころに有利だったのはどちらか。',ch:['南部','北部','西部','イギリス']},
+{r:'am',t:'c',q:'奴隷解放宣言の効果として正しいものはどれか。',ch:['国内外が北部を支持した','南部が戦争に勝利した','西部がアメリカ連合国に加わった','イギリスが南部を支持した']},
+{r:'am',t:'c',q:'リンカーンの演説の言葉として正しいものはどれか。',ch:['人民の、人民による、人民のための政治','代表なくして課税なし','朕は国家なり','王は君臨すれども統治せず']},
+{r:'am',t:'c',q:'南北戦争後も人種差別が続いたことを示すものの組み合わせはどれか。',ch:['ジム＝クロウ法とKKK','ホームステッド法とゴールドラッシュ','権利の章典と人権宣言','工場法と選挙法改正']},
+{r:'am',t:'e',q:'北部が奴隷制に反対し、南部が賛成したのはなぜか説明しなさい。',m:'北部は工業化を進めるため、奴隷ではなく自由に働く労働者が必要だった。南部は綿花などのプランテーション（大農場）で働かせるために奴隷が必要だったから。',kw:['北部＝工業化・労働者','南部＝プランテーション・奴隷']},
+{r:'am',t:'e',q:'南北戦争で、はじめ不利だった北部が勝利できた理由を説明しなさい。',m:'リンカーンがホームステッド法を制定して西部農民の支持を得て、さらに奴隷解放宣言を発表して国内外の支持を集めたから。',kw:['ホームステッド法＝西部農民','奴隷解放宣言＝国内外の支持']},
+// ===== No.16 科学と文化 =====
+{r:'cul',t:'f',q:'「万有引力の法則」を発見したイギリスの科学者はだれか。',a:['ニュートン']},
+{r:'cul',t:'f',q:'X線を発見し、第1回ノーベル物理学賞を受賞したドイツの科学者はだれか。',a:['レントゲン']},
+{r:'cul',t:'f',q:'放射性物質ラジウムを発見した夫妻はだれか。',a:['キュリー夫妻','キュリー']},
+{r:'cul',t:'f',q:'『種の起源』を書いたイギリスの科学者はだれか。',a:['ダーウィン','ダーウイン']},
+{r:'cul',t:'f',q:'ダーウィンが主張した、「人類は猿から進化して生まれた」という考えを何というか。',a:['進化論']},
+{r:'cul',t:'f',q:'発明されたことで病原菌が発見されるようになった器具は何か。',a:['顕微鏡']},
+{r:'cul',t:'f',q:'都市の衛生を改善するために整備されたものは何か。',a:['下水道']},
+{r:'cul',t:'f',q:'電信機を発明したアメリカの人物はだれか。',a:['モールス','モース']},
+{r:'cul',t:'f',q:'電話機を発明したアメリカの人物はだれか。',a:['グラハム・ベル','ベル','グラハムベル']},
+{r:'cul',t:'f',q:'ダイナマイトを発明したスウェーデンの人物はだれか。',a:['ノーベル']},
+{r:'cul',t:'f',q:'18世紀末〜19世紀前半に広まった、人間の感情や想像力を重視する芸術の考えを何というか。',a:['ロマン主義']},
+{r:'cul',t:'f',q:'『レ・ミゼラブル』を書いたフランスの作家はだれか。',a:['ユーゴー','ユゴー','ヴィクトル・ユーゴー']},
+{r:'cul',t:'f',q:'19世紀後半に広まった、人間や社会をありのままに描く芸術の考えを何というか。',a:['自然主義']},
+{r:'cul',t:'f',q:'『罪と罰』を書いたロシアの作家はだれか。',a:['ドストエフスキー']},
+{r:'cul',t:'f',q:'19世紀末に登場した、色彩が明るい絵をえがいた画家たちを何派というか。',a:['印象派']},
+{r:'cul',t:'f',q:'「睡蓮」をえがいたフランスの画家はだれか。',a:['モネ']},
+{r:'cul',t:'f',q:'「ひまわり」「タンギー爺さん」をえがいたオランダの画家はだれか。',a:['ゴッホ']},
+{r:'cul',t:'f',q:'ゴッホやモネの作品にえがかれた、日本の絵画を何というか。',a:['浮世絵']},
+{r:'cul',t:'f',q:'19世紀の欧米で起こった日本ブームを何というか。',a:['ジャポニスム','ジャポニズム']},
+{r:'cul',t:'f',q:'ゴッホがまねてえがいた「名所江戸百景 亀戸梅屋敷」の作者はだれか。',a:['歌川広重','広重','安藤広重']},
+{r:'cul',t:'c',q:'キュリー夫妻の出身国はどこか。',ch:['ポーランド','フランス','ドイツ','イギリス']},
+{r:'cul',t:'c',q:'ダーウィンの進化論が人々に衝撃を与えた理由として正しいものはどれか。',ch:['聖書の記述を歴史そのものと信じていた人々がいたから','電話で世界中に広まったから','ナポレオンが禁止したから','産業革命を止めることになったから']},
+{r:'cul',t:'c',q:'人物と業績の組み合わせとして正しいものはどれか。',ch:['ノーベル ― ダイナマイト','モールス ― 電話機','ベル ― 電信機','レントゲン ― ラジウム']},
+{r:'cul',t:'c',q:'人物と国の組み合わせとして正しいものはどれか。',ch:['ゴッホ ― オランダ','モネ ― イギリス','ニュートン ― ドイツ','ユーゴー ― ロシア']},
+{r:'cul',t:'c',q:'ロマン主義の作品はどれか。',ch:['『レ・ミゼラブル』','『罪と罰』','「睡蓮」','『種の起源』']},
+{r:'cul',t:'e',q:'日本の絵画（浮世絵）の影響を受けた作品が、18世紀以前ではなく19世紀に登場したのはなぜか説明しなさい。',m:'18世紀以前の日本は鎖国政策で海外との交流が制限されていたが、19世紀半ばに開国したことで海外との交流が盛んになり、浮世絵がヨーロッパに伝わったから。',kw:['鎖国','開国','海外との交流']},
+{r:'cul',t:'e',q:'顕微鏡の発明と下水道の整備は、人々の生活をどのように変えたか説明しなさい。',m:'顕微鏡の発明で病原菌が発見され、伝染病の予防が進んだ。下水道が整備されて都市の衛生が改善した。',kw:['病原菌の発見','伝染病の予防','都市の衛生']},
+// ===== 7月範囲 =====
+{r:'jul',t:'f',q:'14世紀にイタリアで始まった、古代ギリシャ・ローマの文化を見直す動きを何というか。',a:['ルネサンス','文芸復興']},
+{r:'jul',t:'f',q:'『モナ・リザ』をえがいた人物はだれか。',a:['レオナルド・ダ・ヴィンチ','レオナルドダヴィンチ','ダ・ヴィンチ','ダヴィンチ']},
+{r:'jul',t:'f',q:'1517年、免罪符の販売を批判して宗教改革を始めたドイツの人物はだれか。',a:['ルター','マルティン・ルター']},
+{r:'jul',t:'f',q:'スイスで宗教改革を進めた人物はだれか。',a:['カルバン','カルヴァン']},
+{r:'jul',t:'f',q:'宗教改革によって生まれた、カトリックに対する新しい宗派を何というか。',a:['プロテスタント','新教']},
+{r:'jul',t:'f',q:'カトリック側でつくられ、ザビエルらが海外布教を行った組織を何というか。',a:['イエズス会']},
+{r:'jul',t:'f',q:'1492年、西インド諸島に到達した人物はだれか。',a:['コロンブス']},
+{r:'jul',t:'c',q:'1498年にインドに到達した人物はだれか。',ch:['バスコ・ダ・ガマ','コロンブス','マゼラン','ザビエル']},
+{r:'jul',t:'c',q:'その船隊が初めて世界一周を成しとげた人物はだれか。',ch:['マゼラン','コロンブス','バスコ・ダ・ガマ','ルター']},
+{r:'jul',t:'c',q:'ヨーロッパの人々がアジアへの新しい航路を求めた主な目的はどれか。',ch:['香辛料を直接手に入れるため','石炭を手に入れるため','綿花を売るため','奴隷制をなくすため']},
+{r:'jul',t:'e',q:'宗教改革が起こった理由を説明しなさい。',m:'ローマ教皇が大聖堂の修築費を集めるために免罪符を売り出したことに対し、ルターが「信仰のよりどころは聖書だけである」と批判したから。',kw:['免罪符','ローマ教皇','ルター','聖書']}
+];
+const Q=[...QD.map(q=>({...q})),...QOCT.map(q=>({...q,r:'oct'}))];
+Q.forEach((q,i)=>{q.id=(q.r==='oct'?'o':'d')+(q.r==='oct'?i-QD.length:i)});
+const QBY=Object.fromEntries(Q.map(q=>[q.id,q]));
+
+const $=s=>document.querySelector(s);
+const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+
+/* ---------- 記録データ ---------- */
+const P='h12-';
+let LOG=store.get(P+'log',{});            // {YYYY-MM-DD:{s,q,c}}
+let XP=store.get(P+'xp',0);
+let MAST=new Set(store.get(P+'mast',[]));  // 覚えた問題
+let wrong=new Set(store.get(P+'wrong',[]));
+let GOAL=store.get(P+'goal',20);
+let TEST=store.get(P+'test','');
+let GOALDONE=store.get(P+'goaldone','');
+const key=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const today=()=>key(new Date());
+function day(k){return LOG[k]||(LOG[k]={s:0,q:0,c:0})}
+const saveLog=()=>store.set(P+'log',LOG);
+const active=k=>!!LOG[k]&&(LOG[k].q>0||LOG[k].s>=300);
+function streak(){let d=new Date(),n=0;const t=active(key(d));if(!t)d.setDate(d.getDate()-1);while(active(key(d))){n++;d.setDate(d.getDate()-1)}return{n,todayDone:t}}
+function bestStreak(){const ks=Object.keys(LOG).filter(active).sort();let best=0,cur=0,prev=null;ks.forEach(k=>{const d=new Date(k+'T00:00:00');if(prev&&(d-prev)/864e5===1)cur++;else cur=1;best=Math.max(best,cur);prev=d});return best}
+const LV=[[0,'縄文のムラ人'],[100,'弥生のクニの王'],[250,'古墳の豪族'],[450,'飛鳥の役人'],[700,'奈良の国司'],[1000,'平安の貴族'],[1400,'摂政・関白'],[1900,'院政の上皇'],[2500,'平氏の太政大臣'],[3300,'歴史マスター']];
+function level(x){let i=0;while(i+1<LV.length&&x>=LV[i+1][0])i++;return i}
+const fmtMin=s=>{const m=Math.floor(s/60);return m>=60?Math.floor(m/60)+'時間'+(m%60)+'分':m+'分'};
+
+/* ---------- 勉強時間タイマー ---------- */
+let lastAct=Date.now(),tick=0;
+['pointerdown','keydown','scroll','touchstart','input'].forEach(e=>addEventListener(e,()=>{lastAct=Date.now()},{passive:true}));
+setInterval(()=>{if(document.visibilityState==='visible'&&Date.now()-lastAct<120000){day(today()).s++;tick++;if(tick%10===0){saveLog();drawStrip()}}},1000);
+document.addEventListener('visibilitychange',()=>{saveLog();if(document.visibilityState==='visible'){lastAct=Date.now();drawStrip()}});
+addEventListener('pagehide',saveLog);
+
+/* ---------- 表示 ---------- */
+function drawStrip(){
+  const t=day(today()),st=streak();
+  $('#sStreak').textContent=st.n;
+  $('#sStreakSub').textContent=st.todayDone?(st.n>=2?'今日もできた！':'今日スタート！'):(st.n>0?'今日やると'+(st.n+1)+'日に':'今日やってスタート');
+  $('#sTime').textContent=Math.floor(t.s/60);
+  $('#sTimeSub').textContent='合計 '+fmtMin(Object.values(LOG).reduce((a,b)=>a+b.s,0));
+  $('#sGoal').textContent=Math.min(t.q,999)+'/'+GOAL;
+  const gb=$('#sGoalBar');gb.firstElementChild.style.width=Math.min(100,t.q/GOAL*100)+'%';gb.classList.toggle('done',t.q>=GOAL);
+  if(TEST){const d=Math.ceil((new Date(TEST+'T00:00:00')-new Date(today()+'T00:00:00'))/864e5);
+    $('#sDays').innerHTML=d>0?'<span class="num">'+d+'</span><small>日</small>':d===0?'今日！':'終了';
+    $('#sDaysSub').textContent=d>0?new Date(TEST+'T00:00:00').toLocaleDateString('ja-JP',{month:'numeric',day:'numeric',weekday:'short'}):(d===0?'がんばって！':'おつかれさま');}
+  else{$('#sDays').textContent='―';$('#sDaysSub').textContent='「記録」タブで日付を設定'}
+  const li=level(XP),cur=LV[li][0],nx=LV[li+1]?LV[li+1][0]:null;
+  $('#lvName').textContent='Lv.'+(li+1)+' '+LV[li][1];
+  $('#lvBar').style.width=(nx?(XP-cur)/(nx-cur)*100:100)+'%';
+  $('#lvNext').textContent=nx?'次まで '+(nx-XP)+'XP':XP+'XP';
+}
+function drawRec(){
+  const st=streak(),t=day(today()),tot=Object.values(LOG).reduce((a,b)=>({s:a.s+b.s,q:a.q+b.q,c:a.c+b.c}),{s:0,q:0,c:0});
+  $('#rStreak').textContent=st.n;
+  $('#rStreakMsg').textContent=st.todayDone?(st.n>=7?'1週間以上つづいています。すごい！':'今日の分はクリア。明日もつづけよう。'):(st.n>0?'今日1問解くと '+(st.n+1)+'日連続になります。':'今日1問解くと連続記録がスタートします。');
+  $('#rBest').textContent=bestStreak()+'日';
+  $('#rToday').textContent=fmtMin(t.s);
+  $('#rTotal').textContent=fmtMin(tot.s);
+  $('#rQ').textContent=tot.q+'問';
+  $('#rAcc').textContent=tot.q?Math.round(tot.c/tot.q*100)+'%':'―';
+  const dm=[...MAST].filter(id=>id[0]==='d').length;
+  $('#rMast').textContent=dm+' / '+QD.length+'問';
+  // カレンダー
+  const now=new Date(today()+'T00:00:00'),start=new Date(now);start.setDate(now.getDate()-now.getDay()-28);
+  let h='日月火水木金土'.split('').map(w=>`<div class="h">${w}</div>`).join('');
+  for(let i=0;i<35;i++){const d=new Date(start);d.setDate(start.getDate()+i);const k=key(d),v=LOG[k];
+    if(d>now){h+='<div class="d fut"></div>';continue}
+    const q=v?v.q:0,lv=q===0?(v&&v.s>=300?1:0):q<10?1:q<20?2:q<40?3:4;
+    h+=`<div class="d l${lv}${k===today()?' today':''}" title="${d.getMonth()+1}/${d.getDate()} ${q}問 ${v?Math.floor(v.s/60):0}分">${d.getDate()}</div>`}
+  $('#cal').innerHTML=h;
+  // 覚えた度
+  $('#mast').innerHTML=PRINTS.map(r=>{const qs=QD.filter(q=>q.r===r),m=qs.filter(q=>MAST.has(q.id)).length,p=Math.round(m/qs.length*100);
+    return `<div style="--c:${R[r].c}"><span>${R[r].s} ${R[r].n}</span><div class="mbar"><i style="width:${p}%"></i></div><span class="p">${p}%</span><button type="button" data-go="${r}">練習</button></div>`}).join('');
+  $('#mast').querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{ro.querySelectorAll('input').forEach(i=>i.checked=i.value===b.dataset.go);$('#m-new').checked=true;upd();showTab('quiz')});
+  // バッジ
+  const best=bestStreak(),pm=PRINTS.map(r=>{const qs=QD.filter(q=>q.r===r);return qs.filter(q=>MAST.has(q.id)).length/qs.length});
+  const em=[...MAST].filter(id=>QBY[id]&&QBY[id].t==='e'&&id[0]==='d').length;
+  const B=[
+    ['はじめの一歩','1問解く',tot.q>=1],['3日坊主こえ','3日連続',best>=3],['1週間つづいた','7日連続',best>=7],['2週間の達人','14日連続',best>=14],
+    ['100問クリア','合計100問',tot.q>=100],['300問クリア','合計300問',tot.q>=300],['1日1時間','1日で60分',Object.values(LOG).some(v=>v.s>=3600)],
+    ['目標達成','1日の目標を達成',Object.values(LOG).some(v=>v.q>=GOAL)],['説明マスター','説明問題を15問「◯」',em>=15],
+    ['プリント1枚制覇','どれか1枚を90%',pm.some(x=>x>=.9)],['全プリント8割','No.1〜8すべて80%',pm.every(x=>x>=.8)],['年表マスター','年表を全部チェック',TL.every((_,i)=>tlDone['tl'+i])]];
+  $('#badges').innerHTML=B.map(([n,d,g])=>`<div class="bd${g?' got':''}"><b>${g?'★ ':'☆ '}${n}</b>${d}</div>`).join('');
+}
+
+/* ---------- タブ ---------- */
+const tabs={sum:$('#tab-sum'),quiz:$('#tab-quiz'),rec:$('#tab-rec')};
+function showTab(k){for(const n in tabs){const on=n===k;tabs[n].setAttribute('aria-selected',on);$('#pane-'+n).hidden=!on}store.set(P+'tab',k);if(k==='rec')drawRec()}
+for(const n in tabs)tabs[n].onclick=()=>showTab(n);
+
+/* ---------- まとめ ---------- */
+const sb=$('#sheetBtn');
+sb.onclick=()=>{const on=document.body.classList.toggle('sheet');sb.classList.toggle('on',on);document.querySelectorAll('.k.show').forEach(e=>e.classList.remove('show'))};
+document.addEventListener('click',e=>{const k=e.target.closest('.k');if(k&&document.body.classList.contains('sheet'))k.classList.toggle('show')});
+$('#toc').innerHTML=PRINTS.map(r=>`<a href="#s-${r}" style="--c:${R[r].c}">${R[r].s} ${R[r].n}</a>`).join('');
+const tlDone=store.get(P+'tl',{});
+$('#timeline').innerHTML=TL.map(([r,y,e],i)=>`<li><label style="--c:${R[r].c}"><input type="checkbox" id="tl${i}"${tlDone['tl'+i]?' checked':''}><span class="y">${y}</span><span class="e">${e}</span></label></li>`).join('');
+$('#timeline').addEventListener('change',e=>{tlDone[e.target.id]=e.target.checked;store.set(P+'tl',tlDone)});
+const tb=$('#tlbox');if(store.get(P+'tlopen',false))tb.open=true;tb.addEventListener('toggle',()=>store.set(P+'tlopen',tb.open));
+
+/* ---------- 設定 ---------- */
+$('#goalSel').value=String(GOAL);$('#goalSel').onchange=e=>{GOAL=+e.target.value;store.set(P+'goal',GOAL);drawStrip()};
+$('#testDate').value=TEST;$('#testDate').onchange=e=>{TEST=e.target.value;store.set(P+'test',TEST);drawStrip()};
+
+/* ---------- 演出 ---------- */
+let toastT;
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove('show'),2600)}
+function confetti(){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  const c=$('#confetti'),x=c.getContext('2d');c.width=innerWidth;c.height=innerHeight;
+  const cs=getComputedStyle(document.documentElement),cols=['--fire','--gold','--ok','--accent','--he'].map(v=>cs.getPropertyValue(v).trim());
+  const ps=Array.from({length:120},()=>({x:Math.random()*c.width,y:-20-Math.random()*c.height*.4,vx:(Math.random()-.5)*3,vy:2+Math.random()*3,r:Math.random()*6.28,s:5+Math.random()*6,c:cols[Math.floor(Math.random()*cols.length)]}));
+  let f=0;(function loop(){x.clearRect(0,0,c.width,c.height);ps.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.r+=.1;x.save();x.translate(p.x,p.y);x.rotate(p.r);x.fillStyle=p.c;x.fillRect(-p.s/2,-p.s/4,p.s,p.s/2);x.restore()});if(++f<150)requestAnimationFrame(loop);else x.clearRect(0,0,c.width,c.height)})();
+}
+
+/* ---------- 問題 ---------- */
+const ro=$('#rangeOpts');
+ro.innerHTML=Object.entries(R).map(([k,v])=>`<label class="opt"><input type="checkbox" id="r-${k}" value="${k}"${k==='oct'?'':' checked'}><span class="tag" style="--c:${v.c}">${v.s}</span>${v.n}</label>`).join('');
+if(!QOCT.length)ro.querySelector('#r-oct').closest('label').remove();
+const saveSets=()=>{store.set(P+'wrong',[...wrong]);store.set(P+'mast',[...MAST])};
+function pool(){const rs=[...ro.querySelectorAll('input:checked')].map(i=>i.value);const ts=['f','c','e'].filter(t=>$('#t-'+t).checked);return Q.filter(q=>rs.includes(q.r)&&ts.includes(q.t))}
+function upd(){const p=pool(),m=p.filter(q=>MAST.has(q.id)).length;$('#poolInfo').textContent=`対象 ${p.length}問（覚えた ${m}問）／ まちがえた問題 ${wrong.size}問`;$('#startBtn').disabled=!p.length;$('#wrongBtn').disabled=!wrong.size}
+ro.addEventListener('change',upd);document.querySelectorAll('#setup input').forEach(i=>i.addEventListener('change',upd));
+$('#allOn').onclick=()=>{ro.querySelectorAll('input').forEach(i=>i.checked=i.value!=='oct');upd()};
+$('#allOff').onclick=()=>{ro.querySelectorAll('input').forEach(i=>i.checked=false);upd()};
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+
+let S=null;
+$('#startBtn').onclick=()=>{const n=+document.querySelector('input[name=n]:checked').value;let p=shuffle(pool());
+  if($('#m-new').checked)p=[...p.filter(q=>!MAST.has(q.id)),...p.filter(q=>MAST.has(q.id))];start(p.slice(0,n))};
+$('#wrongBtn').onclick=()=>start(shuffle(Q.filter(q=>wrong.has(q.id))));
+function start(list){S={list,i:0,score:[],combo:0,best:0,xp:0};$('#setup').hidden=true;$('#result').hidden=true;$('#play').hidden=false;render();window.scrollTo({top:0})}
+
+const norm=s=>s.normalize('NFKC').replace(/[\s　・･（）()「」『』=＝]/g,'').replace(/ヴィ/g,'ビ').replace(/ヴ/g,'ブ').replace(/ヶ/g,'ケ').replace(/一世/g,'1世').replace(/二世/g,'2世').replace(/三世/g,'3世').toLowerCase();
+const KANA='アイウエ';
+function head(q){const r=R[q.r];const tn={f:'穴埋め',c:'記号選び',e:'説明'}[q.t];
+  return `<div class="prog"><i style="width:${S.i/S.list.length*100}%"></i></div>
+  <div class="meta"><span><span class="tag" style="--c:${r.c}">${r.s}</span>　${r.n}・${tn}</span><span>${S.combo>=2?`<span class="combo">${S.combo}連続正解中</span>　`:''}${S.i+1} / ${S.list.length}</span></div>
+  <div class="qtext">${esc(q.q)}</div>`}
+function render(){
+  const q=S.list[S.i],p=$('#play');
+  if(q.t==='f'){
+    p.innerHTML=head(q)+`<div class="row"><input id="fillIn" autocomplete="off" placeholder="答えを入力" style="flex:1;min-width:0"><button class="btn" id="chk" type="button">答え合わせ</button></div><div id="fb"></div>`;
+    const inp=$('#fillIn');inp.focus({preventScroll:true});
+    const go=()=>{if($('#chk').disabled||!inp.value.trim())return;const ok=q.a.some(a=>norm(a)===norm(inp.value));$('#chk').disabled=true;inp.disabled=true;
+      $('#fb').innerHTML=`<div class="fb"><div class="v ${ok?'ok':'ng'}">${ok?'正解':'不正解'}${ok?'<span class="xp">+'+xpFor(1)+'XP</span>':''}</div>正解：<b>${esc(q.a[0])}</b>${q.x?'<br>'+esc(q.x):''}
+      <div class="row" style="margin-top:10px">${ok?'':'<button class="btn ghost" id="ovr" type="button">合ってた（書き方のちがい）</button>'}<button class="btn" id="nx" type="button">次へ</button></div></div>`;
+      let res=ok?1:0;
+      if(!ok)$('#ovr').onclick=()=>{res=1;$('#ovr').remove();$('#fb .v').className='v ok';$('#fb .v').textContent='正解（表記ちがい）'};
+      $('#nx').onclick=()=>next(q,res);$('#nx').focus({preventScroll:true})};
+    $('#chk').onclick=go;inp.onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing)go()};
+  }else if(q.t==='c'){
+    const order=shuffle(q.ch.map((c,i)=>({c,i})));
+    p.innerHTML=head(q)+`<div class="choices">${order.map((o,k)=>`<button type="button" data-i="${o.i}"><b>${KANA[k]}</b><span>${esc(o.c)}</span></button>`).join('')}</div><div id="fb"></div>`;
+    p.querySelectorAll('.choices button').forEach(b=>b.onclick=()=>{
+      const box=p.querySelector('.choices');if(box.dataset.done)return;box.dataset.done=1;
+      const ok=b.dataset.i==='0';b.classList.add(ok?'right':'wrong');p.querySelector('[data-i="0"]').classList.add('right');
+      $('#fb').innerHTML=`<div class="fb"><div class="v ${ok?'ok':'ng'}">${ok?'正解':'不正解'}${ok?'<span class="xp">+'+xpFor(1)+'XP</span>':''}</div>正解：<b>${esc(q.ch[0])}</b>${q.x?'<br>'+esc(q.x):''}<div class="row" style="margin-top:10px"><button class="btn" id="nx" type="button">次へ</button></div></div>`;
+      $('#nx').onclick=()=>next(q,ok?1:0);$('#nx').focus({preventScroll:true})});
+  }else{
+    p.innerHTML=head(q)+`<textarea id="expIn" placeholder="まず自分の言葉で書いてみよう（書かずに考えるだけでもOK）"></textarea>
+    <div class="row" style="margin-top:10px"><button class="btn" id="show" type="button">模範解答を見る</button></div><div id="fb"></div>`;
+    $('#show').onclick=()=>{$('#show').disabled=true;
+      $('#fb').innerHTML=`<div class="fb"><div class="v">模範解答</div>${esc(q.m)}<div style="margin-top:8px;font-size:.85rem;color:var(--sub)">入っていてほしいキーワード</div><div class="kw">${q.kw.map(k=>`<span>${esc(k)}</span>`).join('')}</div>
+      <div style="font-size:.85rem;margin-top:6px">自分の答えを採点しよう</div><div class="row" style="margin-top:6px">
+      <button class="btn" data-s="1" type="button">◯ 書けた</button><button class="btn ghost" data-s="0.5" type="button">△ 半分くらい</button><button class="btn ghost" data-s="0" type="button">✕ 書けなかった</button></div></div>`;
+      $('#fb').querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>next(q,+b.dataset.s))};
+  }
+}
+function xpFor(s){const base=s>=1?10:s>0?5:2;return base+(s>=1&&S.combo>=4?5:0)}
+function next(q,s){
+  const gained=xpFor(s),before=level(XP);
+  S.score.push({q,s});S.xp+=gained;XP+=gained;store.set(P+'xp',XP);
+  if(s>=1){S.combo++;S.best=Math.max(S.best,S.combo);MAST.add(q.id);wrong.delete(q.id)}else{S.combo=0;wrong.add(q.id);if(s===0)MAST.delete(q.id)}
+  saveSets();
+  const t=day(today());t.q++;t.c+=s>=1?1:0;saveLog();
+  const after=level(XP);
+  if(after>before){toast('レベルアップ！ Lv.'+(after+1)+' '+LV[after][1]);confetti()}
+  else if(t.q===GOAL&&GOALDONE!==today()){GOALDONE=today();store.set(P+'goaldone',GOALDONE);toast('今日の目標 '+GOAL+'問 達成！');confetti()}
+  else if(t.q===1){const st=streak();toast(st.n>=2?st.n+'日連続！ その調子':'今日の1問目。連続記録スタート！')}
+  else if(S.combo===5||S.combo===10)toast(S.combo+'問連続正解！');
+  drawStrip();
+  S.i++;if(S.i<S.list.length)render();else finish();
+}
+function finish(){
+  $('#play').hidden=true;const r=$('#result');r.hidden=false;
+  const tot=S.score.reduce((a,b)=>a+b.s,0),pct=Math.round(tot/S.score.length*100);
+  const by={};S.score.forEach(({q,s})=>{(by[q.r]=by[q.r]||{n:0,s:0});by[q.r].n++;by[q.r].s+=s});
+  const msg=pct>=90?'すばらしい！この調子でキープ。':pct>=70?'いい感じ。まちがえた問題をもう一度やってみよう。':'まとめを読み直してから、もう一度チャレンジしよう。';
+  const t=day(today());
+  r.innerHTML=`<div class="meta"><span>結果</span><span>${S.score.length}問</span></div><div class="score">${pct}<span style="font-size:1.2rem">点</span></div><p style="margin:6px 0 0">${msg}</p>
+  <p style="margin:6px 0 0;font-size:.9rem">今回 <b style="color:var(--gold)">+${S.xp}XP</b>・最高 <b>${S.best}</b>問連続正解・今日 <b>${t.q}</b>問（目標 ${GOAL}問）</p>
+  <div class="res">${Object.keys(R).filter(k=>by[k]).map(k=>`<div style="--c:${R[k].c}"><span>${R[k].n}</span><span class="t"><i style="width:${by[k].s/by[k].n*100}%"></i></span><span>${Math.round(by[k].s/by[k].n*100)}%</span></div>`).join('')}</div>
+  <div class="row"><button class="btn" id="again" type="button">設定にもどる</button>${wrong.size?`<button class="btn ghost" id="rev" type="button">まちがえた問題を復習（${wrong.size}問）</button>`:''}<button class="btn ghost" id="toRec" type="button">記録を見る</button></div>`;
+  $('#again').onclick=()=>{r.hidden=true;$('#setup').hidden=false;upd()};
+  if($('#rev'))$('#rev').onclick=()=>start(shuffle(Q.filter(q=>wrong.has(q.id))));
+  $('#toRec').onclick=()=>{r.hidden=true;$('#setup').hidden=false;upd();showTab('rec')};
+}
+
+upd();drawStrip();showTab(store.get(P+'tab','sum'));
+</script>
+
+</body>
+</html>

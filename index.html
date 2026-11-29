@@ -14,21 +14,22 @@
 /* Layout: 科目カードを縦に並べるだけのシンプルな入口 */
 :root{
   --bg:#eff1f2; --paper:#ffffff; --ink:#22282d; --sub:#5f6a72; --line:#d6dce0;
-  --geo:#1f6f8b; --his:#8b2f4a; --eng:#4338a0;
+  --geo:#1f6f8b; --hisd:#2d4b7c; --his:#8b2f4a; --eng:#4338a0;
   --display:"Dela Gothic One","Hiragino Sans","Yu Gothic",sans-serif;
   --body:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic","Meiryo",sans-serif;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --bg:#15191c; --paper:#1e2428; --ink:#e6ebee; --sub:#a0acb4; --line:#323b41; --geo:#5fb3d0; --his:#e58aa3; --eng:#a99cff; color-scheme:dark}}
+  --bg:#15191c; --paper:#1e2428; --ink:#e6ebee; --sub:#a0acb4; --line:#323b41; --geo:#5fb3d0; --hisd:#8fb0e8; --his:#e58aa3; --eng:#a99cff; color-scheme:dark}}
 :root[data-theme="dark"]{
-  --bg:#15191c; --paper:#1e2428; --ink:#e6ebee; --sub:#a0acb4; --line:#323b41; --geo:#5fb3d0; --his:#e58aa3; --eng:#a99cff; color-scheme:dark}
+  --bg:#15191c; --paper:#1e2428; --ink:#e6ebee; --sub:#a0acb4; --line:#323b41; --geo:#5fb3d0; --hisd:#8fb0e8; --his:#e58aa3; --eng:#a99cff; color-scheme:dark}
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.7;
   padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 .wrap{max-width:560px;margin:0 auto;padding-block:32px 48px}
 h1{font-family:var(--display);font-weight:400;font-size:1.8rem;line-height:1.3;margin:0}
 h1 small{display:block;font-family:var(--body);font-size:.85rem;font-weight:500;color:var(--sub);letter-spacing:.04em}
-.list{display:grid;gap:12px;margin-top:22px}
+.list{display:grid;gap:12px;margin-top:10px}
+.term{font-size:.8rem;letter-spacing:.12em;color:var(--sub);margin:26px 0 0;font-weight:700}
 a.card{display:grid;grid-template-columns:3.2rem 1fr auto;gap:14px;align-items:center;text-decoration:none;color:var(--ink);
   background:var(--paper);border:1px solid var(--line);border-left:6px solid var(--c);border-radius:14px;padding:16px 18px}
 a.card:hover{border-color:var(--c)}
@@ -41,7 +42,16 @@ a.card:focus-visible{outline:3px solid var(--c);outline-offset:2px}
 </style>
 
 <div class="wrap">
-  <h1><small>2026年度 10月考査</small>中1 テスト対策</h1>
+  <h1><small>2026年度</small>中1 テスト対策</h1>
+  <h2 class="term">12月考査</h2>
+  <div class="list">
+    <a class="card" href="https://k2me14.github.io/test-2026-10/history-dec.html" style="--c:var(--hisd)">
+      <div class="mark">歴</div>
+      <div><b>歴史</b><span>プリントNo.1〜8（旧石器・縄文〜院政・平氏）。連続日数・勉強時間・レベルの記録つき</span></div>
+      <div class="arrow" aria-hidden="true">→</div>
+    </a>
+  </div>
+  <h2 class="term">10月考査</h2>
   <div class="list">
     <a class="card" href="https://k2me14.github.io/test-2026-10/geography.html" style="--c:var(--geo)">
       <div class="mark">地</div>
