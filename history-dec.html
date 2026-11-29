@@ -183,7 +183,7 @@ body.sheet .tl label:hover .y{color:var(--ink);background:none;opacity:1}
     <div class="sib"><a href="https://k2me14.github.io/test-2026-10/">科目えらびにもどる</a></div>
     <div class="strip" aria-label="がんばり記録">
       <div class="st fire"><b>連続</b><div class="v"><svg class="flame"><use href="#flame"/></svg><span id="sStreak" class="num">0</span><small>日</small></div><div class="sub2" id="sStreakSub">今日やってスタート</div></div>
-      <div class="st"><b>今日の勉強時間</b><div class="v"><span id="sTime" class="num">0</span><small>分</small></div><div class="sub2" id="sTimeSub">ページを開いている間カウント</div></div>
+      <div class="st"><b>今日の勉強時間（全科目）</b><div class="v"><span id="sTime" class="num">0</span><small>分</small></div><div class="sub2" id="sTimeSub">ページを開いている間カウント</div></div>
       <div class="st"><b>今日の目標</b><div class="v"><span id="sGoal" class="num">0/20</span><small>問</small></div><div class="mbar" id="sGoalBar"><i style="width:0%"></i></div></div>
       <div class="st"><b>テストまで</b><div class="v" id="sDays">―</div><div class="sub2" id="sDaysSub">「記録」タブで日付を設定</div></div>
     </div>
@@ -550,7 +550,7 @@ body.sheet .tl label:hover .y{color:var(--ink);background:none;opacity:1}
         <h3>設定</h3>
         <div class="setrow"><label for="testDate">テストの日</label><input type="date" id="testDate"></div>
         <div class="setrow"><label for="goalSel">1日の目標</label><select id="goalSel"><option value="10">10問</option><option value="20">20問</option><option value="30">30問</option><option value="50">50問</option></select></div>
-        <p style="font-size:.8rem;color:var(--sub);margin:10px 0 0">勉強時間は、このページを開いて操作している間だけ数えます（2分操作がないと止まります）。記録はこの端末のブラウザに保存されます。</p>
+        <p style="font-size:.8rem;color:var(--sub);margin:10px 0 0">勉強時間は、このページを開いて操作している間だけ数えます（2分操作がないと止まります）。連続日数・勉強時間・1日の目標は歴史と地理で共通です（どちらを勉強しても連続記録がつづきます）。記録はこの端末のブラウザに保存されます。</p>
       </div>
     </div>
   </div>
@@ -1147,17 +1147,18 @@ const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
 
 /* ---------- 記録データ ---------- */
 const P='h12-';
-let LOG=store.get(P+'log',{});            // {YYYY-MM-DD:{s,q,c}}
+const SP='s12-';                          // 科目共通（連続日数・勉強時間・目標）
+let LOG=store.get(SP+'log',null)||store.get('h12-log',{});            // {YYYY-MM-DD:{s,q,c}}
 let XP=store.get(P+'xp',0);
 let MAST=new Set(store.get(P+'mast',[]));  // 覚えた問題
 let wrong=new Set(store.get(P+'wrong',[]));
-let GOAL=store.get(P+'goal',20);
+let GOAL=store.get(SP+'goal',store.get('h12-goal',20));
 let TEST=store.get(P+'test','');
-let GOALDONE=store.get(P+'goaldone','');
+let GOALDONE=store.get(SP+'goaldone','');
 const key=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
 const today=()=>key(new Date());
 function day(k){return LOG[k]||(LOG[k]={s:0,q:0,c:0})}
-const saveLog=()=>store.set(P+'log',LOG);
+function saveLog(){const cur=store.get(SP+'log',{});for(const k in cur){if(!LOG[k])LOG[k]=cur[k];else{const a=LOG[k],b=cur[k];a.s=Math.max(a.s,b.s);a.q=Math.max(a.q,b.q);a.c=Math.max(a.c,b.c)}}store.set(SP+'log',LOG)}
 const active=k=>!!LOG[k]&&(LOG[k].q>0||LOG[k].s>=300);
 function streak(){let d=new Date(),n=0;const t=active(key(d));if(!t)d.setDate(d.getDate()-1);while(active(key(d))){n++;d.setDate(d.getDate()-1)}return{n,todayDone:t}}
 function bestStreak(){const ks=Object.keys(LOG).filter(active).sort();let best=0,cur=0,prev=null;ks.forEach(k=>{const d=new Date(k+'T00:00:00');if(prev&&(d-prev)/864e5===1)cur++;else cur=1;best=Math.max(best,cur);prev=d});return best}
@@ -1240,7 +1241,7 @@ $('#timeline').addEventListener('change',e=>{tlDone[e.target.id]=e.target.checke
 const tb=$('#tlbox');if(store.get(P+'tlopen',false))tb.open=true;tb.addEventListener('toggle',()=>store.set(P+'tlopen',tb.open));
 
 /* ---------- 設定 ---------- */
-$('#goalSel').value=String(GOAL);$('#goalSel').onchange=e=>{GOAL=+e.target.value;store.set(P+'goal',GOAL);drawStrip()};
+$('#goalSel').value=String(GOAL);$('#goalSel').onchange=e=>{GOAL=+e.target.value;store.set(SP+'goal',GOAL);drawStrip()};
 $('#testDate').value=TEST;$('#testDate').onchange=e=>{TEST=e.target.value;store.set(P+'test',TEST);drawStrip()};
 
 /* ---------- 演出 ---------- */
@@ -1317,7 +1318,7 @@ function next(q,s){
   const t=day(today());t.q++;t.c+=s>=1?1:0;saveLog();
   const after=level(XP);
   if(after>before){toast('レベルアップ！ Lv.'+(after+1)+' '+LV[after][1]);confetti()}
-  else if(t.q===GOAL&&GOALDONE!==today()){GOALDONE=today();store.set(P+'goaldone',GOALDONE);toast('今日の目標 '+GOAL+'問 達成！');confetti()}
+  else if(t.q===GOAL&&GOALDONE!==today()){GOALDONE=today();store.set(SP+'goaldone',GOALDONE);toast('今日の目標 '+GOAL+'問 達成！');confetti()}
   else if(t.q===1){const st=streak();toast(st.n>=2?st.n+'日連続！ その調子':'今日の1問目。連続記録スタート！')}
   else if(S.combo===5||S.combo===10)toast(S.combo+'問連続正解！');
   drawStrip();

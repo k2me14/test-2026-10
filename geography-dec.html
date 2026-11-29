@@ -1,0 +1,948 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+</head>
+<body>
+<title>中1地理 12月考査</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<style>
+/* Layout: 上に「がんばり帯」、タブで まとめ／問題／記録。まとめはプリントⅡ-8〜Ⅱ-13の順 */
+:root{
+  --bg:#eef0f3; --paper:#ffffff; --ink:#1f2633; --sub:#5d6778; --line:#d5dae3;
+  --accent:#1f6f8b; --accent-ink:#ffffff; --mark:#fff1a8; --red:#c63a2f; --ok:#2f7d4f; --gold:#b9831a; --fire:#e0602a;
+  --jo:#8a5a2b; --ya:#9a7a12; --ko:#55702c; --as:#2c7088; --na:#6a4f9f; --he:#b0466a; --bu:#4c5a6b; --in:#a3542a; --oct:#6b6f7a;
+  --display:"Dela Gothic One","Hiragino Sans","Yu Gothic",sans-serif;
+  --body:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic","Meiryo",sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#131820; --paper:#1c2330; --ink:#e6eaf1; --sub:#a1abbb; --line:#323b4a;
+  --accent:#5fb3d0; --accent-ink:#0f1520; --mark:#5c5220; --red:#ff7b70; --ok:#6fd39a; --gold:#f0c060; --fire:#ff8a50;
+  --jo:#d9a46a; --ya:#e0c25a; --ko:#a9cf72; --as:#6fc3d9; --na:#b9a0f0; --he:#f08fb0; --bu:#a9b6c8; --in:#f0a07a; --oct:#aab0bd; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#131820; --paper:#1c2330; --ink:#e6eaf1; --sub:#a1abbb; --line:#323b4a;
+  --accent:#5fb3d0; --accent-ink:#0f1520; --mark:#5c5220; --red:#ff7b70; --ok:#6fd39a; --gold:#f0c060; --fire:#ff8a50;
+  --jo:#d9a46a; --ya:#e0c25a; --ko:#a9cf72; --as:#6fc3d9; --na:#b9a0f0; --he:#f08fb0; --bu:#a9b6c8; --in:#f0a07a; --oct:#aab0bd; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.75;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+a{color:var(--accent)}
+.wrap{max-width:760px;margin:0 auto;padding-block:20px 60px}
+h1{font-family:var(--display);font-weight:400;font-size:1.7rem;line-height:1.3;margin:0;text-wrap:balance}
+h1 small{display:block;font-family:var(--body);font-size:.85rem;font-weight:500;color:var(--sub);letter-spacing:.04em}
+.sib{font-size:.85rem;margin-top:4px}
+.num{font-variant-numeric:tabular-nums}
+/* がんばり帯 */
+.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:14px}
+.st{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:8px 10px;min-width:0}
+.st b{display:block;font-size:.7rem;color:var(--sub);letter-spacing:.06em;font-weight:700}
+.st .v{font-family:var(--display);font-size:1.35rem;line-height:1.2;font-variant-numeric:tabular-nums;white-space:nowrap}
+.st .v small{font-family:var(--body);font-size:.75rem;font-weight:700;margin-left:2px}
+.st.fire .v{color:var(--fire)}
+.st .flame{width:18px;height:18px;vertical-align:-2px;margin-right:2px}
+.st .sub2{font-size:.72rem;color:var(--sub);line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mbar{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin-top:4px}
+.mbar i{display:block;height:100%;background:var(--accent);transition:width .4s}
+.mbar.done i{background:var(--ok)}
+@media (max-width:520px){.strip{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.lvl{display:flex;align-items:center;gap:10px;margin-top:8px;font-size:.85rem;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:8px 12px}
+.lvl .badge{font-family:var(--display);font-size:.95rem;color:var(--gold);white-space:nowrap}
+.lvl .mbar{flex:1;margin:0}
+.lvl .mbar i{background:var(--gold)}
+.lvl span:last-child{color:var(--sub);font-size:.78rem;white-space:nowrap}
+.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);display:flex;gap:6px;padding-block:12px;margin-top:6px;border-bottom:1px solid var(--line)}
+.tabs button{flex:1;font:inherit;font-weight:700;padding:10px 6px;border-radius:10px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer;font-size:.95rem}
+.tabs button[aria-selected="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,label:focus-within,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.tool{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:16px 0 4px;font-size:.88rem;color:var(--sub)}
+.chip{font:inherit;font-size:.85rem;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer}
+.chip.on{background:var(--red);border-color:var(--red);color:#fff}
+.toc{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.toc a{font-size:.8rem;text-decoration:none;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--c);border-radius:8px;padding:3px 10px}
+section.reg{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 18px 14px;margin-top:14px;border-top:6px solid var(--c);scroll-margin-top:72px}
+section.reg h3{font-family:var(--display);font-weight:400;font-size:1.3rem;margin:0 0 2px;color:var(--c)}
+.src{font-size:.78rem;color:var(--sub);letter-spacing:.04em}
+section.reg h4{font-size:.95rem;margin:16px 0 4px;padding-left:8px;border-left:3px solid var(--c)}
+section.reg ul{margin:0;padding-left:1.2em}
+section.reg li{margin:3px 0}
+.y{font-weight:700;font-variant-numeric:tabular-nums}
+.k{font-weight:700;color:var(--red);background:linear-gradient(transparent 62%,var(--mark) 62%);border-radius:2px;cursor:default}
+body.sheet .k{color:transparent;background:var(--red);opacity:.85;cursor:pointer;user-select:none}
+body.sheet .k.show{color:var(--red);background:linear-gradient(transparent 62%,var(--mark) 62%);opacity:1}
+.why{background:var(--bg);border-radius:10px;padding:10px 12px;margin-top:12px;font-size:.9rem}
+.why b{display:block;font-size:.78rem;letter-spacing:.06em;color:var(--sub)}
+.tbl{overflow-x:auto;margin-top:8px}
+table{border-collapse:collapse;font-size:.9rem;min-width:100%}
+th,td{border-bottom:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
+th{font-size:.78rem;color:var(--sub);font-weight:700;letter-spacing:.04em;white-space:nowrap}
+td:first-child{white-space:nowrap;color:var(--sub);font-size:.82rem}
+details.tlbox summary{cursor:pointer;font-weight:700;list-style:none}
+details.tlbox summary::-webkit-details-marker{display:none}
+details.tlbox summary::after{content:"▼ ひらく";font-size:.75rem;color:var(--sub);margin-left:8px;font-weight:500}
+details.tlbox[open] summary::after{content:"▲ とじる"}
+.tl{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:2px}
+.tl label{display:grid;grid-template-columns:1.2em 5.6em 1fr;gap:8px;align-items:baseline;padding:5px 8px;border-radius:8px;cursor:pointer;border-left:4px solid var(--c)}
+.tl label:hover{background:var(--bg)}
+.tl input{accent-color:var(--c);margin:0}
+.tl .y{font-weight:700;font-variant-numeric:tabular-nums;font-size:.9rem}
+.tl label:has(input:checked){color:var(--sub)}
+.tl label:has(input:checked) .e{text-decoration:line-through}
+body.sheet .tl .y{color:transparent;background:var(--red);border-radius:3px;opacity:.85}
+body.sheet .tl label:hover .y{color:var(--ink);background:none;opacity:1}
+.places{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.places label{display:inline-flex;gap:5px;align-items:center;font-size:.85rem;padding:3px 10px;border:1px solid var(--line);border-left:4px solid var(--c);border-radius:999px;cursor:pointer}
+.places input{accent-color:var(--c);margin:0}
+.places label:has(input:checked){background:var(--bg);color:var(--sub);text-decoration:line-through}
+.note{font-size:.82rem;color:var(--sub);margin-top:22px}
+/* quiz */
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px;margin-top:16px}
+.panel h3{margin:0 0 6px;font-size:1rem}
+.opts{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.opt{display:inline-flex;gap:6px;align-items:center;padding:8px 12px;border:1px solid var(--line);border-radius:10px;cursor:pointer;font-size:.92rem}
+.opt input{accent-color:var(--accent);margin:0}
+.opt:has(input:checked){border-color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,transparent)}
+.btn{font:inherit;font-weight:700;padding:11px 18px;border-radius:10px;border:0;background:var(--accent);color:var(--accent-ink);cursor:pointer}
+.btn.ghost{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+.btn:disabled{opacity:.4;cursor:default}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.prog{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin-bottom:12px}
+.prog i{display:block;height:100%;background:var(--accent);transition:width .3s}
+.meta{display:flex;justify-content:space-between;gap:8px;font-size:.8rem;color:var(--sub);margin-bottom:8px;flex-wrap:wrap}
+.combo{color:var(--fire);font-weight:700}
+.tag{display:inline-block;font-size:.75rem;font-weight:700;color:#fff;background:var(--c);padding:1px 8px;border-radius:999px}
+.qtext{font-size:1.1rem;font-weight:500;margin:6px 0 14px}
+.choices{display:grid;gap:8px}
+.choices button{font:inherit;text-align:left;padding:11px 14px;border-radius:10px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer;display:flex;gap:10px}
+.choices button b{color:var(--sub)}
+.choices button.right{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 15%,transparent)}
+.choices button.wrong{border-color:var(--red);background:color-mix(in srgb,var(--red) 12%,transparent)}
+#fillIn,#expIn{font:inherit;width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+#expIn{min-height:96px;resize:vertical}
+.fb{margin-top:14px;padding:12px 14px;border-radius:10px;background:var(--bg);font-size:.93rem}
+.fb .v{font-weight:700;font-size:1rem}
+.fb .v.ok{color:var(--ok)} .fb .v.ng{color:var(--red)}
+.xp{font-size:.8rem;color:var(--gold);font-weight:700;margin-left:6px}
+.kw{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.kw span{font-size:.8rem;padding:2px 8px;border-radius:6px;background:var(--mark);font-weight:700}
+.score{font-family:var(--display);font-size:3rem;line-height:1;font-variant-numeric:tabular-nums}
+.res{display:grid;gap:6px;margin:14px 0;font-size:.9rem}
+.res div{display:grid;grid-template-columns:10em 1fr 3.5em;gap:8px;align-items:center}
+.res .t{height:8px;background:var(--line);border-radius:4px;overflow:hidden}
+.res .t i{display:block;height:100%;background:var(--c)}
+.res span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+/* 記録 */
+.rec{display:grid;gap:14px;margin-top:16px}
+.rec .panel{margin-top:0}
+.big{display:flex;align-items:center;gap:12px}
+.big>div:last-child{min-width:0}
+.big .n{font-family:var(--display);font-size:3.2rem;line-height:1;color:var(--fire);font-variant-numeric:tabular-nums}
+.big .flame{width:44px;height:44px}
+.big p{margin:0;font-size:.9rem;color:var(--sub)}
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-top:12px}
+.kv div{background:var(--bg);border-radius:10px;padding:8px 10px}
+.kv b{display:block;font-size:.72rem;color:var(--sub)}
+.kv span{font-family:var(--display);font-size:1.2rem;font-variant-numeric:tabular-nums}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin-top:8px;max-width:420px}
+.cal .h{font-size:.7rem;color:var(--sub);text-align:center}
+.cal .d{aspect-ratio:1;border-radius:6px;background:var(--line);font-size:.65rem;display:flex;align-items:flex-end;justify-content:flex-end;padding:2px 4px;color:var(--sub);max-width:100%}
+.cal .d.l1{background:color-mix(in srgb,var(--ok) 30%,var(--line))}
+.cal .d.l2{background:color-mix(in srgb,var(--ok) 55%,var(--line));color:var(--ink)}
+.cal .d.l3{background:color-mix(in srgb,var(--ok) 80%,var(--line));color:#fff}
+.cal .d.l4{background:var(--ok);color:#fff}
+.cal .d.today{outline:2px solid var(--accent);outline-offset:1px}
+.cal .d.fut{background:transparent;border:1px dashed var(--line)}
+.legend2{display:flex;gap:4px;align-items:center;font-size:.72rem;color:var(--sub);margin-top:6px}
+.legend2 i{width:12px;height:12px;border-radius:3px;display:inline-block;background:var(--line)}
+.mast{display:grid;gap:8px;margin-top:8px}
+.mast>div{display:grid;grid-template-columns:minmax(0,1fr) 3em auto;gap:2px 8px;align-items:center;font-size:.88rem}
+.mast>div>span:first-child{grid-column:1/-1;font-weight:700}
+.mast .mbar{margin:0;height:8px}
+.mast .mbar i{background:var(--c)}
+.mast span.p{text-align:right;font-variant-numeric:tabular-nums;font-size:.82rem;color:var(--sub)}
+.mast button{font:inherit;font-size:.75rem;padding:3px 8px;border-radius:6px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer}
+.badges{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin-top:8px}
+.bd{border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:.82rem;line-height:1.4;color:var(--sub);background:var(--bg)}
+.bd b{display:block;font-size:.88rem;color:var(--sub)}
+.bd.got{border-color:var(--gold);background:color-mix(in srgb,var(--gold) 12%,var(--paper));color:var(--ink)}
+.bd.got b{color:var(--gold)}
+.setrow{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:.9rem;margin-top:8px}
+.setrow input,.setrow select{font:inherit;padding:6px 8px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%) translateY(20px);opacity:0;background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:12px;font-weight:700;z-index:20;transition:.3s;max-width:calc(100% - 32px);text-align:center;pointer-events:none}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:19}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media (max-width:480px){h1{font-size:1.4rem}.res div{grid-template-columns:7.5em 1fr 3em}}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="flame" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2c1 3.5-1.6 5.2-1.6 8 0 1.3.8 2.3 1.9 2.3 1.6 0 2.1-1.6 1.6-3.6 2.6 1.6 4.1 4.3 4.1 7.1A6 6 0 0 1 12 22a6 6 0 0 1-6-6.2c0-3 1.6-5 3.1-6.8C10.6 7.1 12 5.4 12 2z"/></symbol></defs></svg>
+
+<div class="wrap">
+  <header>
+    <h1><small>2026年度 12月考査</small>中1地理 まとめ＆問題</h1>
+    <div class="sib"><a href="https://k2me14.github.io/test-2026-10/">科目えらびにもどる</a></div>
+    <div class="strip" aria-label="がんばり記録">
+      <div class="st fire"><b>連続</b><div class="v"><svg class="flame"><use href="#flame"/></svg><span id="sStreak" class="num">0</span><small>日</small></div><div class="sub2" id="sStreakSub">今日やってスタート</div></div>
+      <div class="st"><b>今日の勉強時間（全科目）</b><div class="v"><span id="sTime" class="num">0</span><small>分</small></div><div class="sub2" id="sTimeSub">ページを開いている間カウント</div></div>
+      <div class="st"><b>今日の目標</b><div class="v"><span id="sGoal" class="num">0/20</span><small>問</small></div><div class="mbar" id="sGoalBar"><i style="width:0%"></i></div></div>
+      <div class="st"><b>テストまで</b><div class="v" id="sDays">―</div><div class="sub2" id="sDaysSub">「記録」タブで日付を設定</div></div>
+    </div>
+    <div class="lvl"><span class="badge" id="lvName">地図を開いた旅人</span><div class="mbar"><i id="lvBar" style="width:0%"></i></div><span id="lvNext">次まで 100XP</span></div>
+  </header>
+
+  <nav class="tabs" role="tablist">
+    <button role="tab" id="tab-sum" aria-selected="true" aria-controls="pane-sum">まとめ</button>
+    <button role="tab" id="tab-quiz" aria-selected="false" aria-controls="pane-quiz">問題</button>
+    <button role="tab" id="tab-rec" aria-selected="false" aria-controls="pane-rec">記録</button>
+  </nav>
+
+  <!-- ===================== まとめ ===================== -->
+  <div id="pane-sum" role="tabpanel">
+    <div class="tool">
+      <button class="chip" id="sheetBtn" type="button">赤シートモード</button>
+      <span>オンにするとプリントの空欄の語が隠れます。タップでめくれます。</span>
+    </div>
+    <div class="toc" id="toc"></div>
+
+    <section class="reg" style="--c:var(--accent);margin-top:18px">
+      <details class="tlbox" id="tlbox">
+        <summary>地名チェック</summary>
+        <div style="font-size:.88rem;color:var(--sub);margin-top:4px">地図帳や白地図で場所を確認できたらチェック。</div>
+        <div class="places" id="places"></div>
+      </details>
+    </section>
+
+    <!-- II-8 -->
+    <section class="reg" id="s-af1" style="--c:var(--jo)">
+      <h3>アフリカの自然環境と農業</h3>
+      <div class="src">プリントⅡ-8 ／ 教科書p.82〜85、資料集p.142〜145</div>
+      <h4>地形</h4>
+      <ul>
+        <li>大陸全体が<span class="k">テーブル状</span>で台地や高原が多く、低地は沿岸部のせまい範囲だけ。</li>
+        <li>ほぼ全域（マダガスカル島も）が<span class="k">安定陸塊</span>。</li>
+        <li>東部に<span class="k">アフリカ大地溝帯</span>。将来アフリカ大陸が分裂すると予想されている。大地溝帯の火山が点在し、アフリカ最高峰の<span class="k">キリマンジャロ</span>山も → 赤道のすぐ近くなのに山頂は常に<span class="k">氷河</span>におおわれている。</li>
+        <li>新期造山帯：北西部の<span class="k">アトラス</span>山脈（<span class="k">アルプス＝ヒマラヤ造山帯</span>の一部）。古期造山帯：南東部の<span class="k">ドラケンスバーグ</span>山脈。</li>
+        <li>成因の違う砂漠：<span class="k">サハラ</span>砂漠・<span class="k">カラハリ</span>砂漠 → <span class="k">回帰線砂漠</span>、<span class="k">ナミブ</span>砂漠 → <span class="k">海岸砂漠</span>。</li>
+      </ul>
+      <h4>砂漠化（サヘル）</h4>
+      <ul>
+        <li>サハラ砂漠の南のふち＝<span class="k">サヘル</span>で砂漠化が進む。</li>
+        <li><span class="k">砂漠化</span>：乾燥した地域で、気候の変化や人間の活動によって土地が劣化すること。原因は過伐採・過耕作・過放牧・過灌漑。</li>
+        <li>サヘルの原因：① 1960年代後半〜1990年代の<span class="k">降水量の減少</span>。② <span class="k">人口増加</span>にともなう過放牧・過耕作・<span class="k">薪炭材</span>の伐採。</li>
+      </ul>
+      <h4>気候</h4>
+      <ul>
+        <li><span class="k">赤道</span>を中心に、熱帯 → 乾燥帯 → 温帯と<span class="k">南北対称</span>に分布。</li>
+        <li><span class="k">地中海性気候</span>は北のはし（地中海沿岸）と南のはし（南アフリカ共和国）に分布。</li>
+      </ul>
+      <h4>農業</h4>
+      <ul>
+        <li><span class="k">自給的農業</span>：自分たちで食べることが中心の農業。サハラ以南では<span class="k">キャッサバ</span>などのいも類や雑穀。</li>
+        <li>商品作物：エチオピア＝<span class="k">コーヒー</span>（エチオピア高原が原産地）、ケニア＝<span class="k">茶</span>・<span class="k">バラ</span>、ギニア湾沿岸＝<span class="k">カカオ豆</span>（1位<span class="k">コートジボワール</span>、2位<span class="k">ガーナ</span>）。</li>
+        <li><span class="k">地中海式農業</span>：地中海沿岸の国々、南アフリカ共和国 → かんきつ類やぶどう。</li>
+        <li>エジプト：<span class="k">ナイル川</span>の水を使った灌漑で小麦・綿花・なつめやし。上流に<span class="k">アスワンハイダム</span>ができ、肥えた土が運ばれなくなった。灌漑による<span class="k">塩害</span>も問題。</li>
+      </ul>
+      <div class="why"><b>説明問題の型：サヘルで砂漠化が進んだ理由</b>
+        1960年代後半から<span class="k">降水量が減少</span>したうえ、<span class="k">人口増加</span>で家畜の放牧や畑づくり、燃料にする木の伐採（過放牧・過耕作・薪炭材の伐採）が進み、土地が劣化したから。</div>
+    </section>
+
+    <!-- II-9 -->
+    <section class="reg" id="s-af2" style="--c:var(--ya)">
+      <h3>アフリカの産業</h3>
+      <div class="src">プリントⅡ-9 ／ 教科書p.84〜85、資料集p.146</div>
+      <ul>
+        <li>鉱産資源は豊富だが、<span class="k">工業化</span>は大きく遅れている。</li>
+        <li>石油：<span class="k">地中海沿岸</span>（北アフリカ）とギニア湾岸（特に<span class="k">ナイジェリア</span>）が中心 → <span class="k">OPEC</span>に加盟している国も。</li>
+        <li>銅：コンゴ民主共和国から<span class="k">ザンビア</span>にかけて＝<span class="k">カッパーベルト</span>。銅を運ぶため、インド洋へ<span class="k">タンザン</span>鉄道、大西洋へ<span class="k">ベンゲラ</span>鉄道（<span class="k">中国</span>の援助）。</li>
+        <li><span class="k">ダイヤモンド</span>：ボツワナやコンゴ民主共和国が中心。</li>
+        <li>マンガンやクロムなど、埋蔵量が少ない<span class="k">レアメタル</span>も産出。</li>
+        <li>南アフリカ共和国：ドイツやアメリカのメーカーが進出し、<span class="k">自動車</span>工業が急速に発達。</li>
+      </ul>
+      <div class="tbl"><table>
+        <thead><tr><th></th><th>主な輸出品（グラフより）</th></tr></thead>
+        <tbody>
+          <tr><td>北アフリカ<br>（エジプト・チュニジア・モロッコ）</td><td><span class="k">機械類</span>・衣類・自動車など工業製品もある。いろいろな品目に分かれている。</td></tr>
+          <tr><td>サハラ以南<br>（ナイジェリア・ガーナ・ジンバブエ）</td><td>ナイジェリアは<span class="k">原油</span>が8割以上。ガーナは金・原油・カカオ豆、ジンバブエはニッケル鉱・金・たばこ → 特定の資源や農産物にたよる<span class="k">モノカルチャー経済</span>。</td></tr>
+        </tbody>
+      </table></div>
+      <div class="why"><b>説明問題の型：モノカルチャー経済の問題点</b>
+        特定の資源や農産物の輸出にたよっているため、その<span class="k">価格が変動</span>したり不作になったりすると、国の<span class="k">収入が不安定</span>になる。</div>
+    </section>
+
+    <!-- II-10 -->
+    <section class="reg" id="s-af3" style="--c:var(--in)">
+      <h3>アフリカの民族問題</h3>
+      <div class="src">プリントⅡ-10 ／ 教科書p.84、資料集p.144</div>
+      <h4>北アフリカとサハラ以南の民族</h4>
+      <ul>
+        <li>北アフリカの先住民族は遊牧民の<span class="k">ベルベル人</span>。7世紀に<span class="k">アラブ人</span>のムスリム商人が流入し、<span class="k">イスラーム</span>と<span class="k">アラビア語</span>が伝わる。今も多くの国でイスラーム・アラビア語。ベルベル語も話される。</li>
+        <li>サハラ砂漠を越える交易路が発達 → <span class="k">サヘル</span>地域にもイスラーム。東海岸はインド洋交易でイスラームが多く、アラビア語の影響を受けた<span class="k">スワヒリ語</span>も。</li>
+        <li>その他の多くの国：各民族の言語や信仰のほか、旧<span class="k">宗主国</span>の言語や<span class="k">キリスト教</span>。</li>
+      </ul>
+      <h4>なぜアフリカで民族紛争が多い？</h4>
+      <ul>
+        <li>① 植民地時代にヨーロッパ諸国が民族の分布を考えずに国境線を引き、独立後もそれを使ったから（＝<span class="k">人為的国境</span>）。文化の違う民族が同じ国の国民になり、「同じ国の国民」という意識が生まれにくい。権力者が「自分の民族のための政治」をしてしまう。</li>
+        <li>② <span class="k">1960</span>年ごろに独立した国が多く（＝<span class="k">アフリカの年</span>）、独立してからの日が浅く政治が安定していないから。</li>
+        <li>③ 宗主国が、優遇する民族と支配される民族に分けて治めたから（＝<span class="k">分割統治</span>）。</li>
+        <li>④ <span class="k">天然資源</span>などの利益の分け方をめぐって対立が激しくなったから。</li>
+      </ul>
+      <h4>紛争の例</h4>
+      <div class="tbl"><table>
+        <thead><tr><th>紛争</th><th>対立</th><th>理由</th></tr></thead>
+        <tbody>
+          <tr><td><span class="k">ビアフラ戦争</span><br>（1967〜70）<br>ナイジェリア</td><td>東部の<span class="k">イボ人</span> VS 北部の<span class="k">ハウサ人</span>・西部の<span class="k">ヨルバ人</span></td><td>① イギリスの分割統治でイボ人が公務員などに優遇され、イギリスに抵抗したハウサ人はイボ人に迫害された → うらみ。② 独立後、イボ人の地域で<span class="k">石油</span>が見つかり、イボ人はオイルマネーを独占するため独立を求めたが、認められなかった。</td></tr>
+          <tr><td><span class="k">ルワンダ</span>内戦<br>（1990〜94）</td><td>遊牧民で少数派の<span class="k">ツチ</span> VS 農耕民で多数派の<span class="k">フツ</span>（言語は同じ）</td><td><span class="k">ベルギー</span>の統治時代に少数派のツチが優遇された。</td></tr>
+        </tbody>
+      </table></div>
+      <h4>南アフリカ共和国の黒人差別</h4>
+      <ul>
+        <li><span class="k">オランダ</span>、19世紀初めからは<span class="k">イギリス</span>が支配 → アフリカ系とヨーロッパ系がまざる国に。</li>
+        <li>独立後、少数派のヨーロッパ系の特権を守るため、アフリカ系を差別する<span class="k">アパルトヘイト</span>（人種隔離政策）。</li>
+        <li>国際社会の批判を受け、<span class="y">1991年</span>にすべての差別法を撤廃 → <span class="y">1994年</span>、初の全人種参加の選挙で<span class="k">マンデラ</span>が当選し、初の黒人大統領に。</li>
+      </ul>
+    </section>
+
+    <!-- II-11 -->
+    <section class="reg" id="s-ru1" style="--c:var(--as)">
+      <h3>ロシアの自然環境と民族問題</h3>
+      <div class="src">プリントⅡ-11 ／ 資料集p.170〜172</div>
+      <h4>地形</h4>
+      <ul>
+        <li>面積は日本の約<span class="k">45</span>倍。東西に長いため<span class="k">10以上</span>の標準時。</li>
+        <li>古期造山帯の<span class="k">ウラル</span>山脈より西を<span class="k">ヨーロッパロシア</span>、東を<span class="k">シベリア</span>、最も東の起伏が激しい地域を<span class="k">極東ロシア</span>という。</li>
+        <li>ヨーロッパロシアとシベリアは安定陸塊の中でも<span class="k">卓状地</span>。極東ロシアのカムチャツカ半島は<span class="k">環太平洋造山帯</span>。</li>
+        <li>中央シベリア高原の南に、最大水深が世界1位の<span class="k">バイカル</span>湖。断層運動でできた<span class="k">断層湖</span>の代表例。</li>
+      </ul>
+      <h4>気候（寒冷）</h4>
+      <ul>
+        <li>ヨーロッパロシアやシベリア西部：<span class="k">亜寒帯湿潤気候</span>。</li>
+        <li>シベリア東部〜極東ロシア：<span class="k">亜寒帯冬季少雨気候</span>。<span class="k">オイミャコン</span>は世界で最も寒い定住地。<span class="k">永久凍土</span>も分布。</li>
+        <li>亜寒帯には<span class="k">タイガ</span>（針葉樹林）。北極海の周辺は<span class="k">ツンドラ気候</span>。</li>
+      </ul>
+      <h4>民族問題</h4>
+      <ul>
+        <li>もとは東ヨーロッパの小国 → 冬でも凍らない港（<span class="k">不凍港</span>）がほしくて領土を拡大（<span class="k">南下政策</span>）→ 多くの民族からなる国に → 今の民族紛争の原因。ソ連の前期（1920〜1950年代）は民族の自治が比較的認められ、問題は表に出にくかった。</li>
+        <li>主な民族は<span class="k">スラブ</span>系。中央アジア（旧ソ連）には<span class="k">トルコ</span>系の人々。</li>
+        <li><span class="k">カフカス</span>地方：10以上の小国が密集し少数民族がまざる → 民族紛争が特に多い。</li>
+        <li>① <span class="k">チェチェン</span>紛争：<span class="k">イスラーム</span>を信仰しチェチェン語を話すチェチェン人のチェチェン共和国が、ロシアからの独立を求めた。ロシアは石油を運ぶ<span class="k">パイプライン</span>が通るため、独立を認めたくない。</li>
+        <li>② <span class="k">ナゴルノ・カラバフ</span>紛争：<span class="k">アゼルバイジャン</span>の中のナゴルノ・カラバフ自治州をめぐる争い。アゼルバイジャンは<span class="k">イスラーム</span>のアゼルバイジャン人が多く、自治州は<span class="k">キリスト教（正教会）</span>のアルメニア人が多い → <span class="k">アルメニア</span>への帰属を求めて対立。</li>
+      </ul>
+    </section>
+
+    <!-- II-12 -->
+    <section class="reg" id="s-ru2" style="--c:var(--bu)">
+      <h3>ロシア周辺の産業</h3>
+      <div class="src">プリントⅡ-12 ／ 資料集p.173〜176</div>
+      <h4>ソ連の成立と崩壊</h4>
+      <ul>
+        <li><span class="y">1917年</span> 国民の貧困から<span class="k">ロシア革命</span> → 帝政が崩壊し、<span class="k">ソ連</span>（ソビエト社会主義共和国連邦）が成立。世界初の<span class="k">社会主義</span>国。</li>
+        <li>社会主義：「みんな平等」を目指し、富を分ける（生産手段を国のものにする）考え方。</li>
+        <li><span class="k">計画経済</span>（政府が計画を立て、工場の生産量や価格を決める）で重工業を強化。<span class="k">集団農業</span>：国営農場（<span class="k">ソフホーズ</span>）や集団農場（<span class="k">コルホーズ</span>）で農地や農機具を共有し、決められた給料で働く。</li>
+        <li>経済が停滞 → 1980年代中ごろから<span class="k">ゴルバチョフ</span>が<span class="k">ペレストロイカ</span>（改革）を行うが混乱が続く。</li>
+        <li><span class="y">1991年</span> <span class="k">ソ連の解体</span>。ロシア・ウクライナ・バルト三国・中央アジアなどが独立。旧構成国の大半は<span class="k">独立国家共同体（CIS）</span>をつくり協力関係を保つ。</li>
+      </ul>
+      <h4>農業</h4>
+      <ul>
+        <li>大部分が寒冷、南部（カザフステップなど）は乾燥 → 小麦・大麦・<span class="k">ライ麦</span>などの穀物と、<span class="k">てんさい</span>や<span class="k">じゃがいも</span>など寒さに強い作物。</li>
+        <li>ウクライナからロシアに広がる、栄養分の多い黒土＝<span class="k">チェルノーゼム</span> → 小麦の大規模栽培や食用<span class="k">ひまわり</span>。</li>
+        <li>北部のツンドラなど特に寒い地域：<span class="k">トナカイ</span>の遊牧。</li>
+        <li>ソ連崩壊後は農場の民営化・個人化。野菜は菜園つき別荘の<span class="k">ダーチャ</span>での生産が中心。</li>
+      </ul>
+      <h4>鉱工業</h4>
+      <ul>
+        <li>ソ連時代：計画経済のもと、原料と工場を結びつけた<span class="k">コンビナート</span>を各地につくり、重工業を優先（旧ソ連では<span class="k">石炭</span>の産地の近くに形成）。</li>
+        <li>現在：<span class="k">石油</span>や<span class="k">天然ガス</span>などの資源の輸出が中心。機械類など重工業製品の割合は大きく低下。理由：ソ連解体時の経済の混乱で、機械の<span class="k">老朽化</span>や技術革新の遅れ。</li>
+      </ul>
+      <div class="why"><b>資料の読み取り：ソ連解体の前後で輸出品はどう変わった？</b>
+        <span class="k">燃料</span>（石油・天然ガス）など加工する前の資源の割合が増え、<span class="k">機械類</span>などの工業製品が減った。</div>
+    </section>
+
+    <!-- II-13 -->
+    <section class="reg" id="s-eu" style="--c:var(--ko)">
+      <h3>ヨーロッパの自然環境</h3>
+      <div class="src">プリントⅡ-13 ／ 教科書p.66〜67、資料集p.150〜151</div>
+      <h4>地形</h4>
+      <ul>
+        <li>地中海沿岸の<span class="k">ピレネー</span>山脈や<span class="k">アルプス</span>山脈などは、新期造山帯の<span class="k">アルプス＝ヒマラヤ造山帯</span>。</li>
+        <li><span class="k">スカンディナビア</span>山脈は<span class="k">古期造山帯</span>。</li>
+        <li>その他の地域は<span class="k">安定陸塊</span>で平地が広い → 流れがゆるやかな川が多い。</li>
+        <li><span class="k">ライン</span>川や<span class="k">ドナウ</span>川など、いくつもの国を流れ、外国の船も自由に通れるよう条約を結んだ<span class="k">国際河川</span> → <span class="k">水運</span>がさかん。</li>
+        <li>更新世（＝<span class="k">氷河期</span>）には大陸氷河が発達 → 氷河がつくった地形が多い。</li>
+      </ul>
+      <h4>2つの「谷」</h4>
+      <div class="tbl"><table>
+        <thead><tr><th></th><th>できかた</th><th>沈水すると</th></tr></thead>
+        <tbody>
+          <tr><td><span class="k">V字谷</span></td><td><span class="k">川</span>が侵食してできる。断面がV字形。</td><td><span class="k">リアス海岸</span>（例：スペイン北西部）</td></tr>
+          <tr><td><span class="k">U字谷</span></td><td><span class="k">氷河</span>が侵食してできる。断面がU字形で谷底が広い。</td><td><span class="k">フィヨルド</span>（例：ノルウェー）。リアス海岸より湾の<span class="k">奥行きが深い</span>。</td></tr>
+        </tbody>
+      </table></div>
+      <h4>気候</h4>
+      <ul>
+        <li>ヨーロッパの大部分は<span class="k">北緯40度</span>より北。ふつうなら亜寒帯などの寒い気候になる緯度。</li>
+        <li>それなのに<span class="k">西岸海洋性気候</span>（ロンドン・パリなど）や<span class="k">地中海性気候</span>（ローマ・リスボンなど）が広がり、緯度のわりに暖かい。</li>
+        <li>理由：暖流の<span class="k">北大西洋海流</span>と、その上を西から吹く<span class="k">偏西風</span>の影響。</li>
+      </ul>
+      <div class="why"><b>説明問題の型：ヨーロッパが緯度のわりに暖かい理由</b>
+        大西洋を流れる暖流の<span class="k">北大西洋海流</span>の上を通って暖められた<span class="k">偏西風</span>が、一年中ヨーロッパに吹きこむから。</div>
+    </section>
+
+    <p class="note">まとめと問題は授業プリントⅡ-8〜Ⅱ-13にそろえています。Ⅱ-13は空欄が未記入だったため、教科書の一般的な答えで埋めています。12月考査の範囲表が届いたら、範囲に合わせて直せます。地名チェックはこの端末に保存されます。</p>
+  </div>
+
+  <!-- ===================== 問題 ===================== -->
+  <div id="pane-quiz" role="tabpanel" hidden>
+    <div class="panel" id="setup">
+      <h3>範囲</h3>
+      <div class="opts" id="rangeOpts"></div>
+      <div class="row" style="margin:-6px 0 14px"><button class="chip" id="allOn" type="button">Ⅱ-8〜Ⅱ-13を全部</button><button class="chip" id="allOff" type="button">全部はずす</button></div>
+      <h3>問題の形式</h3>
+      <div class="opts">
+        <label class="opt"><input type="checkbox" id="t-f" value="f" checked>穴埋め</label>
+        <label class="opt"><input type="checkbox" id="t-c" value="c" checked>記号選び</label>
+        <label class="opt"><input type="checkbox" id="t-e" value="e" checked>説明問題</label>
+      </div>
+      <h3>出し方</h3>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="mode" id="m-all" value="all" checked>ランダム</label>
+        <label class="opt"><input type="radio" name="mode" id="m-new" value="new">まだ覚えていない問題を優先</label>
+      </div>
+      <h3>問題数</h3>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="n" id="n10" value="10" checked>10問</label>
+        <label class="opt"><input type="radio" name="n" id="n20" value="20">20問</label>
+        <label class="opt"><input type="radio" name="n" id="n40" value="40">40問</label>
+        <label class="opt"><input type="radio" name="n" id="nall" value="999">全部</label>
+      </div>
+      <div class="row">
+        <button class="btn" id="startBtn" type="button">スタート</button>
+        <button class="btn ghost" id="wrongBtn" type="button">まちがえた問題だけ</button>
+        <span id="poolInfo" style="font-size:.85rem;color:var(--sub)"></span>
+      </div>
+    </div>
+    <div class="panel" id="play" hidden></div>
+    <div class="panel" id="result" hidden></div>
+  </div>
+
+  <!-- ===================== 記録 ===================== -->
+  <div id="pane-rec" role="tabpanel" hidden>
+    <div class="rec">
+      <div class="panel">
+        <div class="big"><svg class="flame" style="color:var(--fire)"><use href="#flame"/></svg><div><div class="n" id="rStreak">0</div></div><div><b style="font-size:1.05rem">日連続</b><p id="rStreakMsg">今日1問解くと連続記録がスタートします。</p></div></div>
+        <div class="kv">
+          <div><b>最高連続記録</b><span id="rBest">0日</span></div>
+          <div><b>今日の勉強時間</b><span id="rToday">0分</span></div>
+          <div><b>合計の勉強時間</b><span id="rTotal">0分</span></div>
+          <div><b>解いた問題</b><span id="rQ">0問</span></div>
+          <div><b>正答率</b><span id="rAcc">―</span></div>
+          <div><b>覚えた問題</b><span id="rMast">0問</span></div>
+        </div>
+      </div>
+      <div class="panel">
+        <h3>勉強カレンダー（5週間）</h3>
+        <div class="cal" id="cal"></div>
+        <div class="legend2">少ない <i></i><i style="background:color-mix(in srgb,var(--ok) 30%,var(--line))"></i><i style="background:color-mix(in srgb,var(--ok) 55%,var(--line))"></i><i style="background:color-mix(in srgb,var(--ok) 80%,var(--line))"></i><i style="background:var(--ok)"></i> 多い（解いた問題数）</div>
+      </div>
+      <div class="panel">
+        <h3>プリントごとの覚えた度</h3>
+        <div style="font-size:.82rem;color:var(--sub)">1回正解（説明問題は「◯書けた」）で「覚えた」に入ります。まちがえるとはずれます。</div>
+        <div class="mast" id="mast"></div>
+      </div>
+      <div class="panel">
+        <h3>バッジ</h3>
+        <div class="badges" id="badges"></div>
+      </div>
+      <div class="panel">
+        <h3>設定</h3>
+        <div class="setrow"><label for="testDate">テストの日</label><input type="date" id="testDate"></div>
+        <div class="setrow"><label for="goalSel">1日の目標</label><select id="goalSel"><option value="10">10問</option><option value="20">20問</option><option value="30">30問</option><option value="50">50問</option></select></div>
+        <p style="font-size:.8rem;color:var(--sub);margin:10px 0 0">勉強時間は、このページを開いて操作している間だけ数えます（2分操作がないと止まります）。連続日数・勉強時間・1日の目標は歴史と地理で共通です（どちらを勉強しても連続記録がつづきます）。記録はこの端末のブラウザに保存されます。</p>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<canvas id="confetti" aria-hidden="true"></canvas>
+
+<script>
+const R={
+  af1:{n:'アフリカの自然・農業',s:'Ⅱ-8',c:'var(--jo)'},
+  af2:{n:'アフリカの産業',s:'Ⅱ-9',c:'var(--ya)'},
+  af3:{n:'アフリカの民族問題',s:'Ⅱ-10',c:'var(--in)'},
+  ru1:{n:'ロシアの自然・民族',s:'Ⅱ-11',c:'var(--as)'},
+  ru2:{n:'ロシア周辺の産業',s:'Ⅱ-12',c:'var(--bu)'},
+  eu:{n:'ヨーロッパの自然',s:'Ⅱ-13',c:'var(--ko)'},
+  oct:{n:'10月範囲（アジアの復習）',s:'10月',c:'var(--oct)'}
+};
+const PRINTS=['af1','af2','af3','ru1','ru2','eu'];
+const PL=[
+ ['af1','サハラ砂漠'],['af1','カラハリ砂漠'],['af1','ナミブ砂漠'],['af1','サヘル'],['af1','アフリカ大地溝帯'],['af1','キリマンジャロ山'],['af1','アトラス山脈'],['af1','ドラケンスバーグ山脈'],['af1','ナイル川'],['af1','コンゴ川'],['af1','ギニア湾'],['af1','エチオピア高原'],['af1','マダガスカル島'],
+ ['af2','エジプト'],['af2','ナイジェリア'],['af2','ガーナ'],['af2','コートジボワール'],['af2','ケニア'],['af2','エチオピア'],['af2','コンゴ民主共和国'],['af2','ザンビア'],['af2','ボツワナ'],['af2','南アフリカ共和国'],['af3','ルワンダ'],
+ ['ru1','ウラル山脈'],['ru1','シベリア'],['ru1','カムチャツカ半島'],['ru1','バイカル湖'],['ru1','オイミャコン'],['ru1','モスクワ'],['ru1','カフカス地方'],['ru1','チェチェン共和国'],['ru1','アゼルバイジャン'],['ru1','アルメニア'],['ru2','ウクライナ'],['ru2','カザフスタン'],['ru2','バルト三国'],
+ ['eu','アルプス山脈'],['eu','ピレネー山脈'],['eu','スカンディナビア山脈'],['eu','ライン川'],['eu','ドナウ川'],['eu','北大西洋海流'],['eu','ノルウェー（フィヨルド）'],['eu','スペイン北西部（リアス海岸）'],['eu','ロンドン'],['eu','パリ'],['eu','ローマ']
+];
+// t: f=穴埋め c=記号選び（ch[0]が正解） e=説明
+const QD=[
+// ===== Ⅱ-8 =====
+{r:'af1',t:'f',q:'アフリカ大陸のほぼ全域が分類される、古くから安定した地形を何というか。',a:['安定陸塊']},
+{r:'af1',t:'f',q:'アフリカ大陸東部にある、将来大陸が分裂すると予想されている巨大な谷を何というか。',a:['アフリカ大地溝帯','大地溝帯']},
+{r:'af1',t:'f',q:'赤道近くにありながら山頂が氷河におおわれている、アフリカ大陸最高峰の山は何か。',a:['キリマンジャロ山','キリマンジャロ']},
+{r:'af1',t:'f',q:'アフリカ北西部にある、新期造山帯の山脈は何か。',a:['アトラス山脈','アトラス']},
+{r:'af1',t:'f',q:'アトラス山脈が属する、新期造山帯の名前は何か。',a:['アルプス＝ヒマラヤ造山帯','アルプスヒマラヤ造山帯','アルプス・ヒマラヤ造山帯']},
+{r:'af1',t:'f',q:'アフリカ南東部にある、古期造山帯の山脈は何か。',a:['ドラケンスバーグ山脈','ドラケンスバーグ']},
+{r:'af1',t:'f',q:'アフリカ北部に広がる、世界最大の砂漠は何か。',a:['サハラ砂漠','サハラ']},
+{r:'af1',t:'f',q:'アフリカ南部の内陸に広がる、回帰線砂漠は何か。',a:['カラハリ砂漠','カラハリ']},
+{r:'af1',t:'f',q:'アフリカ南西部の大西洋岸に広がる、海岸砂漠は何か。',a:['ナミブ砂漠','ナミブ']},
+{r:'af1',t:'f',q:'サハラ砂漠の南のふちにあたり、砂漠化が進んでいる地域を何というか。',a:['サヘル']},
+{r:'af1',t:'f',q:'乾燥した地域で、気候の変化や人間の活動によって土地が劣化することを何というか。',a:['砂漠化']},
+{r:'af1',t:'f',q:'自分たちで食べることが中心の農業を何というか。',a:['自給的農業']},
+{r:'af1',t:'f',q:'サハラ以南のアフリカで多く栽培されている、いもの一種は何か。',a:['キャッサバ']},
+{r:'af1',t:'f',q:'エチオピア高原が原産地の、エチオピアの代表的な商品作物は何か。',a:['コーヒー','コーヒー豆']},
+{r:'af1',t:'f',q:'ケニアで茶とともに栽培がさかんな花は何か。',a:['バラ']},
+{r:'af1',t:'f',q:'ギニア湾沿岸で栽培がさかんな、チョコレートの原料となる作物は何か。',a:['カカオ豆','カカオ']},
+{r:'af1',t:'f',q:'カカオ豆の生産量が世界1位の国はどこか。（2022年）',a:['コートジボワール']},
+{r:'af1',t:'f',q:'カカオ豆の生産量が世界2位の国はどこか。（2022年）',a:['ガーナ']},
+{r:'af1',t:'f',q:'地中海沿岸の国々や南アフリカ共和国で行われ、かんきつ類やぶどうを育てる農業を何というか。',a:['地中海式農業']},
+{r:'af1',t:'f',q:'エジプトの農業の水源となっている川は何か。',a:['ナイル川','ナイル']},
+{r:'af1',t:'f',q:'ナイル川上流に建設され、肥えた土が下流に運ばれなくなる原因となったダムは何か。',a:['アスワンハイダム']},
+{r:'af1',t:'f',q:'灌漑のしすぎで、地表に塩分がたまって作物が育たなくなる被害を何というか。',a:['塩害']},
+{r:'af1',t:'c',q:'アフリカ大陸の地形の特色として正しいものはどれか。',ch:['大陸全体がテーブル状で、台地や高原が多い','大陸全体が低地で、平野が広い','大陸のほとんどが新期造山帯','高い山脈が大陸の中央を南北に走る']},
+{r:'af1',t:'c',q:'アフリカの気候の分布の特色として正しいものはどれか。',ch:['赤道を中心に、熱帯→乾燥帯→温帯と南北対称に分布する','北から南へ、寒帯→温帯→熱帯と分布する','大陸全体が乾燥帯','東から西へ、熱帯→乾燥帯→温帯と分布する']},
+{r:'af1',t:'c',q:'アフリカで地中海性気候がみられる地域の組み合わせとして正しいものはどれか。',ch:['北のはし（地中海沿岸）と南のはし（南アフリカ共和国）','赤道付近とギニア湾沿岸','サハラ砂漠とカラハリ砂漠','東アフリカの高原とマダガスカル島']},
+{r:'af1',t:'c',q:'砂漠と、その種類の組み合わせとして正しいものはどれか。',ch:['ナミブ砂漠 ― 海岸砂漠','サハラ砂漠 ― 海岸砂漠','ナミブ砂漠 ― 回帰線砂漠','カラハリ砂漠 ― 海岸砂漠']},
+{r:'af1',t:'c',q:'サヘルで砂漠化が進んだ原因としてあてはまらないものはどれか。',ch:['植林が進んだこと','降水量が減ったこと','家畜の放牧のしすぎ','燃料にする木の伐採']},
+{r:'af1',t:'c',q:'国と、主な商品作物の組み合わせとして正しいものはどれか。',ch:['ケニア ― 茶・バラ','エチオピア ― カカオ豆','ガーナ ― コーヒー','コートジボワール ― 茶']},
+{r:'af1',t:'c',q:'アスワンハイダムの建設によって起きた問題として正しいものはどれか。',ch:['肥えた土が運ばれなくなり、塩害も起きた','ナイル川の水がなくなった','洪水が増えた','砂漠がなくなった']},
+{r:'af1',t:'e',q:'サヘルで砂漠化が進んだ理由を説明しなさい。',m:'1960年代後半から降水量が減ったうえ、人口増加にともなって家畜の放牧や畑づくり、燃料にする木の伐採（過放牧・過耕作・薪炭材の伐採）が進み、土地が劣化したから。',kw:['降水量の減少','人口増加','過放牧・過耕作','薪炭材の伐採']},
+{r:'af1',t:'e',q:'エジプトでアスワンハイダムが建設されたことで起きた問題を説明しなさい。',m:'ナイル川の洪水で運ばれていた肥えた土が下流に供給されなくなった。また、灌漑によって土地に塩分がたまる塩害も起きている。',kw:['肥えた土が来ない','塩害']},
+{r:'af1',t:'e',q:'キリマンジャロ山の山頂のようすの特色を、位置にふれて説明しなさい。',m:'赤道のすぐ近くにあるにもかかわらず、標高が高いため山頂は常に氷河におおわれている。',kw:['赤道の近く','標高が高い','氷河']},
+// ===== Ⅱ-9 =====
+{r:'af2',t:'f',q:'北アフリカで石油の産出が多い地域はどこか。',a:['地中海沿岸']},
+{r:'af2',t:'f',q:'ギニア湾岸で石油の産出が特に多く、輸出の8割以上を原油がしめる国はどこか。',a:['ナイジェリア']},
+{r:'af2',t:'f',q:'産油国がつくっている、石油輸出国機構の略称は何か。',a:['OPEC','ＯＰＥＣ','オペック','石油輸出国機構']},
+{r:'af2',t:'f',q:'銅の産出が多い、コンゴ民主共和国から何という国にかけての地域か。',a:['ザンビア']},
+{r:'af2',t:'f',q:'コンゴ民主共和国からザンビアにかけての、銅の産地を何というか。',a:['カッパーベルト']},
+{r:'af2',t:'f',q:'銅を運ぶために、インド洋に向けて建設された鉄道は何か。',a:['タンザン鉄道','タンザン']},
+{r:'af2',t:'f',q:'銅を運ぶために、大西洋に向けて建設された鉄道は何か。',a:['ベンゲラ鉄道','ベンゲラ']},
+{r:'af2',t:'f',q:'タンザン鉄道などの建設を援助した国はどこか。',a:['中国','中華人民共和国']},
+{r:'af2',t:'f',q:'ボツワナやコンゴ民主共和国で生産が多い宝石は何か。',a:['ダイヤモンド']},
+{r:'af2',t:'f',q:'マンガンやクロムなど、埋蔵量が少ない貴重な金属を何というか。',a:['レアメタル','希少金属']},
+{r:'af2',t:'f',q:'ドイツやアメリカのメーカーが進出し、南アフリカ共和国で急速に発達した工業は何か。',a:['自動車','自動車工業']},
+{r:'af2',t:'f',q:'特定の資源や農産物の輸出にたよる経済を何というか。',a:['モノカルチャー経済','モノカルチャー']},
+{r:'af2',t:'c',q:'アフリカの鉱工業の特色として正しいものはどれか。',ch:['鉱産資源は豊富だが、工業化は大きく遅れている','鉱産資源は少ないが、工業は発達している','鉱産資源も工業も世界トップクラス','鉱産資源はほとんどとれない']},
+{r:'af2',t:'c',q:'ナイジェリアの輸出品で最も割合が大きいものはどれか。',ch:['原油','カカオ豆','機械類','金']},
+{r:'af2',t:'c',q:'北アフリカの国（チュニジア・モロッコなど）の輸出品の特色として正しいものはどれか。',ch:['機械類や衣類などの工業製品もあり、品目が分かれている','原油が8割以上をしめる','カカオ豆が半分以上をしめる','ダイヤモンドがほとんどをしめる']},
+{r:'af2',t:'c',q:'ガーナの主な輸出品の組み合わせとして正しいものはどれか。',ch:['金・原油・カカオ豆','機械類・衣類・自動車','ニッケル鉱・たばこ・鉄鋼','茶・バラ・コーヒー']},
+{r:'af2',t:'c',q:'ボツワナで生産の多い鉱産資源はどれか。',ch:['ダイヤモンド','石油','銅','石炭']},
+{r:'af2',t:'c',q:'南アフリカ共和国で自動車工業が発達した理由として正しいものはどれか。',ch:['ドイツやアメリカのメーカーが進出したから','中国が鉄道をつくったから','カカオ豆の輸出で利益が出たから','OPECに加盟したから']},
+{r:'af2',t:'e',q:'モノカルチャー経済の問題点を説明しなさい。',m:'特定の資源や農産物の輸出にたよっているため、その価格が下がったり不作になったりすると、国の収入が大きく減り不安定になる。',kw:['特定の品目にたよる','価格の変動','収入が不安定']},
+{r:'af2',t:'e',q:'北アフリカとサハラ以南アフリカの輸出品を比べて、違いを説明しなさい。',m:'北アフリカは機械類や衣類など工業製品も輸出し、品目が分かれている。サハラ以南は原油や金、カカオ豆など特定の資源や農産物の割合が大きく、モノカルチャー経済の国が多い。',kw:['北＝工業製品も','サハラ以南＝資源・農産物','モノカルチャー']},
+{r:'af2',t:'e',q:'カッパーベルトの銅を運ぶために、タンザン鉄道やベンゲラ鉄道が必要だったのはなぜか説明しなさい。',m:'銅の産地が海に面していない内陸にあるため、輸出するにはインド洋や大西洋の港まで鉄道で運ぶ必要があったから。',kw:['内陸','港まで運ぶ']},
+// ===== Ⅱ-10 =====
+{r:'af3',t:'f',q:'北アフリカの先住民族で、羊やラクダなどの遊牧を行っていた人々を何というか。',a:['ベルベル人','ベルベル']},
+{r:'af3',t:'f',q:'7世紀に北アフリカに流入した、ムスリム商人の民族は何か。',a:['アラブ人','アラブ']},
+{r:'af3',t:'f',q:'北アフリカの多くの国で信仰されている宗教は何か。',a:['イスラーム','イスラム教','イスラム']},
+{r:'af3',t:'f',q:'北アフリカの多くの国で話されている言語は何か。',a:['アラビア語']},
+{r:'af3',t:'f',q:'アフリカ東海岸で話される、アラビア語の影響を受けた言語は何か。',a:['スワヒリ語']},
+{r:'af3',t:'f',q:'サハラ以南の多くの国で、旧宗主国の言語とともに信仰されている宗教は何か。',a:['キリスト教']},
+{r:'af3',t:'f',q:'植民地を支配していた国を何というか。',a:['宗主国']},
+{r:'af3',t:'f',q:'民族の分布を考えずに、緯線や経線などを使って引かれた国境を何というか。',a:['人為的国境']},
+{r:'af3',t:'f',q:'アフリカで17か国が独立した1960年は何とよばれるか。',a:['アフリカの年']},
+{r:'af3',t:'f',q:'支配する側が、優遇する民族と支配される民族に分けて治める方法を何というか。',a:['分割統治']},
+{r:'af3',t:'f',q:'1967〜1970年にナイジェリアで起きた内戦を何というか。',a:['ビアフラ戦争','ビアフラ内戦']},
+{r:'af3',t:'f',q:'ビアフラ戦争で独立を求めた、ナイジェリア東部の民族は何か。',a:['イボ人','イボ']},
+{r:'af3',t:'f',q:'イボ人の住む地域で独立後に見つかった資源は何か。',a:['石油','原油']},
+{r:'af3',t:'f',q:'1990〜1994年に内戦が起きた、アフリカ中部の国はどこか。',a:['ルワンダ']},
+{r:'af3',t:'f',q:'ルワンダ内戦で対立した、遊牧民で少数派の人々を何というか。',a:['ツチ','ツチ人']},
+{r:'af3',t:'f',q:'ルワンダ内戦で対立した、農耕民で多数派の人々を何というか。',a:['フツ','フツ人']},
+{r:'af3',t:'f',q:'ルワンダを植民地として統治し、ツチを優遇した国はどこか。',a:['ベルギー']},
+{r:'af3',t:'f',q:'南アフリカ共和国で行われた、ヨーロッパ系以外の人々を差別する人種隔離政策を何というか。',a:['アパルトヘイト']},
+{r:'af3',t:'f',q:'1994年に南アフリカ共和国で初の黒人大統領となった人物はだれか。',a:['マンデラ','ネルソン・マンデラ']},
+{r:'af3',t:'c',q:'ビアフラ戦争でイボ人と対立した民族の組み合わせとして正しいものはどれか。',ch:['ハウサ人とヨルバ人','ツチとフツ','ベルベル人とアラブ人','チェチェン人とアルメニア人']},
+{r:'af3',t:'c',q:'サヘル地域にイスラームが広まった理由として正しいものはどれか。',ch:['サハラ砂漠を越える交易路が発達したから','ヨーロッパの国が広めたから','インド洋で漁業がさかんだったから','南アフリカから伝わったから']},
+{r:'af3',t:'c',q:'南アフリカ共和国を支配した国の順として正しいものはどれか。',ch:['オランダ → イギリス','イギリス → オランダ','フランス → ベルギー','ポルトガル → スペイン']},
+{r:'af3',t:'c',q:'南アフリカ共和国ですべての差別法が撤廃された年はどれか。',ch:['1991年','1960年','1967年','2000年']},
+{r:'af3',t:'c',q:'ルワンダ内戦のツチとフツについて正しいものはどれか。',ch:['言語は同じで、遊牧民か農耕民かの違いしかなかった','言語も宗教もまったく違った','ツチが多数派、フツが少数派だった','イギリスがフツを優遇した']},
+{r:'af3',t:'c',q:'アフリカで民族紛争が多い理由としてあてはまらないものはどれか。',ch:['国土のほとんどが寒冷な気候だから','人為的国境が使われているから','独立してからの日が浅いから','天然資源の利益の分け方で対立するから']},
+{r:'af3',t:'e',q:'アフリカで民族紛争が多いのはなぜか、国境にふれて説明しなさい。',m:'植民地時代にヨーロッパ諸国が民族の分布を考えずに国境線を引き（人為的国境）、独立後もその国境が使われたため、文化の違う民族が同じ国に入り、対立が起こりやすいから。',kw:['民族分布を考えない国境','人為的国境','文化の違う民族が同じ国に']},
+{r:'af3',t:'e',q:'人為的国境のもとで、なぜ「国民のための政治」が行われにくいのか説明しなさい。',m:'文化や習慣の違う民族が同じ国の国民になったため「同じ国の国民である」という意識が生まれにくく、権力者が自分の民族のための政治を行いがちだから。',kw:['同じ国民という意識が生まれにくい','自分の民族のための政治']},
+{r:'af3',t:'e',q:'ビアフラ戦争が起きた理由を説明しなさい。',m:'イギリスの分割統治でイボ人が優遇され、ハウサ人にうらみがつのっていた。さらに独立後、イボ人の地域で石油が見つかり、イボ人が利益を独占しようと独立を求めたが、ハウサ人とヨルバ人が認めなかったから。',kw:['分割統治','石油の発見','独立を認めない']},
+{r:'af3',t:'e',q:'ルワンダ内戦の原因を説明しなさい。',m:'ベルギーの統治時代に少数派のツチが優遇され、多数派のフツとの間に対立が生まれたから。',kw:['ベルギー','少数派ツチの優遇','フツとの対立']},
+{r:'af3',t:'e',q:'アパルトヘイトとはどのような政策か。また、どのように終わったか説明しなさい。',m:'少数派のヨーロッパ系の特権を守るため、アフリカ系の人々を差別した人種隔離政策。国際社会から批判を受けて1991年に差別法が撤廃され、1994年の全人種参加の選挙でマンデラが初の黒人大統領になった。',kw:['ヨーロッパ系の特権','アフリカ系を差別','国際社会の批判','マンデラ']},
+// ===== Ⅱ-11 =====
+{r:'ru1',t:'f',q:'ロシアの面積は日本の約何倍か。（数字で）',a:['45','45倍','四十五']},
+{r:'ru1',t:'f',q:'ヨーロッパロシアとシベリアを分ける、古期造山帯の山脈は何か。',a:['ウラル山脈','ウラル']},
+{r:'ru1',t:'f',q:'ウラル山脈より東側の広い地域を何というか。',a:['シベリア']},
+{r:'ru1',t:'f',q:'ロシアの最も東側にある、起伏が激しい地域を何というか。',a:['極東ロシア','極東']},
+{r:'ru1',t:'f',q:'ヨーロッパロシアとシベリアは、安定陸塊の中でも何に分類されるか。',a:['卓状地']},
+{r:'ru1',t:'f',q:'カムチャツカ半島が属する造山帯は何か。',a:['環太平洋造山帯']},
+{r:'ru1',t:'f',q:'最大水深が世界1位の、シベリアにある湖は何か。',a:['バイカル湖','バイカル']},
+{r:'ru1',t:'f',q:'バイカル湖のように、断層運動によってできた湖を何というか。',a:['断層湖']},
+{r:'ru1',t:'f',q:'ヨーロッパロシアやシベリアに広がる気候は何か。',a:['亜寒帯湿潤気候']},
+{r:'ru1',t:'f',q:'シベリア東部から極東ロシアにかけて広がる気候は何か。',a:['亜寒帯冬季少雨気候']},
+{r:'ru1',t:'f',q:'世界で最も寒い定住地として知られる、シベリア東部の地名は何か。',a:['オイミャコン']},
+{r:'ru1',t:'f',q:'一年中凍ったままの土を何というか。',a:['永久凍土']},
+{r:'ru1',t:'f',q:'亜寒帯に広がる針葉樹林を何というか。',a:['タイガ']},
+{r:'ru1',t:'f',q:'北極海の周辺に分布する気候は何か。',a:['ツンドラ気候','ツンドラ']},
+{r:'ru1',t:'f',q:'冬でも凍らない港を何というか。',a:['不凍港']},
+{r:'ru1',t:'f',q:'不凍港を求めて南へ領土を広げたロシアの政策を何というか。',a:['南下政策']},
+{r:'ru1',t:'f',q:'ロシアの主な民族は何系の人々か。',a:['スラブ','スラブ系','スラヴ','スラヴ系']},
+{r:'ru1',t:'f',q:'10以上の小国が密集し、民族紛争が特に多い地方はどこか。',a:['カフカス','カフカス地方','コーカサス']},
+{r:'ru1',t:'f',q:'ロシアからの独立を求めた共和国の名前がついた紛争を何というか。',a:['チェチェン紛争','チェチェン']},
+{r:'ru1',t:'f',q:'チェチェン人が信仰している宗教は何か。',a:['イスラーム','イスラム教','イスラム']},
+{r:'ru1',t:'f',q:'アゼルバイジャンの中にあり、アルメニアへの帰属を求めて対立した自治州はどこか。',a:['ナゴルノ・カラバフ','ナゴルノカラバフ','ナゴルノ・カラバフ自治州']},
+{r:'ru1',t:'f',q:'ナゴルノ・カラバフ自治州が属している国はどこか。',a:['アゼルバイジャン']},
+{r:'ru1',t:'f',q:'ナゴルノ・カラバフ自治州に多いアルメニア人が信仰している宗教は何か。',a:['キリスト教','正教会','アルメニア正教','アルメニア教会']},
+{r:'ru1',t:'c',q:'ロシアで10以上の標準時が設定されている理由として正しいものはどれか。',ch:['国土が東西に長いから','国土が南北に長いから','人口が多いから','山脈が多いから']},
+{r:'ru1',t:'c',q:'中央アジア（旧ソ連）に多く住んでいる人々はどれか。',ch:['トルコ系の人々','スラブ系の人々','アラブ系の人々','ラテン系の人々']},
+{r:'ru1',t:'c',q:'ナゴルノ・カラバフ紛争の対立として正しいものはどれか。',ch:['イスラームのアゼルバイジャン人とキリスト教のアルメニア人','キリスト教のアゼルバイジャン人とイスラームのアルメニア人','ロシアとチェチェン共和国','ツチとフツ']},
+{r:'ru1',t:'c',q:'ソ連の前期（1920〜1950年代）に民族問題があまり表に出なかった理由として正しいものはどれか。',ch:['民族の自治が比較的認められていたから','民族が1つしかなかったから','国土がせまかったから','国境がなかったから']},
+{r:'ru1',t:'c',q:'ロシアの地形と、その分類の組み合わせとして正しいものはどれか。',ch:['カムチャツカ半島 ― 環太平洋造山帯','ウラル山脈 ― 新期造山帯','シベリア ― 環太平洋造山帯','ヨーロッパロシア ― 古期造山帯']},
+{r:'ru1',t:'c',q:'オイミャコンについて正しいものはどれか。',ch:['世界で最も寒い定住地として知られる','世界で最も深い湖がある','ロシアの首都である','一年中温暖な気候である']},
+{r:'ru1',t:'e',q:'ロシアが領土を広げたのはなぜか。また、その結果どのような問題が生まれたか説明しなさい。',m:'冬でも凍らない港（不凍港）がほしくて南へ領土を広げた（南下政策）。その結果、多くの民族からなる国になり、現在の民族紛争の原因となった。',kw:['不凍港','南下政策','多くの民族','民族紛争']},
+{r:'ru1',t:'e',q:'チェチェン紛争とはどのような紛争か。ロシアが独立を認めない理由にもふれて説明しなさい。',m:'イスラームを信仰しチェチェン語を話すチェチェン人のチェチェン共和国が、ロシアからの独立を求めた紛争。ロシアは石油を運ぶパイプラインが通っているため、独立を認めたくない。',kw:['イスラーム','ロシアからの独立','パイプライン']},
+{r:'ru1',t:'e',q:'ナゴルノ・カラバフ紛争とはどのような紛争か説明しなさい。',m:'アゼルバイジャンの中にあるナゴルノ・カラバフ自治州をめぐる争い。アゼルバイジャンはイスラームのアゼルバイジャン人が多いが、自治州はキリスト教のアルメニア人が多く、アルメニアへの帰属を求めて対立した。',kw:['アゼルバイジャン（イスラーム）','アルメニア人（キリスト教）','アルメニアへの帰属']},
+// ===== Ⅱ-12 =====
+{r:'ru2',t:'f',q:'1917年、国民の貧困から起き、帝政をたおした革命を何というか。',a:['ロシア革命']},
+{r:'ru2',t:'f',q:'ロシア革命のあとに成立した、世界初の社会主義国は何か。',a:['ソ連','ソビエト社会主義共和国連邦','ソビエト連邦']},
+{r:'ru2',t:'f',q:'「みんな平等」を目指し、生産手段を国のものにして富を分けようとする考え方を何というか。',a:['社会主義']},
+{r:'ru2',t:'f',q:'政府が計画を立て、工場の生産量や価格を決めるしくみを何というか。',a:['計画経済']},
+{r:'ru2',t:'f',q:'ソ連の国営農場を何というか。',a:['ソフホーズ']},
+{r:'ru2',t:'f',q:'ソ連の集団農場を何というか。',a:['コルホーズ']},
+{r:'ru2',t:'f',q:'1980年代中ごろからゴルバチョフが行った改革を何というか。',a:['ペレストロイカ']},
+{r:'ru2',t:'f',q:'ペレストロイカを行ったソ連の指導者はだれか。',a:['ゴルバチョフ']},
+{r:'ru2',t:'f',q:'ソ連が解体した年は何年か。（数字で）',a:['1991','1991年']},
+{r:'ru2',t:'f',q:'ソ連解体後、旧構成国の大半がつくった組織を何というか。',a:['独立国家共同体','CIS','ＣＩＳ']},
+{r:'ru2',t:'f',q:'寒さに強く、ロシアなどで多く栽培される麦の一種は何か。',a:['ライ麦']},
+{r:'ru2',t:'f',q:'ウクライナからロシアにかけて広がる、栄養分の多い黒土を何というか。',a:['チェルノーゼム']},
+{r:'ru2',t:'f',q:'ツンドラなど特に寒い地域で遊牧されている動物は何か。',a:['トナカイ']},
+{r:'ru2',t:'f',q:'ロシアで野菜生産の中心となっている、菜園つきの別荘を何というか。',a:['ダーチャ']},
+{r:'ru2',t:'f',q:'原料と工場を結びつけ、いくつかの工場が一定の場所に集まって効率よく生産するしくみを何というか。',a:['コンビナート']},
+{r:'ru2',t:'f',q:'現在のロシアの輸出の中心となっている資源を2つのうち1つ答えなさい。',a:['石油','天然ガス','原油']},
+{r:'ru2',t:'c',q:'チェルノーゼムが広がる地域で栽培がさかんな作物の組み合わせはどれか。',ch:['小麦と食用ひまわり','米とさとうきび','コーヒーとカカオ豆','茶とバラ']},
+{r:'ru2',t:'c',q:'寒さに強い作物の組み合わせとして正しいものはどれか。',ch:['てんさいとじゃがいも','キャッサバとカカオ豆','米と綿花','コーヒーと茶']},
+{r:'ru2',t:'c',q:'ソ連の解体後に独立した国としてあてはまるものはどれか。',ch:['ウクライナ','ポーランド','フィンランド','トルコ']},
+{r:'ru2',t:'c',q:'ソ連解体の前後で、ロシアの輸出品はどう変わったか。',ch:['燃料などの資源が増え、機械類が減った','機械類が増え、資源が減った','農産物が大きく増えた','輸出品は何も変わらなかった']},
+{r:'ru2',t:'c',q:'旧ソ連のコンビナートが多くつくられた場所はどこか。',ch:['石炭の産地の近く','港の近く','首都の中心','国境の近く']},
+{r:'ru2',t:'c',q:'ソ連崩壊後のロシアの農業として正しいものはどれか。',ch:['農場の民営化・個人化が進み、野菜はダーチャでの生産が中心','国営農場がさらに増えた','すべての農業がなくなった','米づくりが中心になった']},
+{r:'ru2',t:'c',q:'次のできごとを古い順に並べたものはどれか。',ch:['ロシア革命 → ペレストロイカ → ソ連の解体','ペレストロイカ → ロシア革命 → ソ連の解体','ソ連の解体 → ロシア革命 → ペレストロイカ','ロシア革命 → ソ連の解体 → ペレストロイカ'],x:'1917年 → 1980年代中ごろ → 1991年。'},
+{r:'ru2',t:'e',q:'計画経済とはどのようなしくみか説明しなさい。',m:'政府が計画を立てて、工場の生産量や製品の価格を決めるしくみ。',kw:['政府が計画','生産量や価格を決める']},
+{r:'ru2',t:'e',q:'集団農業とはどのようなしくみか説明しなさい。',m:'国営農場（ソフホーズ）や集団農場（コルホーズ）で、農地や農機具を共有し、決められた給料で働くしくみ。',kw:['ソフホーズ・コルホーズ','農地や農機具を共有','決められた給料']},
+{r:'ru2',t:'e',q:'現在のロシアで、機械類などの重工業製品の輸出の割合が低下したのはなぜか説明しなさい。',m:'ソ連解体のときの経済の混乱で、工場の機械が古くなり（老朽化）、技術革新も遅れたため。かわりに石油や天然ガスなどの資源の輸出が中心になった。',kw:['経済の混乱','機械の老朽化','技術革新の遅れ','資源の輸出が中心']},
+// ===== Ⅱ-13 =====
+{r:'eu',t:'f',q:'スイスなどにまたがる、ヨーロッパを代表する新期造山帯の山脈は何か。',a:['アルプス山脈','アルプス']},
+{r:'eu',t:'f',q:'スペインとフランスの国境にある山脈は何か。',a:['ピレネー山脈','ピレネー']},
+{r:'eu',t:'f',q:'アルプス山脈やピレネー山脈が属する造山帯は何か。',a:['アルプス＝ヒマラヤ造山帯','アルプスヒマラヤ造山帯','アルプス・ヒマラヤ造山帯']},
+{r:'eu',t:'f',q:'ヨーロッパ北部にある、古期造山帯の山脈は何か。',a:['スカンディナビア山脈','スカンディナヴィア山脈','スカンジナビア山脈']},
+{r:'eu',t:'f',q:'複数の国を流れ、外国の船も自由に航行できるよう条約を結んだ川を何というか。',a:['国際河川']},
+{r:'eu',t:'f',q:'ドイツやオランダを流れて北海に注ぐ、代表的な国際河川は何か。',a:['ライン川','ライン']},
+{r:'eu',t:'f',q:'東ヨーロッパの多くの国を流れて黒海に注ぐ国際河川は何か。',a:['ドナウ川','ドナウ']},
+{r:'eu',t:'f',q:'大陸氷河が発達した、更新世のことを何というか。',a:['氷河期','氷期']},
+{r:'eu',t:'f',q:'川の侵食によってできる、断面がV字の谷を何というか。',a:['V字谷','Ｖ字谷']},
+{r:'eu',t:'f',q:'V字谷が沈水してできた、のこぎりの歯のような海岸を何というか。',a:['リアス海岸','リアス式海岸']},
+{r:'eu',t:'f',q:'氷河の侵食によってできる、断面がU字の谷を何というか。',a:['U字谷','Ｕ字谷']},
+{r:'eu',t:'f',q:'U字谷が沈水してできた、奥行きの深い湾を何というか。',a:['フィヨルド']},
+{r:'eu',t:'f',q:'ヨーロッパの大部分は、北緯何度より北に位置しているか。（数字で）',a:['40','40度','北緯40度']},
+{r:'eu',t:'f',q:'ロンドンやパリなどに広がる、一年中おだやかな気候は何か。',a:['西岸海洋性気候']},
+{r:'eu',t:'f',q:'ローマなど地中海沿岸に広がる、夏に乾燥する気候は何か。',a:['地中海性気候']},
+{r:'eu',t:'f',q:'ヨーロッパの西を流れ、ヨーロッパを暖かくしている暖流は何か。',a:['北大西洋海流']},
+{r:'eu',t:'f',q:'一年中西から吹き、ヨーロッパに暖かい空気を運ぶ風を何というか。',a:['偏西風']},
+{r:'eu',t:'c',q:'フィヨルドの特色として正しいものはどれか。',ch:['リアス海岸と比べて湾の奥行きが深い','川の侵食でできた','サンゴ礁でできた','砂がたまってできた']},
+{r:'eu',t:'c',q:'フィヨルドが見られる国として代表的なものはどれか。',ch:['ノルウェー','スペイン','イタリア','ギリシャ']},
+{r:'eu',t:'c',q:'谷と、それをつくったものの組み合わせとして正しいものはどれか。',ch:['V字谷 ― 川、U字谷 ― 氷河','V字谷 ― 氷河、U字谷 ― 川','V字谷 ― 風、U字谷 ― 波','V字谷 ― 火山、U字谷 ― 地震']},
+{r:'eu',t:'c',q:'ヨーロッパが緯度のわりに暖かい理由として正しいものはどれか。',ch:['北大西洋海流と偏西風の影響','季節風（モンスーン）の影響','赤道に近いから','標高が低いから']},
+{r:'eu',t:'c',q:'安定陸塊が広がる地域の特色として正しいものはどれか。',ch:['平地が広く、流れのゆるやかな川が多い','高く険しい山が多く、地震が多い','火山が多い','氷河でおおわれている']},
+{r:'eu',t:'c',q:'ライン川やドナウ川で水運がさかんな理由として正しいものはどれか。',ch:['流れがゆるやかで、外国の船も自由に航行できるから','流れが急で、船が速く進むから','一つの国だけを流れているから','冬に凍るから']},
+{r:'eu',t:'e',q:'ヨーロッパが緯度のわりに暖かいのはなぜか説明しなさい。',m:'大西洋を流れる暖流の北大西洋海流の上を通って暖められた偏西風が、一年中ヨーロッパに吹きこむから。',kw:['北大西洋海流（暖流）','偏西風']},
+{r:'eu',t:'e',q:'V字谷とU字谷の違いを、できかたにふれて説明しなさい。',m:'V字谷は川が侵食してできた断面がV字の谷、U字谷は氷河が侵食してできた断面がU字の谷である。',kw:['V字谷＝川の侵食','U字谷＝氷河の侵食']},
+{r:'eu',t:'e',q:'フィヨルドとリアス海岸のでき方の違いを説明しなさい。',m:'フィヨルドは氷河がけずったU字谷が沈水してできた奥行きの深い湾。リアス海岸は川がけずったV字谷が沈水してできた海岸。',kw:['フィヨルド＝U字谷が沈水','リアス海岸＝V字谷が沈水']},
+{r:'eu',t:'e',q:'国際河川とはどのような川か。また、ヨーロッパで水運がさかんな理由を説明しなさい。',m:'複数の国を流れ、外国の船も自由に航行できるよう沿岸国が条約を結んだ川。ヨーロッパは安定陸塊で平地が広く、川の流れがゆるやかなため水運がさかん。',kw:['複数の国を流れる','外国の船が自由に航行','流れがゆるやか']}
+];
+const QOCT=[
+// ---- 南アジア ----
+{r:'sa',t:'f',q:'インドで最も多くの人が信仰している宗教は何か。',a:['ヒンドゥー教','ヒンズー教','ヒンドゥ教'],x:'インドの人口の約8割がヒンドゥー教徒です。'},
+{r:'sa',t:'f',q:'ヒンドゥー教徒が沐浴（体を清めること）をする、インドを流れる大河は何か。',a:['ガンジス川','ガンジス','ガンジス川（ガンガー）','ガンガー'],x:'ガンジス川は聖なる川とされています。'},
+{r:'sa',t:'f',q:'ヒンドゥー教と結びついて生まれた、インドの伝統的な身分制度を何というか。',a:['カースト','カースト制度','カースト制'],x:'憲法で差別は禁止されていますが、結婚や職業に影響が残っています。'},
+{r:'sa',t:'f',q:'インド北部にそびえ、世界最高峰エベレストがある山脈は何か。',a:['ヒマラヤ山脈','ヒマラヤ'],x:''},
+{r:'sa',t:'f',q:'インド南部にあり、ICT（情報通信技術）関連企業が集まる都市はどこか。',a:['ベンガルール','バンガロール'],x:'「インドのシリコンバレー」と呼ばれることもあります。'},
+{r:'sa',t:'f',q:'インド半島の内陸に広がり、綿花の栽培がさかんな高原は何か。',a:['デカン高原','デカン'],x:''},
+{r:'sa',t:'f',q:'インド北東部のアッサム地方やスリランカで栽培がさかんな作物は何か。',a:['茶','お茶','ちゃ','紅茶'],x:''},
+{r:'sa',t:'f',q:'季節によって吹く向きが変わり、南アジアに雨季と乾季をもたらす風を何というか。',a:['季節風','モンスーン'],x:'夏は南西の湿った風、冬は北東の乾いた風です。'},
+{r:'sa',t:'f',q:'2023年に人口が中国を上回り、世界一になった国はどこか。',a:['インド'],x:'人口は約14億人です。'},
+{r:'sa',t:'c',q:'インドのヒンドゥー教徒が神聖な動物と考え、食べない動物はどれか。',ch:['牛','豚','羊','鶏'],x:'豚を食べないのはイスラム教徒のきまりです。混同に注意。'},
+{r:'sa',t:'c',q:'パキスタンとバングラデシュで最も多く信仰されている宗教はどれか。',ch:['イスラム教','ヒンドゥー教','仏教','キリスト教'],x:'インドと違い、両国はイスラム教徒が多数です。'},
+{r:'sa',t:'c',q:'スリランカで最も多く信仰されている宗教はどれか。',ch:['仏教','ヒンドゥー教','イスラム教','キリスト教'],x:''},
+{r:'sa',t:'c',q:'夏に南アジアに吹く季節風について正しいものはどれか。',ch:['南西から湿った風が吹き、雨季になる','北東から乾いた風が吹き、乾季になる','南西から乾いた風が吹き、乾季になる','北東から湿った風が吹き、雨季になる'],x:'夏＝海（インド洋）から南西の湿った風。冬＝大陸から北東の乾いた風。'},
+{r:'sa',t:'c',q:'降水量が多いガンジス川の下流域やバングラデシュで、主に栽培されている作物はどれか。',ch:['稲（米）','小麦','綿花','なつめやし'],x:'雨の多い下流域は稲、雨の少ない上流域やパンジャブ地方は小麦です。'},
+{r:'sa',t:'c',q:'インダス川流域のパンジャブ地方など、降水量が少ない地域で主に栽培されている作物はどれか。',ch:['小麦','稲（米）','茶','天然ゴム'],x:''},
+{r:'sa',t:'c',q:'インドの産業について正しいものはどれか。',ch:['外国企業が進出し、自動車の生産が伸びている','石油の輸出が国の収入のほとんどをしめている','天然ゴムのプランテーションが最大の産業である','工業化は進んでおらず農業だけの国である'],x:'ICT産業に加え、日本などの企業による自動車生産も伸びています。'},
+{r:'sa',t:'e',q:'インドでICT（情報通信技術）産業が発達した理由を説明しなさい。',m:'英語を話せる人が多く、数学の教育水準が高いため優秀な技術者が多い。また、アメリカとの時差が約半日あるため、アメリカが夜の間に仕事を引き継ぐことができ、技術者の賃金も比較的安いから。',kw:['英語','数学','時差（昼夜が逆）','賃金が安い']},
+{r:'sa',t:'e',q:'南アジアで夏と冬に吹く季節風の向きと、それによる気候の特色を説明しなさい。',m:'夏はインド洋から南西の湿った季節風が吹いて雨季となり、冬は大陸から北東の乾いた季節風が吹いて乾季となる。',kw:['夏＝南西・湿った風','雨季','冬＝北東・乾いた風','乾季']},
+{r:'sa',t:'e',q:'インドのガンジス川流域で、下流と上流で栽培される作物がちがう理由を説明しなさい。',m:'降水量が多い下流域では水を多く使う稲作がさかんで、降水量が少ない上流域では乾燥に強い小麦の栽培がさかんだから。',kw:['下流＝雨が多い→稲','上流＝雨が少ない→小麦']},
+// ---- 西・中央アジア ----
+{r:'wa',t:'f',q:'西アジアや中央アジアで多くの人が信仰している宗教は何か。',a:['イスラム教','イスラーム','イスラム'],x:''},
+{r:'wa',t:'f',q:'イスラム教の聖地で、サウジアラビアにある都市はどこか。',a:['メッカ','マッカ'],x:'礼拝はメッカの方向に向かって行います。'},
+{r:'wa',t:'f',q:'イスラム教の聖典を何というか。',a:['コーラン','クルアーン'],x:''},
+{r:'wa',t:'f',q:'イスラム教徒が、日の出から日没まで飲食をしない月を何というか。',a:['ラマダン','ラマダーン','断食月'],x:''},
+{r:'wa',t:'f',q:'イスラム教のきまりにそって作られた食品などを何というか。',a:['ハラール','ハラル'],x:'日本でもハラール対応のレストランが増えています。'},
+{r:'wa',t:'f',q:'世界有数の石油（原油）の産地となっている、アラビア半島とイランの間の湾は何か。',a:['ペルシア湾','ペルシャ湾'],x:''},
+{r:'wa',t:'f',q:'産油国が石油の生産量や価格に影響力をもつためにつくった組織の略称は何か。',a:['OPEC','ＯＰＥＣ','オペック','石油輸出国機構'],x:'正式名は石油輸出国機構です。'},
+{r:'wa',t:'f',q:'砂漠の中で、地下水やわき水などで水が得られる場所を何というか。',a:['オアシス'],x:'なつめやしや小麦などを育てます。'},
+{r:'wa',t:'f',q:'草や水を求めて、羊やラクダなどの家畜とともに移動しながら暮らすことを何というか。',a:['遊牧'],x:''},
+{r:'wa',t:'f',q:'石油など、特定の農産物や鉱産資源の輸出にたよる経済を何というか。',a:['モノカルチャー経済','モノカルチャー'],x:''},
+{r:'wa',t:'f',q:'中央アジアで産出され、携帯電話などの電子機器に使われる、量が少ない貴重な金属を何というか。',a:['レアメタル','希少金属'],x:''},
+{r:'wa',t:'f',q:'中央アジアの国々の多くは、1991年まで何という国の一部だったか。',a:['ソ連','ソビエト連邦','ソビエト','ソヴィエト連邦'],x:''},
+{r:'wa',t:'f',q:'アラブの国々で主に話されている言語は何か。',a:['アラビア語'],x:''},
+{r:'wa',t:'c',q:'西アジア・中央アジアの大部分をしめる気候帯はどれか。',ch:['乾燥帯','熱帯','温帯','冷帯（亜寒帯）'],x:''},
+{r:'wa',t:'c',q:'イスラム教のきまりとして正しいものはどれか。',ch:['1日5回、メッカの方向に礼拝する','牛を神聖な動物として食べない','ガンジス川で沐浴をする','1日3回、教会でいのる'],x:'牛を食べない・ガンジス川で沐浴はヒンドゥー教です。'},
+{r:'wa',t:'c',q:'イスラム教徒が食べてはいけないとされている肉はどれか。',ch:['豚肉','牛肉','羊肉','鶏肉'],x:''},
+{r:'wa',t:'c',q:'砂漠のオアシスで栽培され、実が食用になる作物はどれか。',ch:['なつめやし','油やし','天然ゴム','茶'],x:'油やしは東南アジアのプランテーション作物。名前が似ているので注意。'},
+{r:'wa',t:'c',q:'石油にたよらない経済をめざし、観光業や金融業に力を入れている都市ドバイがある国はどれか。',ch:['アラブ首長国連邦','インド','カザフスタン','タイ'],x:''},
+{r:'wa',t:'c',q:'日本が輸入している原油について正しいものはどれか。',ch:['9割以上を西アジア（中東）から輸入している','ほとんどを中国から輸入している','ほとんどを東南アジアから輸入している','国内でとれるので輸入していない'],x:'サウジアラビアやアラブ首長国連邦などからタンカーで運ばれます。'},
+{r:'wa',t:'c',q:'中央アジアにある国はどれか。',ch:['カザフスタン','サウジアラビア','バングラデシュ','マレーシア'],x:'中央アジアにはカザフスタン、ウズベキスタンなど「〜スタン」の国が多いです。'},
+{r:'wa',t:'e',q:'西アジアの産油国のように、石油の輸出にたよる経済の問題点を説明しなさい。',m:'石油の価格が上がったり下がったりすると、国の収入が大きく変わり不安定になる。また石油は限りある資源なので、いつかなくなってしまう。',kw:['価格の変動','収入が不安定','限りある資源']},
+{r:'wa',t:'e',q:'アラブ首長国連邦のドバイなどが、観光業や金融業に力を入れている理由を説明しなさい。',m:'石油はいつかなくなる資源であり、価格の変動で収入が不安定になるため、石油にたよらない産業を育てようとしているから。',kw:['石油にたよらない','限りある資源','産業を多様にする']},
+{r:'wa',t:'e',q:'イスラム教徒の生活に見られるきまりを、2つ以上あげて説明しなさい。',m:'1日5回、聖地メッカの方向に向かって礼拝する。豚肉を食べず、酒を飲まない。ラマダンの月には日の出から日没まで断食をする。',kw:['1日5回の礼拝','豚肉・酒','ラマダン（断食）']},
+// ---- 中国 ----
+{r:'cn',t:'f',q:'中国の人口の約9割をしめる民族を何というか。',a:['漢民族','漢族'],x:'ほかに55の少数民族がいます。'},
+{r:'cn',t:'f',q:'中国で人口の増加をおさえるため、1979年から行われた政策は何か。',a:['一人っ子政策','ひとりっ子政策','一人っ子'],x:'2015年に廃止されました。'},
+{r:'cn',t:'f',q:'外国企業を呼び込むために、中国の沿岸部に設けられた地域を何というか。',a:['経済特区'],x:'シェンチェン（深圳）などが代表です。'},
+{r:'cn',t:'f',q:'工業製品を世界中に輸出するようになった中国は「世界の（　）」と呼ばれる。（　）に入る語は何か。',a:['工場'],x:''},
+{r:'cn',t:'f',q:'中国の沿岸部と内陸部の格差を小さくするため、内陸部の開発を進めた政策は何か。',a:['西部大開発'],x:''},
+{r:'cn',t:'f',q:'中国の中部を流れ、中国で最も長い川は何か。',a:['長江','ちょうこう'],x:'北部を流れるのは黄河です。'},
+{r:'cn',t:'c',q:'中国の農業について正しいものはどれか。',ch:['北部では畑作、南部では稲作がさかん','北部では稲作、南部では畑作がさかん','西部の乾燥地では稲作がさかん','全国どこでも稲作だけが行われている'],x:'雨の多い温暖な南部は稲作、雨の少ない北部は小麦などの畑作、西部は牧畜です。'},
+{r:'cn',t:'c',q:'中国で経済特区が置かれた都市はどれか。',ch:['シェンチェン（深圳）','ラサ','ウルムチ','チョンチン（重慶）'],x:''},
+{r:'cn',t:'e',q:'中国で沿岸部と内陸部の間に経済格差が生まれた理由を説明しなさい。',m:'沿岸部に経済特区がつくられ、外国企業が進出して工業が発達し収入が増えた一方、内陸部は農村が多く収入が低いままだったから。',kw:['経済特区','沿岸部','外国企業','内陸部は農村']},
+{r:'cn',t:'e',q:'中国の一人っ子政策によって、現在どのような問題が起きているか説明しなさい。',m:'子どもの数が減ったため、少子高齢化が急速に進み、将来働く人が不足したり、高齢者を支える負担が大きくなったりしている。',kw:['少子高齢化','働く人の不足']},
+// ---- 朝鮮半島 ----
+{r:'kr',t:'f',q:'大韓民国（韓国）の首都はどこか。',a:['ソウル'],x:''},
+{r:'kr',t:'f',q:'朝鮮半島で使われている独自の文字を何というか。',a:['ハングル'],x:''},
+{r:'kr',t:'f',q:'朝鮮半島の伝統的な住居で使われる、床下に暖かい空気を通す暖房を何というか。',a:['オンドル'],x:''},
+{r:'kr',t:'f',q:'韓国で大切にされてきた、親や年長者を敬うことを重んじる教えは何か。',a:['儒教'],x:''},
+{r:'kr',t:'c',q:'急速に工業化した韓国・台湾・ホンコン・シンガポールをまとめて何というか。',ch:['アジアNIES','ASEAN','OPEC','EU'],x:'NIESは新興工業経済地域の略です。'},
+{r:'kr',t:'c',q:'現在の韓国で特にさかんな工業はどれか。',ch:['半導体などの電子工業','石油の輸出','天然ゴムの生産','綿花の栽培'],x:''},
+{r:'kr',t:'c',q:'朝鮮民主主義人民共和国（北朝鮮）の首都はどこか。',ch:['ピョンヤン','ソウル','プサン','ペキン'],x:''},
+// ---- 東南アジア ----
+{r:'sea',t:'f',q:'東南アジアの国々が1967年に結成した、地域協力のための組織の略称は何か。',a:['ASEAN','ＡＳＥＡＮ','アセアン','東南アジア諸国連合'],x:'正式名は東南アジア諸国連合です。'},
+{r:'sea',t:'f',q:'同じ田で1年に2回米をつくることを何というか。',a:['二期作','２期作','2期作'],x:'同じ畑で1年に2種類の作物をつくる「二毛作」とのちがいに注意。'},
+{r:'sea',t:'f',q:'植民地時代に開かれた、輸出向けの作物を大規模に栽培する農園を何というか。',a:['プランテーション'],x:''},
+{r:'sea',t:'f',q:'マレーシアやインドネシアで栽培がさかんで、パーム油の原料となる作物は何か。',a:['油やし','アブラヤシ','あぶらやし','油ヤシ'],x:''},
+{r:'sea',t:'f',q:'中国から東南アジアに移り住んだ人々とその子孫を何というか。',a:['華人','華僑'],x:'現地の国籍をもつ人を華人、中国籍のままの人を華僑と呼びます。'},
+{r:'sea',t:'f',q:'海岸や河口に生える林で、えびの養殖池をつくるために伐採が進んだものは何か。',a:['マングローブ'],x:''},
+{r:'sea',t:'c',q:'インドネシアやマレーシアで最も多く信仰されている宗教はどれか。',ch:['イスラム教','仏教','キリスト教','ヒンドゥー教'],x:''},
+{r:'sea',t:'c',q:'フィリピンで最も多く信仰されている宗教はどれか。',ch:['キリスト教','イスラム教','仏教','ヒンドゥー教'],x:'スペインの植民地だった影響です。'},
+{r:'sea',t:'c',q:'タイで最も多く信仰されている宗教はどれか。',ch:['仏教','イスラム教','キリスト教','ヒンドゥー教'],x:''},
+{r:'sea',t:'e',q:'日本などの外国企業が、東南アジアに工場を進出させた理由を説明しなさい。',m:'東南アジアは賃金が安く、働く人（労働力）が豊富なので、製品を安くつくることができるから。',kw:['賃金が安い','労働力が豊富']},
+{r:'sea',t:'e',q:'東南アジアでマングローブが減少している理由を説明しなさい。',m:'日本などへ輸出するえびの養殖池をつくるために、マングローブが伐採されたから。',kw:['えびの養殖','伐採','輸出']}
+];
+const Q=[...QD.map(q=>({...q})),...QOCT.map(q=>({...q,r:'oct'}))];
+Q.forEach((q,i)=>{q.id=(q.r==='oct'?'o':'d')+(q.r==='oct'?i-QD.length:i)});
+const QBY=Object.fromEntries(Q.map(q=>[q.id,q]));
+
+const $=s=>document.querySelector(s);
+const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+
+/* ---------- 記録データ ---------- */
+const P='g12-';
+const SP='s12-';                          // 科目共通（連続日数・勉強時間・目標）
+let LOG=store.get(SP+'log',null)||store.get('h12-log',{});            // {YYYY-MM-DD:{s,q,c}}
+let XP=store.get(P+'xp',0);
+let MAST=new Set(store.get(P+'mast',[]));  // 覚えた問題
+let wrong=new Set(store.get(P+'wrong',[]));
+let GOAL=store.get(SP+'goal',store.get('h12-goal',20));
+let TEST=store.get(P+'test','');
+let GOALDONE=store.get(SP+'goaldone','');
+const key=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const today=()=>key(new Date());
+function day(k){return LOG[k]||(LOG[k]={s:0,q:0,c:0})}
+function saveLog(){const cur=store.get(SP+'log',{});for(const k in cur){if(!LOG[k])LOG[k]=cur[k];else{const a=LOG[k],b=cur[k];a.s=Math.max(a.s,b.s);a.q=Math.max(a.q,b.q);a.c=Math.max(a.c,b.c)}}store.set(SP+'log',LOG)}
+const active=k=>!!LOG[k]&&(LOG[k].q>0||LOG[k].s>=300);
+function streak(){let d=new Date(),n=0;const t=active(key(d));if(!t)d.setDate(d.getDate()-1);while(active(key(d))){n++;d.setDate(d.getDate()-1)}return{n,todayDone:t}}
+function bestStreak(){const ks=Object.keys(LOG).filter(active).sort();let best=0,cur=0,prev=null;ks.forEach(k=>{const d=new Date(k+'T00:00:00');if(prev&&(d-prev)/864e5===1)cur++;else cur=1;best=Math.max(best,cur);prev=d});return best}
+const LV=[[0,'地図を開いた旅人'],[100,'サハラを越える隊商'],[250,'ナイル川の船乗り'],[450,'キリマンジャロ登山家'],[700,'シベリア鉄道の乗客'],[1000,'バイカル湖の探検家'],[1400,'アルプスの山岳ガイド'],[1900,'フィヨルドの航海士'],[2500,'世界を歩く地理博士'],[3300,'地理マスター']];
+function level(x){let i=0;while(i+1<LV.length&&x>=LV[i+1][0])i++;return i}
+const fmtMin=s=>{const m=Math.floor(s/60);return m>=60?Math.floor(m/60)+'時間'+(m%60)+'分':m+'分'};
+
+/* ---------- 勉強時間タイマー ---------- */
+let lastAct=Date.now(),tick=0;
+['pointerdown','keydown','scroll','touchstart','input'].forEach(e=>addEventListener(e,()=>{lastAct=Date.now()},{passive:true}));
+setInterval(()=>{if(document.visibilityState==='visible'&&Date.now()-lastAct<120000){day(today()).s++;tick++;if(tick%10===0){saveLog();drawStrip()}}},1000);
+document.addEventListener('visibilitychange',()=>{saveLog();if(document.visibilityState==='visible'){lastAct=Date.now();drawStrip()}});
+addEventListener('pagehide',saveLog);
+
+/* ---------- 表示 ---------- */
+function drawStrip(){
+  const t=day(today()),st=streak();
+  $('#sStreak').textContent=st.n;
+  $('#sStreakSub').textContent=st.todayDone?(st.n>=2?'今日もできた！':'今日スタート！'):(st.n>0?'今日やると'+(st.n+1)+'日に':'今日やってスタート');
+  $('#sTime').textContent=Math.floor(t.s/60);
+  $('#sTimeSub').textContent='合計 '+fmtMin(Object.values(LOG).reduce((a,b)=>a+b.s,0));
+  $('#sGoal').textContent=Math.min(t.q,999)+'/'+GOAL;
+  const gb=$('#sGoalBar');gb.firstElementChild.style.width=Math.min(100,t.q/GOAL*100)+'%';gb.classList.toggle('done',t.q>=GOAL);
+  if(TEST){const d=Math.ceil((new Date(TEST+'T00:00:00')-new Date(today()+'T00:00:00'))/864e5);
+    $('#sDays').innerHTML=d>0?'<span class="num">'+d+'</span><small>日</small>':d===0?'今日！':'終了';
+    $('#sDaysSub').textContent=d>0?new Date(TEST+'T00:00:00').toLocaleDateString('ja-JP',{month:'numeric',day:'numeric',weekday:'short'}):(d===0?'がんばって！':'おつかれさま');}
+  else{$('#sDays').textContent='―';$('#sDaysSub').textContent='「記録」タブで日付を設定'}
+  const li=level(XP),cur=LV[li][0],nx=LV[li+1]?LV[li+1][0]:null;
+  $('#lvName').textContent='Lv.'+(li+1)+' '+LV[li][1];
+  $('#lvBar').style.width=(nx?(XP-cur)/(nx-cur)*100:100)+'%';
+  $('#lvNext').textContent=nx?'次まで '+(nx-XP)+'XP':XP+'XP';
+}
+function drawRec(){
+  const st=streak(),t=day(today()),tot=Object.values(LOG).reduce((a,b)=>({s:a.s+b.s,q:a.q+b.q,c:a.c+b.c}),{s:0,q:0,c:0});
+  $('#rStreak').textContent=st.n;
+  $('#rStreakMsg').textContent=st.todayDone?(st.n>=7?'1週間以上つづいています。すごい！':'今日の分はクリア。明日もつづけよう。'):(st.n>0?'今日1問解くと '+(st.n+1)+'日連続になります。':'今日1問解くと連続記録がスタートします。');
+  $('#rBest').textContent=bestStreak()+'日';
+  $('#rToday').textContent=fmtMin(t.s);
+  $('#rTotal').textContent=fmtMin(tot.s);
+  $('#rQ').textContent=tot.q+'問';
+  $('#rAcc').textContent=tot.q?Math.round(tot.c/tot.q*100)+'%':'―';
+  const dm=[...MAST].filter(id=>id[0]==='d').length;
+  $('#rMast').textContent=dm+' / '+QD.length+'問';
+  // カレンダー
+  const now=new Date(today()+'T00:00:00'),start=new Date(now);start.setDate(now.getDate()-now.getDay()-28);
+  let h='日月火水木金土'.split('').map(w=>`<div class="h">${w}</div>`).join('');
+  for(let i=0;i<35;i++){const d=new Date(start);d.setDate(start.getDate()+i);const k=key(d),v=LOG[k];
+    if(d>now){h+='<div class="d fut"></div>';continue}
+    const q=v?v.q:0,lv=q===0?(v&&v.s>=300?1:0):q<10?1:q<20?2:q<40?3:4;
+    h+=`<div class="d l${lv}${k===today()?' today':''}" title="${d.getMonth()+1}/${d.getDate()} ${q}問 ${v?Math.floor(v.s/60):0}分">${d.getDate()}</div>`}
+  $('#cal').innerHTML=h;
+  // 覚えた度
+  $('#mast').innerHTML=PRINTS.map(r=>{const qs=QD.filter(q=>q.r===r),m=qs.filter(q=>MAST.has(q.id)).length,p=Math.round(m/qs.length*100);
+    return `<div style="--c:${R[r].c}"><span>${R[r].s} ${R[r].n}</span><div class="mbar"><i style="width:${p}%"></i></div><span class="p">${p}%</span><button type="button" data-go="${r}">練習</button></div>`}).join('');
+  $('#mast').querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{ro.querySelectorAll('input').forEach(i=>i.checked=i.value===b.dataset.go);$('#m-new').checked=true;upd();showTab('quiz')});
+  // バッジ
+  const best=bestStreak(),pm=PRINTS.map(r=>{const qs=QD.filter(q=>q.r===r);return qs.filter(q=>MAST.has(q.id)).length/qs.length});
+  const em=[...MAST].filter(id=>QBY[id]&&QBY[id].t==='e'&&id[0]==='d').length;
+  const B=[
+    ['はじめの一歩','1問解く',tot.q>=1],['3日坊主こえ','3日連続',best>=3],['1週間つづいた','7日連続',best>=7],['2週間の達人','14日連続',best>=14],
+    ['100問クリア','合計100問',tot.q>=100],['300問クリア','合計300問',tot.q>=300],['1日1時間','1日で60分',Object.values(LOG).some(v=>v.s>=3600)],
+    ['目標達成','1日の目標を達成',Object.values(LOG).some(v=>v.q>=GOAL)],['説明マスター','説明問題を15問「◯」',em>=15],
+    ['プリント1枚制覇','どれか1枚を90%',pm.some(x=>x>=.9)],['全プリント8割','Ⅱ-8〜Ⅱ-13すべて80%',pm.every(x=>x>=.8)],['地名マスター','地名を全部チェック',PL.every((_,i)=>tlDone['pl'+i])]];
+  $('#badges').innerHTML=B.map(([n,d,g])=>`<div class="bd${g?' got':''}"><b>${g?'★ ':'☆ '}${n}</b>${d}</div>`).join('');
+}
+
+/* ---------- タブ ---------- */
+const tabs={sum:$('#tab-sum'),quiz:$('#tab-quiz'),rec:$('#tab-rec')};
+function showTab(k){for(const n in tabs){const on=n===k;tabs[n].setAttribute('aria-selected',on);$('#pane-'+n).hidden=!on}store.set(P+'tab',k);if(k==='rec')drawRec()}
+for(const n in tabs)tabs[n].onclick=()=>showTab(n);
+
+/* ---------- まとめ ---------- */
+const sb=$('#sheetBtn');
+sb.onclick=()=>{const on=document.body.classList.toggle('sheet');sb.classList.toggle('on',on);document.querySelectorAll('.k.show').forEach(e=>e.classList.remove('show'))};
+document.addEventListener('click',e=>{const k=e.target.closest('.k');if(k&&document.body.classList.contains('sheet'))k.classList.toggle('show')});
+$('#toc').innerHTML=PRINTS.map(r=>`<a href="#s-${r}" style="--c:${R[r].c}">${R[r].s} ${R[r].n}</a>`).join('');
+const tlDone=store.get(P+'tl',{});
+$('#places').innerHTML=PL.map(([r,n],i)=>`<label style="--c:${R[r].c}"><input type="checkbox" id="pl${i}"${tlDone['pl'+i]?' checked':''}>${n}</label>`).join('');
+$('#places').addEventListener('change',e=>{tlDone[e.target.id]=e.target.checked;store.set(P+'tl',tlDone);if(PL.every((_,i)=>tlDone['pl'+i]))toast('地名を全部チェック！ 地名マスター');});
+const tb=$('#tlbox');if(store.get(P+'tlopen',false))tb.open=true;tb.addEventListener('toggle',()=>store.set(P+'tlopen',tb.open));
+
+/* ---------- 設定 ---------- */
+$('#goalSel').value=String(GOAL);$('#goalSel').onchange=e=>{GOAL=+e.target.value;store.set(SP+'goal',GOAL);drawStrip()};
+$('#testDate').value=TEST;$('#testDate').onchange=e=>{TEST=e.target.value;store.set(P+'test',TEST);drawStrip()};
+
+/* ---------- 演出 ---------- */
+let toastT;
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove('show'),2600)}
+function confetti(){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  const c=$('#confetti'),x=c.getContext('2d');c.width=innerWidth;c.height=innerHeight;
+  const cs=getComputedStyle(document.documentElement),cols=['--fire','--gold','--ok','--accent','--he'].map(v=>cs.getPropertyValue(v).trim());
+  const ps=Array.from({length:120},()=>({x:Math.random()*c.width,y:-20-Math.random()*c.height*.4,vx:(Math.random()-.5)*3,vy:2+Math.random()*3,r:Math.random()*6.28,s:5+Math.random()*6,c:cols[Math.floor(Math.random()*cols.length)]}));
+  let f=0;(function loop(){x.clearRect(0,0,c.width,c.height);ps.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.r+=.1;x.save();x.translate(p.x,p.y);x.rotate(p.r);x.fillStyle=p.c;x.fillRect(-p.s/2,-p.s/4,p.s,p.s/2);x.restore()});if(++f<150)requestAnimationFrame(loop);else x.clearRect(0,0,c.width,c.height)})();
+}
+
+/* ---------- 問題 ---------- */
+const ro=$('#rangeOpts');
+ro.innerHTML=Object.entries(R).map(([k,v])=>`<label class="opt"><input type="checkbox" id="r-${k}" value="${k}"${k==='oct'?'':' checked'}><span class="tag" style="--c:${v.c}">${v.s}</span>${v.n}</label>`).join('');
+if(!QOCT.length)ro.querySelector('#r-oct').closest('label').remove();
+const saveSets=()=>{store.set(P+'wrong',[...wrong]);store.set(P+'mast',[...MAST])};
+function pool(){const rs=[...ro.querySelectorAll('input:checked')].map(i=>i.value);const ts=['f','c','e'].filter(t=>$('#t-'+t).checked);return Q.filter(q=>rs.includes(q.r)&&ts.includes(q.t))}
+function upd(){const p=pool(),m=p.filter(q=>MAST.has(q.id)).length;$('#poolInfo').textContent=`対象 ${p.length}問（覚えた ${m}問）／ まちがえた問題 ${wrong.size}問`;$('#startBtn').disabled=!p.length;$('#wrongBtn').disabled=!wrong.size}
+ro.addEventListener('change',upd);document.querySelectorAll('#setup input').forEach(i=>i.addEventListener('change',upd));
+$('#allOn').onclick=()=>{ro.querySelectorAll('input').forEach(i=>i.checked=i.value!=='oct');upd()};
+$('#allOff').onclick=()=>{ro.querySelectorAll('input').forEach(i=>i.checked=false);upd()};
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+
+let S=null;
+$('#startBtn').onclick=()=>{const n=+document.querySelector('input[name=n]:checked').value;let p=shuffle(pool());
+  if($('#m-new').checked)p=[...p.filter(q=>!MAST.has(q.id)),...p.filter(q=>MAST.has(q.id))];start(p.slice(0,n))};
+$('#wrongBtn').onclick=()=>start(shuffle(Q.filter(q=>wrong.has(q.id))));
+function start(list){S={list,i:0,score:[],combo:0,best:0,xp:0};$('#setup').hidden=true;$('#result').hidden=true;$('#play').hidden=false;render();window.scrollTo({top:0})}
+
+const norm=s=>s.normalize('NFKC').replace(/[\s　・･（）()「」『』=＝]/g,'').replace(/ヴィ/g,'ビ').replace(/ヴ/g,'ブ').replace(/ヶ/g,'ケ').replace(/一世/g,'1世').replace(/二世/g,'2世').replace(/三世/g,'3世').toLowerCase();
+const KANA='アイウエ';
+function head(q){const r=R[q.r];const tn={f:'穴埋め',c:'記号選び',e:'説明'}[q.t];
+  return `<div class="prog"><i style="width:${S.i/S.list.length*100}%"></i></div>
+  <div class="meta"><span><span class="tag" style="--c:${r.c}">${r.s}</span>　${r.n}・${tn}</span><span>${S.combo>=2?`<span class="combo">${S.combo}連続正解中</span>　`:''}${S.i+1} / ${S.list.length}</span></div>
+  <div class="qtext">${esc(q.q)}</div>`}
+function render(){
+  const q=S.list[S.i],p=$('#play');
+  if(q.t==='f'){
+    p.innerHTML=head(q)+`<div class="row"><input id="fillIn" autocomplete="off" placeholder="答えを入力" style="flex:1;min-width:0"><button class="btn" id="chk" type="button">答え合わせ</button></div><div id="fb"></div>`;
+    const inp=$('#fillIn');inp.focus({preventScroll:true});
+    const go=()=>{if($('#chk').disabled||!inp.value.trim())return;const ok=q.a.some(a=>norm(a)===norm(inp.value));$('#chk').disabled=true;inp.disabled=true;
+      $('#fb').innerHTML=`<div class="fb"><div class="v ${ok?'ok':'ng'}">${ok?'正解':'不正解'}${ok?'<span class="xp">+'+xpFor(1)+'XP</span>':''}</div>正解：<b>${esc(q.a[0])}</b>${q.x?'<br>'+esc(q.x):''}
+      <div class="row" style="margin-top:10px">${ok?'':'<button class="btn ghost" id="ovr" type="button">合ってた（書き方のちがい）</button>'}<button class="btn" id="nx" type="button">次へ</button></div></div>`;
+      let res=ok?1:0;
+      if(!ok)$('#ovr').onclick=()=>{res=1;$('#ovr').remove();$('#fb .v').className='v ok';$('#fb .v').textContent='正解（表記ちがい）'};
+      $('#nx').onclick=()=>next(q,res);$('#nx').focus({preventScroll:true})};
+    $('#chk').onclick=go;inp.onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing)go()};
+  }else if(q.t==='c'){
+    const order=shuffle(q.ch.map((c,i)=>({c,i})));
+    p.innerHTML=head(q)+`<div class="choices">${order.map((o,k)=>`<button type="button" data-i="${o.i}"><b>${KANA[k]}</b><span>${esc(o.c)}</span></button>`).join('')}</div><div id="fb"></div>`;
+    p.querySelectorAll('.choices button').forEach(b=>b.onclick=()=>{
+      const box=p.querySelector('.choices');if(box.dataset.done)return;box.dataset.done=1;
+      const ok=b.dataset.i==='0';b.classList.add(ok?'right':'wrong');p.querySelector('[data-i="0"]').classList.add('right');
+      $('#fb').innerHTML=`<div class="fb"><div class="v ${ok?'ok':'ng'}">${ok?'正解':'不正解'}${ok?'<span class="xp">+'+xpFor(1)+'XP</span>':''}</div>正解：<b>${esc(q.ch[0])}</b>${q.x?'<br>'+esc(q.x):''}<div class="row" style="margin-top:10px"><button class="btn" id="nx" type="button">次へ</button></div></div>`;
+      $('#nx').onclick=()=>next(q,ok?1:0);$('#nx').focus({preventScroll:true})});
+  }else{
+    p.innerHTML=head(q)+`<textarea id="expIn" placeholder="まず自分の言葉で書いてみよう（書かずに考えるだけでもOK）"></textarea>
+    <div class="row" style="margin-top:10px"><button class="btn" id="show" type="button">模範解答を見る</button></div><div id="fb"></div>`;
+    $('#show').onclick=()=>{$('#show').disabled=true;
+      $('#fb').innerHTML=`<div class="fb"><div class="v">模範解答</div>${esc(q.m)}<div style="margin-top:8px;font-size:.85rem;color:var(--sub)">入っていてほしいキーワード</div><div class="kw">${q.kw.map(k=>`<span>${esc(k)}</span>`).join('')}</div>
+      <div style="font-size:.85rem;margin-top:6px">自分の答えを採点しよう</div><div class="row" style="margin-top:6px">
+      <button class="btn" data-s="1" type="button">◯ 書けた</button><button class="btn ghost" data-s="0.5" type="button">△ 半分くらい</button><button class="btn ghost" data-s="0" type="button">✕ 書けなかった</button></div></div>`;
+      $('#fb').querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>next(q,+b.dataset.s))};
+  }
+}
+function xpFor(s){const base=s>=1?10:s>0?5:2;return base+(s>=1&&S.combo>=4?5:0)}
+function next(q,s){
+  const gained=xpFor(s),before=level(XP);
+  S.score.push({q,s});S.xp+=gained;XP+=gained;store.set(P+'xp',XP);
+  if(s>=1){S.combo++;S.best=Math.max(S.best,S.combo);MAST.add(q.id);wrong.delete(q.id)}else{S.combo=0;wrong.add(q.id);if(s===0)MAST.delete(q.id)}
+  saveSets();
+  const t=day(today());t.q++;t.c+=s>=1?1:0;saveLog();
+  const after=level(XP);
+  if(after>before){toast('レベルアップ！ Lv.'+(after+1)+' '+LV[after][1]);confetti()}
+  else if(t.q===GOAL&&GOALDONE!==today()){GOALDONE=today();store.set(SP+'goaldone',GOALDONE);toast('今日の目標 '+GOAL+'問 達成！');confetti()}
+  else if(t.q===1){const st=streak();toast(st.n>=2?st.n+'日連続！ その調子':'今日の1問目。連続記録スタート！')}
+  else if(S.combo===5||S.combo===10)toast(S.combo+'問連続正解！');
+  drawStrip();
+  S.i++;if(S.i<S.list.length)render();else finish();
+}
+function finish(){
+  $('#play').hidden=true;const r=$('#result');r.hidden=false;
+  const tot=S.score.reduce((a,b)=>a+b.s,0),pct=Math.round(tot/S.score.length*100);
+  const by={};S.score.forEach(({q,s})=>{(by[q.r]=by[q.r]||{n:0,s:0});by[q.r].n++;by[q.r].s+=s});
+  const msg=pct>=90?'すばらしい！この調子でキープ。':pct>=70?'いい感じ。まちがえた問題をもう一度やってみよう。':'まとめを読み直してから、もう一度チャレンジしよう。';
+  const t=day(today());
+  r.innerHTML=`<div class="meta"><span>結果</span><span>${S.score.length}問</span></div><div class="score">${pct}<span style="font-size:1.2rem">点</span></div><p style="margin:6px 0 0">${msg}</p>
+  <p style="margin:6px 0 0;font-size:.9rem">今回 <b style="color:var(--gold)">+${S.xp}XP</b>・最高 <b>${S.best}</b>問連続正解・今日 <b>${t.q}</b>問（目標 ${GOAL}問）</p>
+  <div class="res">${Object.keys(R).filter(k=>by[k]).map(k=>`<div style="--c:${R[k].c}"><span>${R[k].n}</span><span class="t"><i style="width:${by[k].s/by[k].n*100}%"></i></span><span>${Math.round(by[k].s/by[k].n*100)}%</span></div>`).join('')}</div>
+  <div class="row"><button class="btn" id="again" type="button">設定にもどる</button>${wrong.size?`<button class="btn ghost" id="rev" type="button">まちがえた問題を復習（${wrong.size}問）</button>`:''}<button class="btn ghost" id="toRec" type="button">記録を見る</button></div>`;
+  $('#again').onclick=()=>{r.hidden=true;$('#setup').hidden=false;upd()};
+  if($('#rev'))$('#rev').onclick=()=>start(shuffle(Q.filter(q=>wrong.has(q.id))));
+  $('#toRec').onclick=()=>{r.hidden=true;$('#setup').hidden=false;upd();showTab('rec')};
+}
+
+upd();drawStrip();showTab(store.get(P+'tab','sum'));
+</script>
+
+</body>
+</html>
